@@ -1,0 +1,703 @@
+/**
+ * SpicyHOF - Product Card Alignment & Out-of-Stock Styles
+ *
+ * 1. Global Boxed Product Cards: uniform height, aligned images, clamped titles,
+ *    centered prices, and bottom-aligned purchase / out-of-stock buttons.
+ * 2. Grayscale image filter on out-of-stock product cards.
+ * 3. Matched button dimensions between Add to Cart and Out of Stock.
+ * 4. Transparent, clean page banner headers globally across all pages.
+ * 5. Safe grid container styling that preserves carousels, sliders, and Elementor flex containers.
+ */
+
+/* ==========================================================================
+   1. PRODUCT GRID CONTAINER (Only applied to grids, NOT carousels/sliders)
+   ========================================================================== */
+.woocommerce ul.products:not(.owl-carousel):not(.slick-slider):not(.bew-carousel-inner),
+ul.products:not(.owl-carousel):not(.slick-slider):not(.bew-carousel-inner) {
+    display: grid !important;
+    gap: 20px !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+    margin-bottom: 30px !important;
+    list-style: none !important;
+}
+
+.woocommerce ul.products:not(.owl-carousel):before,
+.woocommerce ul.products:not(.owl-carousel):after,
+ul.products:not(.owl-carousel):before,
+ul.products:not(.owl-carousel):after {
+    display: none !important;
+}
+
+/* Grid columns across themes and Elementor */
+.woocommerce ul.products.columns-5:not(.owl-carousel),
+.woocommerce ul.products.elementor-grid.columns-5:not(.owl-carousel),
+ul.products.columns-5:not(.owl-carousel),
+ul.products.elementor-grid.columns-5:not(.owl-carousel),
+.bew-elements-products-container[desktop-col="5"] ul.products,
+.elementor-widget-bew-elements-products ul.products,
+.elementor-element-0e7dded ul.products {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+}
+
+.woocommerce ul.products.columns-4:not(.owl-carousel),
+.woocommerce ul.products.elementor-grid.columns-4:not(.owl-carousel),
+ul.products.columns-4:not(.owl-carousel),
+ul.products.elementor-grid.columns-4:not(.owl-carousel) {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+.woocommerce ul.products.columns-3:not(.owl-carousel):not(.bew-elements-products-container ul):not(.elementor-widget-bew-elements-products ul),
+.woocommerce ul.products.elementor-grid.columns-3:not(.owl-carousel),
+ul.products.columns-3:not(.owl-carousel):not(.bew-elements-products-container ul):not(.elementor-widget-bew-elements-products ul),
+ul.products.elementor-grid.columns-3:not(.owl-carousel) {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+.woocommerce ul.products.columns-2:not(.owl-carousel),
+.woocommerce ul.products.elementor-grid.columns-2:not(.owl-carousel),
+ul.products.columns-2:not(.owl-carousel),
+ul.products.elementor-grid.columns-2:not(.owl-carousel) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+/* Explicitly preserve Owl Carousel and BEW slider layout */
+.owl-carousel,
+.owl-carousel .owl-stage-outer,
+.bew-elements-carousel-products,
+.elementor-widget-bew-elements-carousel-products {
+    display: block !important;
+    grid-template-columns: none !important;
+}
+
+.owl-carousel .owl-stage {
+    display: flex !important;
+    grid-template-columns: none !important;
+}
+
+.owl-carousel ul.products,
+.bew-elements-carousel-products ul.products,
+.elementor-widget-bew-elements-carousel-products ul.products {
+    display: block !important;
+    grid-template-columns: none !important;
+    gap: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Responsive Grid */
+@media (max-width: 1200px) {
+    .woocommerce ul.products.columns-5:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    ul.products.columns-5:not(.owl-carousel),
+    ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    .bew-elements-products-container[desktop-col="5"] ul.products,
+    .elementor-widget-bew-elements-products ul.products,
+    .elementor-element-0e7dded ul.products {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .woocommerce ul.products.columns-5:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    .woocommerce ul.products.columns-4:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-4:not(.owl-carousel),
+    ul.products.columns-5:not(.owl-carousel),
+    ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    ul.products.columns-4:not(.owl-carousel),
+    ul.products.elementor-grid.columns-4:not(.owl-carousel),
+    .bew-elements-products-container[desktop-col="5"] ul.products,
+    .elementor-widget-bew-elements-products ul.products,
+    .elementor-element-0e7dded ul.products {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .woocommerce ul.products.columns-5:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    .woocommerce ul.products.columns-4:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-4:not(.owl-carousel),
+    .woocommerce ul.products.columns-3:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-3:not(.owl-carousel),
+    ul.products.columns-5:not(.owl-carousel),
+    ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    ul.products.columns-4:not(.owl-carousel),
+    ul.products.elementor-grid.columns-4:not(.owl-carousel),
+    ul.products.columns-3:not(.owl-carousel),
+    ul.products.elementor-grid.columns-3:not(.owl-carousel),
+    .bew-elements-products-container[desktop-col="5"] ul.products,
+    .elementor-widget-bew-elements-products ul.products,
+    .elementor-element-0e7dded ul.products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .woocommerce ul.products.columns-5:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    .woocommerce ul.products.columns-4:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-4:not(.owl-carousel),
+    .woocommerce ul.products.columns-3:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-3:not(.owl-carousel),
+    .woocommerce ul.products.columns-2:not(.owl-carousel),
+    .woocommerce ul.products.elementor-grid.columns-2:not(.owl-carousel),
+    ul.products.columns-5:not(.owl-carousel),
+    ul.products.elementor-grid.columns-5:not(.owl-carousel),
+    ul.products.columns-4:not(.owl-carousel),
+    ul.products.elementor-grid.columns-4:not(.owl-carousel),
+    ul.products.columns-3:not(.owl-carousel),
+    ul.products.elementor-grid.columns-3:not(.owl-carousel),
+    ul.products.columns-2:not(.owl-carousel),
+    ul.products.elementor-grid.columns-2:not(.owl-carousel),
+    .bew-elements-products-container[desktop-col="5"] ul.products,
+    .elementor-widget-bew-elements-products ul.products,
+    .elementor-element-0e7dded ul.products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+    }
+}
+
+/* ==========================================================================
+   2. PRODUCT CARD CONTAINER & BOX STYLING
+   ========================================================================== */
+.woocommerce ul.products:not(.owl-carousel) li.product,
+ul.products:not(.owl-carousel) li.product {
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    float: none !important;
+}
+
+.woocommerce ul.products li.product .product-inner,
+ul.products li.product .product-inner {
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 6px !important;
+    padding: 18px 14px 16px !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+    text-align: center !important;
+}
+
+.woocommerce ul.products li.product .product-inner:hover,
+ul.products li.product .product-inner:hover {
+    border-color: #cbd5e1 !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* ==========================================================================
+   3. UNIFORM IMAGE CONTAINER
+   ========================================================================== */
+.woocommerce ul.products li.product .woo-product-image,
+ul.products li.product .woo-product-image {
+    width: 100% !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    margin: 0 0 14px 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    position: relative !important;
+    background: transparent !important;
+}
+
+.woocommerce ul.products li.product .woo-product-image a,
+ul.products li.product .woo-product-image a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.woocommerce ul.products li.product .woo-product-image img,
+ul.products li.product .woo-product-image img {
+    max-width: 100% !important;
+    max-height: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+    display: block !important;
+    border-radius: 0 !important;
+}
+
+@media (max-width: 767px) {
+    .woocommerce ul.products li.product .woo-product-image,
+    ul.products li.product .woo-product-image {
+        height: 150px !important;
+        min-height: 150px !important;
+        max-height: 150px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .woocommerce ul.products li.product .product-inner,
+    ul.products li.product .product-inner {
+        padding: 12px 10px 12px !important;
+    }
+}
+
+/* ==========================================================================
+   4. PRODUCT CONTENT & TITLE / PRICE ALIGNMENT
+   ========================================================================== */
+.woocommerce ul.products li.product .product-inner-contents,
+ul.products li.product .product-inner-contents {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    justify-content: flex-start !important;
+    text-align: center !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.woocommerce ul.products li.product .product-inner-contents > a.woocommerce-LoopProduct-link,
+ul.products li.product .product-inner-contents > a.woocommerce-LoopProduct-link {
+    display: flex !important;
+    flex-direction: column !important;
+    text-decoration: none !important;
+    color: inherit !important;
+    width: 100% !important;
+}
+
+/* Two-line title clamping with fixed height for perfect vertical alignment */
+.woocommerce ul.products li.product .woocommerce-loop-product__title,
+ul.products li.product .woocommerce-loop-product__title {
+    font-size: 14.5px !important;
+    font-weight: 600 !important;
+    color: #111827 !important;
+    line-height: 1.35 !important;
+    min-height: 40px !important;
+    max-height: 40px !important;
+    height: 40px !important;
+    margin: 0 0 6px 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    text-overflow: ellipsis !important;
+    word-break: break-word !important;
+    text-align: center !important;
+}
+
+/* Remove 0-star rating gap */
+.woocommerce ul.products li.product .star-rating,
+ul.products li.product .star-rating {
+    display: none !important;
+}
+
+/* Price styling */
+.woocommerce ul.products li.product .price,
+ul.products li.product .price {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #16a34a !important;
+    line-height: 1.2 !important;
+    margin: 0 0 14px 0 !important;
+    display: block !important;
+    text-align: center !important;
+}
+
+.woocommerce ul.products li.product .price .amount,
+ul.products li.product .price .amount,
+.woocommerce ul.products li.product .price bdi,
+ul.products li.product .price bdi {
+    color: #16a34a !important;
+    font-weight: 700 !important;
+}
+
+.woocommerce ul.products li.product .price del,
+ul.products li.product .price del {
+    color: #9ca3af !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    margin-right: 4px !important;
+}
+
+.woocommerce ul.products li.product .price ins,
+ul.products li.product .price ins {
+    text-decoration: none !important;
+    color: #16a34a !important;
+}
+
+/* ==========================================================================
+   5. BUTTON CONTAINER & ALIGNED BUTTONS
+   ========================================================================== */
+.woocommerce ul.products li.product .button-cart_button_two,
+ul.products li.product .button-cart_button_two {
+    margin-top: auto !important;
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding-top: 4px !important;
+}
+
+.woocommerce ul.products li.product .button.add_to_cart_button,
+.woocommerce ul.products li.product a.button,
+.woocommerce ul.products li.product .button.out-of-stock-label,
+ul.products li.product .button.add_to_cart_button,
+ul.products li.product a.button,
+ul.products li.product .button.out-of-stock-label {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 150px !important;
+    min-height: 38px !important;
+    height: 38px !important;
+    padding: 0 12px !important;
+    border-radius: 5px !important;
+    font-family: Inter, "Manrope", sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    line-height: 38px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    transition: background-color 0.2s ease, opacity 0.2s ease !important;
+}
+
+/* In-stock Add to Cart button */
+.woocommerce ul.products li.product .button.add_to_cart_button,
+.woocommerce ul.products li.product a.button,
+ul.products li.product .button.add_to_cart_button,
+ul.products li.product a.button {
+    background-color: #c61f31 !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+}
+
+.woocommerce ul.products li.product .button.add_to_cart_button:hover,
+.woocommerce ul.products li.product a.button:hover,
+ul.products li.product .button.add_to_cart_button:hover,
+ul.products li.product a.button:hover {
+    background-color: #9e1423 !important;
+    color: #ffffff !important;
+}
+
+/* Suppress WooCommerce "View cart" link and checkmark bug on cards */
+.woocommerce ul.products li.product a.added_to_cart,
+.woocommerce a.added_to_cart,
+a.added_to_cart,
+.button-cart_button_two .added_to_cart,
+.button-cart_button_two a.added_to_cart {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: absolute !important;
+    left: -9999px !important;
+}
+
+.woocommerce ul.products li.product a.button.added:after,
+.woocommerce ul.products li.product a.button.loading:after,
+.woocommerce ul.products li.product button.button.added:after,
+.woocommerce ul.products li.product button.button.loading:after,
+.button-cart_button_two .button:after,
+.button-cart_button_two .button:before,
+.button-cart_button_two a.button:after,
+.button-cart_button_two a.button:before {
+    display: none !important;
+    content: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* Out of Stock button */
+.woocommerce ul.products li.product.outofstock .button.out-of-stock-label,
+.woocommerce ul.products li.product.outofstock .button-cart_button_two .out-of-stock-label,
+ul.products li.product.outofstock .button.out-of-stock-label {
+    background-color: #8c8c8c !important;
+    color: #ffffff !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important;
+    opacity: 0.9 !important;
+}
+
+/* Grayscale out-of-stock product images */
+.woocommerce ul.products li.product.outofstock .attachment-woocommerce_thumbnail,
+.woocommerce ul.products li.product.outofstock .wp-post-image,
+.woocommerce ul.products li.product.outofstock img,
+ul.products li.product.outofstock img {
+    filter: grayscale(100%) !important;
+    -webkit-filter: grayscale(100%) !important;
+    opacity: 0.72 !important;
+    transition: opacity 0.2s ease, filter 0.2s ease !important;
+}
+
+.woocommerce ul.products li.product.outofstock .woocommerce-loop-product__title,
+.woocommerce ul.products li.product.outofstock .price,
+ul.products li.product.outofstock .woocommerce-loop-product__title,
+ul.products li.product.outofstock .price {
+    filter: none !important;
+    opacity: 1 !important;
+}
+
+/* Sale badge */
+.woocommerce ul.products li.product .onsale,
+ul.products li.product .onsale {
+    position: absolute !important;
+    top: 10px !important;
+    right: 10px !important;
+    z-index: 10 !important;
+    background-color: #c61f31 !important;
+    color: #ffffff !important;
+    border-radius: 4px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    padding: 3px 8px !important;
+    min-height: auto !important;
+    min-width: auto !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+}
+
+/* ==========================================================================
+   6. GLOBAL PAGE TITLE BANNER (NO BG, JUST CLEAN TEXT ACROSS ALL PAGES)
+   ========================================================================== */
+.page-head,
+.page-header,
+.woocommerce-products-header,
+.inner-banner-wrap,
+.inner-banner-wrap .breadcrumb-wrap,
+body .page-head,
+body.archive .page-head,
+body.search .page-head,
+body.search-results .page-head,
+body.woocommerce-page .page-head,
+body.woocommerce-cart .page-head {
+    background-color: transparent !important;
+    background: none !important;
+    background-image: none !important;
+    padding-top: 20px !important;
+    padding-bottom: 8px !important;
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+.page-head .page-title,
+.page-header .page-title,
+.woocommerce-products-header .page-title,
+.wrap-detail-page .page-title,
+h1.page-title,
+body h1.page-title {
+    font-size: 22px !important;
+    font-weight: 500 !important;
+    color: #111827 !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+    letter-spacing: -0.2px !important;
+}
+
+/* ==========================================================================
+   7. EMPTY CART SUGGESTED PRODUCTS (GUTENBERG PRODUCT BLOCKS)
+   ========================================================================== */
+.wc-block-grid ul.wc-block-grid__products,
+ul.wc-block-grid__products {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    padding: 0 !important;
+    margin: 0 auto 30px auto !important;
+    list-style: none !important;
+    align-items: stretch !important;
+}
+
+.wc-block-grid ul.wc-block-grid__products li.wc-block-grid__product,
+li.wc-block-grid__product,
+.wc-block-grid__product {
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 6px !important;
+    padding: 18px 14px 16px !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+    text-align: center !important;
+    max-width: none !important;
+    margin: 0 !important;
+    float: none !important;
+}
+
+.wc-block-grid ul.wc-block-grid__products li.wc-block-grid__product:hover,
+li.wc-block-grid__product:hover,
+.wc-block-grid__product:hover {
+    border-color: #cbd5e1 !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
+    transform: translateY(-2px) !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-image {
+    width: 100% !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    margin: 0 0 14px 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    position: relative !important;
+    background: transparent !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-image img {
+    max-width: 100% !important;
+    max-height: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+    display: block !important;
+    border-radius: 0 !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-link {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    color: inherit !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-title {
+    font-size: 14.5px !important;
+    font-weight: 600 !important;
+    color: #111827 !important;
+    line-height: 1.35 !important;
+    min-height: 40px !important;
+    max-height: 40px !important;
+    height: 40px !important;
+    margin: 0 0 6px 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    text-overflow: ellipsis !important;
+    word-break: break-word !important;
+    text-align: center !important;
+    font-family: inherit !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-price,
+.wc-block-grid__product .wc-block-grid__product-price.price {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #16a34a !important;
+    line-height: 1.2 !important;
+    margin: 0 0 14px 0 !important;
+    display: block !important;
+    text-align: center !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-price .amount,
+.wc-block-grid__product .wc-block-grid__product-price bdi {
+    color: #16a34a !important;
+    font-weight: 700 !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-add-to-cart,
+.wc-block-grid__product .wp-block-button {
+    margin-top: auto !important;
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding-top: 4px !important;
+    margin-bottom: 0 !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-add-to-cart a.wp-block-button__link,
+.wc-block-grid__product .wc-block-grid__product-add-to-cart .wp-block-button__link,
+.wc-block-grid__product a.add_to_cart_button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 150px !important;
+    min-height: 38px !important;
+    height: 38px !important;
+    padding: 0 12px !important;
+    border-radius: 5px !important;
+    font-family: Inter, "Manrope", sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    line-height: 38px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background-color: #c61f31 !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease, opacity 0.2s ease !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-add-to-cart a.wp-block-button__link:hover,
+.wc-block-grid__product .wc-block-grid__product-add-to-cart .wp-block-button__link:hover,
+.wc-block-grid__product a.add_to_cart_button:hover {
+    background-color: #9e1423 !important;
+    color: #ffffff !important;
+}
+
+.wc-block-grid__product a.compare.button,
+.wc-block-grid__product .compare.button,
+.wc-block-grid__product a.added_to_cart {
+    display: none !important;
+}
+
+@media (max-width: 991px) {
+    .wc-block-grid ul.wc-block-grid__products,
+    ul.wc-block-grid__products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .wc-block-grid ul.wc-block-grid__products,
+    ul.wc-block-grid__products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+}

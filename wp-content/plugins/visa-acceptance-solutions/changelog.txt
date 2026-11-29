@@ -1,0 +1,69 @@
+*** Visa Acceptance Solutions Changelog ***
+
+2026-11-05 - version 3.0.0
+* Feature - Migrated to Unified Checkout v1.x including Unified Checkout becoming responsible for calling Payer Authentication, Tokenization, and Fraud Screening.
+* Feature - Added webhook support for payment response and Fraud Management
+* Feature - Support for PayPal and Venmo
+* Feature - Offer Sidebar and Embedded display for Unified Checkout widget
+* Feature - Network Token Support
+* Feature - Full Message-Level Encryption(MLE)
+* Bug Fix - Handled Zero Amount Checkout due to discount
+
+2026-06-09 - version 2.2.2
+* Feature - Wordpress v7.0 compatibility
+* Bug Fix - Optimized order status handling
+* Misc - Removed Express Pay from Product Page
+* Misc - Added Express Pay Configuration
+ 
+2026-04-23 - version 2.2.1
+* Feature - Updated Cybersource Rest Client SDK to v0.0.72
+* Bug Fix - WordPress validation issue fixed
+* Bug Fix - Added validation for Express Pay with respect to currencies
+* Bug Fix - Monolog dependency issue addressed
+
+2026-03-24 - version 2.2.0
+* Feature - Updated Unified Checkout to v0.34 
+* Feature - Updated Cybersource Rest Client SDK to v0.0.71
+* Feature - Added support to eCheck payment method
+* Feature - Cardinal Commerce Data Centre Migration URL update
+* Feature - Display of additional response fields for refunds in back office to support Merchandise Return Authorization mandate
+* Bug Fix - Updated the UI positioning of Visa Acceptance Solutions payment method with respect to Terms & Conditions in Classic Checkout Layout
+
+2026-02-20 - version 2.1.1
+* Bug Fix - CRON job works only when Fraud Screening is enabled
+* Bug Fix - UI fix for Express Pay button on product page
+* Bug Fix - Added fallback to capture Device Data Collection (DDC) fields
+* Bug Fix - Payment Provider logos issue addressed
+
+2026-02-06 - version 2.1.0
+* Feature - Updated Unified Checkout to v0.33
+* Feature - Added support for China Union Pay, Maestro, Jaywan, & Paze
+* Feature - Payer Authentication/3D-Secure for Google Pay
+* Feature - Express Pay for Product & Checkout pages
+* Feature - Replaced Cybersource endpoints with Visa Acceptance Solutions endpoints
+* Feature - Wordpress v6.9 compatibility
+* Bug Fix – IP address collected for all requests
+* Bug Fix – Updated CVV input field text
+* Bug Fix – Saved card tokens accessible only when tokenization is enabled
+* Bug Fix – Administrative state field not passed for non-US addresses in 3DS transactions
+* Bug Fix - Resolved Woo Block Warning in Checkout page editor
+
+2025-10-09 - version 2.0.1
+* Bug Fix - Removed the Customer ID for guest user due to exceeding limits within the platform for some processors
+* Bug Fix - Removed Commerce Indicator from the Payment Acceptance Request
+
+2025-08-07 - version 2.0.0
+* Feature - Added support for Unified Checkout version v0.23 with Cybersource Rest Client SDK integration
+* Feature - Implemented Unified Checkout Apple Pay
+* Feature - Added support for WooCommerce Subscriptions
+* Feature - Supports HPOS compatibility
+* Feature - Message-Level Encryption(MLE)
+
+2024-10-25 - version 1.0.0
+* Feature - Added support to Unified Checkout v0.19 (Card Payment, Google Pay and Click to Pay)
+* Feature - Add support for Token Management Service
+* Feature - Add support for 3D Secure v2.2
+* Feature - Add support for Enforced Strong Customer Authentication
+* Feature - Auto Auth Reversal for DM Reject
+* Feature - Authentication signature updated
+ 

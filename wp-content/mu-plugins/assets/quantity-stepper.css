@@ -1,0 +1,137 @@
+/**
+ * SpicyHOF - Quick Quantity Stepper & Add to Cart Enhancements
+ * Version 1.1.0
+ */
+
+/* ==========================================================================
+   1. ELIMINATE WOOCOMMERCE "VIEW CART" BUTTON & CHECKMARK BUGS
+   ========================================================================== */
+.woocommerce ul.products li.product a.added_to_cart,
+.woocommerce a.added_to_cart,
+a.added_to_cart,
+.button-cart_button_two .added_to_cart,
+.button-cart_button_two a.added_to_cart {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: absolute !important;
+    left: -9999px !important;
+}
+
+.woocommerce ul.products li.product a.button.added:after,
+.woocommerce ul.products li.product a.button.loading:after,
+.woocommerce ul.products li.product button.button.added:after,
+.woocommerce ul.products li.product button.button.loading:after,
+.button-cart_button_two .button:after,
+.button-cart_button_two .button:before,
+.button-cart_button_two a.button:after,
+.button-cart_button_two a.button:before {
+    display: none !important;
+    content: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* ==========================================================================
+   2. SINGLE BUTTON BEHAVIOR: HIDE INITIAL BUTTON WHEN STEPPER ACTIVE
+   ========================================================================== */
+.woocommerce ul.products li.product .button-cart_button_two.spicy-has-stepper a.button,
+.woocommerce ul.products li.product .button-cart_button_two.spicy-has-stepper .button.add_to_cart_button,
+.woocommerce ul.products li.product .button-cart_button_two.spicy-has-stepper a.add_to_cart_button,
+.woocommerce ul.products li.product .button-cart_button_two.spicy-has-stepper button.button,
+ul.products li.product .button-cart_button_two.spicy-has-stepper a.button,
+ul.products li.product .button-cart_button_two.spicy-has-stepper .button.add_to_cart_button,
+.button-cart_button_two.spicy-has-stepper > a.button.add_to_cart_button,
+.button-cart_button_two.spicy-has-stepper > a.button,
+.button-cart_button_two.spicy-has-stepper > button.button,
+.wc-block-grid__product .wc-block-grid__product-add-to-cart.spicy-has-stepper a.wp-block-button__link,
+.wc-block-grid__product .wc-block-grid__product-add-to-cart.spicy-has-stepper .wp-block-button__link,
+.wc-block-grid__product .wc-block-grid__product-add-to-cart.spicy-has-stepper a.button,
+.wc-block-grid__product-add-to-cart.spicy-has-stepper > a.wp-block-button__link,
+.wc-block-grid__product-add-to-cart.spicy-has-stepper > .wp-block-button__link {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    opacity: 0 !important;
+    position: absolute !important;
+    left: -9999px !important;
+    pointer-events: none !important;
+}
+
+/* ==========================================================================
+   3. QUANTITY STEPPER CONTAINER (Exact size & color as Add to cart button)
+   ========================================================================== */
+.spicy-qty-stepper {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 150px !important;
+    min-height: 38px !important;
+    height: 38px !important;
+    background-color: #c61f31 !important;
+    border: 1px solid #c61f31 !important;
+    border-radius: 5px !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    user-select: none !important;
+    transition: background-color 0.2s ease, opacity 0.2s ease !important;
+}
+
+/* Minus and Plus stepper action buttons */
+.spicy-qty-btn {
+    flex: 0 0 38px !important;
+    width: 38px !important;
+    height: 38px !important;
+    line-height: 38px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    outline: none !important;
+    transition: background-color 0.15s ease !important;
+    font-family: inherit !important;
+}
+
+.spicy-qty-btn:hover {
+    background-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+.spicy-qty-btn:active {
+    background-color: rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Stepper counter number */
+.spicy-qty-val {
+    flex: 1 1 auto !important;
+    text-align: center !important;
+    font-family: Inter, "Manrope", sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    line-height: 38px !important;
+    padding: 0 4px !important;
+    pointer-events: none !important;
+}
+
+/* Subtle loading pulse during AJAX update */
+.spicy-qty-stepper.is-updating {
+    opacity: 0.8 !important;
+}

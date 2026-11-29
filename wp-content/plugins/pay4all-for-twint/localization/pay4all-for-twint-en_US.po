@@ -1,0 +1,2040 @@
+# Translation file for pay4all-for-twint (English (US)).
+msgid ""
+msgstr ""
+"Project-Id-Version: pay4all-for-twint\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: pay4all-for-twint build-po-mo.php\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/Backend/AdminAjax.php:1182
+msgid "Renewal not allowed yet. Renewals are not allowed earlier than 60 days before expiration."
+msgstr "Renewal not allowed yet. Renewals are not allowed earlier than 60 days before expiration."
+
+#: src/Backend/AdminAjax.php:148
+msgid "Successfully settled transaction."
+msgstr "Successfully settled transaction."
+
+#: src/Backend/AdminAjax.php:153
+#: src/Engine/Service/BackofficeTransactionService.php:153
+msgid "(Settlement)"
+msgstr "(Settlement)"
+
+#: src/Backend/AdminAjax.php:168
+#: src/Backend/AdminAjax.php:924
+msgid "Successfully cancelled transaction."
+msgstr "Successfully cancelled transaction."
+
+#: src/Backend/AdminAjax.php:173
+#: src/Engine/Service/BackofficeTransactionService.php:178
+msgid "(Cancellation)"
+msgstr "(Cancellation)"
+
+#: src/Backend/AdminAjax.php:192
+msgid "TWINT credentials are missing (certificate, certificate password)."
+msgstr "TWINT credentials are missing (certificate, certificate password)."
+
+#: src/Backend/AdminAjax.php:195
+msgid "SoapClient not active on the server."
+msgstr "SoapClient not active on the server."
+
+#: src/Backend/AdminAjax.php:209
+msgid "Certificate expires %1$s"
+msgstr "Certificate expires %1$s"
+
+#: src/Backend/AdminAjax.php:234
+#: src/Backend/AdminAjax.php:270
+msgid "Successfully updated stores."
+msgstr "Successfully updated stores."
+
+#: src/Backend/AdminAjax.php:251
+#: src/Bootstrap.php:224
+msgid "Error in response."
+msgstr "Error in response."
+
+#: src/Backend/AdminAjax.php:256
+msgid "No stores found."
+msgstr "No stores found."
+
+#: src/Backend/AdminAjax.php:326
+msgid "Please provide an API token."
+msgstr "Please provide an API token."
+
+#: src/Backend/AdminAjax.php:330
+msgid "Please provide an API webhook key."
+msgstr "Please provide an API webhook key."
+
+#: src/Backend/AdminAjax.php:341
+msgid "The connection to the API failed. Please check the credentials and enter them again."
+msgstr "The connection to the API failed. Please check the credentials and enter them again."
+
+#: src/Backend/AdminAjax.php:351
+#: src/Backend/AdminAjax.php:514
+#: templates/wizard/twnt-page-2.php:35
+msgid "Please add %1$sWordPress security keys%2$s to the file wp-config.php of your WordPress installation."
+msgstr "Please add %1$sWordPress security keys%2$s to the file wp-config.php of your WordPress installation."
+
+#: src/Backend/AdminAjax.php:353
+#: src/Backend/AdminAjax.php:516
+msgid "Please contact your webhosting company to activate OpenSSL for your hosting."
+msgstr "Please contact your webhosting company to activate OpenSSL for your hosting."
+
+#: src/Backend/AdminAjax.php:364
+#: src/Backend/AdminAjax.php:392
+msgid "Successfully saved credentials."
+msgstr "Successfully saved credentials."
+
+#: src/Backend/AdminAjax.php:371
+msgid "Please provide a Store UUID."
+msgstr "Please provide a Store UUID."
+
+#: src/Backend/AdminAjax.php:373
+msgid "Wrong Store UUID format. UUID must be of the form xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx"
+msgstr "Wrong Store UUID format. UUID must be of the form xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx"
+
+#: src/Backend/AdminAjax.php:377
+msgid "Please provide a certificate password."
+msgstr "Please provide a certificate password."
+
+#: src/Backend/AdminAjax.php:381
+msgid "Please provide a cash register ID."
+msgstr "Please provide a cash register ID."
+
+#: src/Backend/AdminAjax.php:414
+msgid "Please select a store."
+msgstr "Please select a store."
+
+#: src/Backend/AdminAjax.php:421
+msgid "The TWINT service is not activated. You can activate the service in your account at %1$stwntdev.app%2$s."
+msgstr "The TWINT service is not activated. You can activate the service in your account at %1$stwntdev.app%2$s."
+
+#: src/Backend/AdminAjax.php:432
+msgid "Saved TWINT store."
+msgstr "Saved TWINT store."
+
+#: src/Backend/AdminAjax.php:494
+msgid "Please enter the API token."
+msgstr "Please enter the API token."
+
+#: src/Backend/AdminAjax.php:504
+msgid "The connection to the API failed. Please check the API token and enter it again."
+msgstr "The connection to the API failed. Please check the API token and enter it again."
+
+#: src/Backend/AdminAjax.php:527
+msgid "Successfully connected to the API of twnt."
+msgstr "Successfully connected to the API of twnt."
+
+#: src/Backend/AdminAjax.php:547
+msgid "No file found"
+msgstr "No file found"
+
+#: src/Backend/AdminAjax.php:554
+msgid "Please enter and save password first before uploading the certificate"
+msgstr "Please enter and save password first before uploading the certificate"
+
+#: src/Backend/AdminAjax.php:566
+msgid "Failed to read file."
+msgstr "Failed to read file."
+
+#: src/Backend/AdminAjax.php:591
+msgid "Filetype not supported. Please upload a p12 or txt file."
+msgstr "Filetype not supported. Please upload a p12 or txt file."
+
+#: src/Backend/AdminAjax.php:598
+msgid "File successfully converted."
+msgstr "File successfully converted."
+
+#: src/Backend/AdminAjax.php:604
+msgid "The openssl extension is not active on your server. Either activate it or upload the converted certificate in txt format."
+msgstr "The openssl extension is not active on your server. Either activate it or upload the converted certificate in txt format."
+
+#: src/Backend/AdminAjax.php:610
+msgid "Failed to parse certificate file. Please make sure that the password is correct. Provided password: %1$s"
+msgstr "Failed to parse certificate file. Please make sure that the password is correct. Provided password: %1$s"
+
+#: src/Backend/AdminAjax.php:615
+msgid "Unable to extract private key."
+msgstr "Unable to extract private key."
+
+#: src/Backend/AdminAjax.php:620
+msgid "Unable to extract export certificate"
+msgstr "Unable to extract export certificate"
+
+#: src/Backend/AdminAjax.php:635
+msgid "Failed to create file"
+msgstr "Failed to create file"
+
+#: src/Backend/AdminAjax.php:639
+msgid "File saved."
+msgstr "File saved."
+
+#: src/Backend/AdminAjax.php:679
+#: src/Backend/AdminAjax.php:697
+#: src/Backend/AdminAjax.php:735
+#: src/Backend/AdminAjax.php:799
+#: src/Backend/AdminAjax.php:871
+#: src/Backend/AdminAjax.php:979
+#: src/Backend/AdminAjax.php:994
+#: src/Backend/AdminAjax.php:1080
+#: src/Backend/AdminAjax.php:1133
+msgid "Error. Please check the logs."
+msgstr "Error. Please check the logs."
+
+#: src/Backend/AdminAjax.php:691
+msgid "Order UUID missing"
+msgstr "Order UUID missing"
+
+#: src/Backend/AdminAjax.php:717
+msgid "Status: %1$s. Reason: %2$s."
+msgstr "Status: %1$s. Reason: %2$s."
+
+#: src/Backend/AdminAjax.php:727
+#: src/Backend/AdminAjax.php:791
+#: src/Backend/AdminAjax.php:863
+msgid "Transaction ID or order ID missing"
+msgstr "Transaction ID or order ID missing"
+
+#: src/Backend/AdminAjax.php:780
+msgid "Successfully updated transaction status."
+msgstr "Successfully updated transaction status."
+
+#: src/Backend/AdminAjax.php:803
+msgid "Transaction could not be captured."
+msgstr "Transaction could not be captured."
+
+#: src/Backend/AdminAjax.php:852
+msgid "Successfully captured transaction."
+msgstr "Successfully captured transaction."
+
+#: src/Backend/AdminAjax.php:875
+msgid "Transaction could not be cancelled."
+msgstr "Transaction could not be cancelled."
+
+#: src/Backend/AdminAjax.php:934
+msgid "Subscription ID is missing."
+msgstr "Subscription ID is missing."
+
+#: src/Backend/AdminAjax.php:944
+msgid "Alias not found."
+msgstr "Alias not found."
+
+#: src/Backend/AdminAjax.php:968
+msgid "Alias status: %1$s."
+msgstr "Alias status: %1$s."
+
+#: src/Backend/ConfigPage.php:100
+#: src/Blocks/BlocksRegistration.php:88
+#: src/Checkout/TwintGateway.php:79
+#: src/Wallet/TwintToken.php:33
+#: src/Wallet/TwintToken.php:95
+#: src/Woo/frontend.php:12
+msgid "TWINT"
+msgstr "TWINT"
+
+#: src/Backend/ConfigPage.php:114
+msgid "Langues"
+msgstr "Languages"
+
+#: src/Backend/ConfigPage.php:484
+msgid "Devise"
+msgstr "Currency"
+
+#: src/Backend/ConfigPage.php:492
+msgid "Afficher TWINT uniquement pour la devise CHF"
+msgstr "Show TWINT only for CHF currency"
+
+#: src/Backend/ConfigPage.php:498
+msgid "Statuts des commandes"
+msgstr "Order statuses"
+
+#: src/Backend/ConfigPage.php:562
+msgid "Intervalle SOAP (s)"
+msgstr "SOAP interval (s)"
+
+#: src/Backend/ConfigPage.php:567
+msgid "Timeout connexion SOAP (s)"
+msgstr "SOAP connection timeout (s)"
+
+#: src/Backend/ConfigPage.php:590
+msgid "Port proxy"
+msgstr "Proxy port"
+
+#: src/Backend/ConfigPage.php:622
+msgid "Allemand"
+msgstr "German"
+
+#: src/Backend/ConfigPage.php:623
+msgid "Italien"
+msgstr "Italian"
+
+#: src/Backend/ConfigPage.php:624
+msgid "Anglais"
+msgstr "English"
+
+#: src/Backend/ConfigPage.php:657
+msgid "Titre"
+msgstr "Title"
+
+#: src/Backend/ConfigPage.php:662
+msgid "Description"
+msgstr "Description"
+
+#: src/Backend/ConfigPage.php:792
+msgid "Plugins compatibles"
+msgstr "Compatible plugins"
+
+#: src/Backend/ConfigPage.php:813
+msgid "Plateforme e-commerce pour WordPress permettant de vendre des produits et d'accepter des paiements en ligne."
+msgstr "E-commerce platform for WordPress allowing you to sell products and accept online payments."
+
+#: src/Backend/ConfigPage.php:816
+msgid "Moyen de paiement TWINT :"
+msgstr "TWINT payment method:"
+
+#: src/Backend/ConfigPage.php:82
+#: src/Pay4All/AdminPage.php:31
+msgid "You do not have permission to access this page."
+msgstr "You do not have permission to access this page."
+
+#: src/Backend/ConfigPage.php:857
+msgid "Activation de TWINT pour WooCommerce…"
+msgstr "Enabling TWINT for WooCommerce…"
+
+#: src/Backend/ConfigPage.php:860
+msgid "Activer TWINT"
+msgstr "Enable TWINT"
+
+#: src/Backend/SchemaMigrator.php:105
+msgid "Database update successful."
+msgstr "Database update successful."
+
+#: src/Backend/SchemaMigrator.php:36
+msgid "Please update the database of the TWINT plugin."
+msgstr "Please update the database of the TWINT plugin."
+
+#: src/Backend/SchemaMigrator.php:42
+msgid "Update now"
+msgstr "Update now"
+
+#: src/Backend/SchemaMigrator.php:47
+msgid "The TWINT database update is in progress. The update is complete when this message disappears"
+msgstr "The TWINT database update is in progress. The update is complete when this message disappears"
+
+#: src/Bootstrap.php:215
+msgid "Renew the certificate?"
+msgstr "Renew the certificate?"
+
+#: src/Bootstrap.php:216
+msgid "If you have multiple shops connected to the same TWINT account please remember to copy the twint.pem file from the folder <strong>wp-content/uploads/t4a_twint</strong> to all other installations after the certificate renewal."
+msgstr "If you have multiple shops connected to the same TWINT account please remember to copy the twint.pem file from the folder <strong>wp-content/uploads/t4a_twint</strong> to all other installations after the certificate renewal."
+
+#: src/Bootstrap.php:217
+msgid "The license activation failed. Please check the logs."
+msgstr "The license activation failed. Please check the logs."
+
+#: src/Bootstrap.php:218
+msgid "The license deactivation failed. Please check the logs."
+msgstr "The license deactivation failed. Please check the logs."
+
+#: src/Bootstrap.php:219
+msgid "The license check failed. Please check the logs."
+msgstr "The license check failed. Please check the logs."
+
+#: src/Bootstrap.php:220
+msgid "Are you sure you want to cancel the setup? You can always restart the setup by clicking 'Start setup assistant ' in the settings."
+msgstr "Are you sure you want to cancel the setup? You can always restart the setup by clicking 'Start setup assistant ' in the settings."
+
+#: src/Bootstrap.php:221
+msgid "Are you sure you want to restart the setup?"
+msgstr "Are you sure you want to restart the setup?"
+
+#: src/Bootstrap.php:222
+msgid "Are you sure you want to confirm the transaction?"
+msgstr "Are you sure you want to confirm the transaction?"
+
+#: src/Bootstrap.php:223
+msgid "Are you sure you want to cancel the transaction?"
+msgstr "Are you sure you want to cancel the transaction?"
+
+#: src/Bootstrap.php:225
+msgid "Do you really want to run the TWINT payment process on your server? It can significantly impact performance."
+msgstr "Do you really want to run the TWINT payment process on your server? It can significantly impact performance."
+
+#: src/Bootstrap.php:333
+msgid "Order check: every %1$s minutes"
+msgstr "Order check: every %1$s minutes"
+
+#: src/Bootstrap.php:339
+msgid "Once weekly"
+msgstr "Once weekly"
+
+#: src/Bootstrap.php:463
+msgid "Pay4All TWINT"
+msgstr "Pay4All TWINT"
+
+#: src/Bootstrap.php:463
+msgid "Pay4All Pro"
+msgstr "Pay4All Pro"
+
+#: src/Bootstrap.php:491
+#: src/Bootstrap.php:492
+msgid "Licences"
+msgstr "Licenses"
+
+#: src/Bootstrap.php:515
+msgid "The SOAP extension is not enabled on your server. The payment method TWINT will not work if SOAP is not enabled."
+msgstr "The SOAP extension is not enabled on your server. The payment method TWINT will not work if SOAP is not enabled."
+
+#: src/Checkout/TwintGateway.php:132
+msgid "Redirecting to TWINT"
+msgstr "Redirecting to TWINT"
+
+#: src/Checkout/TwintGateway.php:133
+msgid "You will be redirected to the payment page of TWINT."
+msgstr "You will be redirected to the payment page of TWINT."
+
+#: src/Checkout/TwintGateway.php:153
+msgid "Enable/disable"
+msgstr "Enable/disable"
+
+#: src/Checkout/TwintGateway.php:159
+msgid "Title:"
+msgstr "Title:"
+
+#: src/Checkout/TwintGateway.php:161
+msgid "The title of the payment method shown in the fronted."
+msgstr "The title of the payment method shown in the fronted."
+
+#: src/Checkout/TwintGateway.php:165
+msgid "Description:"
+msgstr "Description:"
+
+#: src/Checkout/TwintGateway.php:167
+msgid "The description of the payment method which will be visible at the checkout page."
+msgstr "The description of the payment method which will be visible at the checkout page."
+
+#: src/Checkout/TwintGateway.php:171
+msgid "Instructions"
+msgstr "Instructions"
+
+#: src/Checkout/TwintGateway.php:173
+msgid "Instructions that will be added to the thank you page and emails."
+msgstr "Instructions that will be added to the thank you page and emails."
+
+#: src/Checkout/TwintGateway.php:185
+msgid "TWINT Payment Gateway"
+msgstr "TWINT Payment Gateway"
+
+#: src/Checkout/TwintGateway.php:186
+msgid "Payment gateway for online payments by TWINT"
+msgstr "Payment gateway for online payments by TWINT"
+
+#: src/Checkout/TwintGateway.php:226
+#: src/Checkout/TwintGateway.php:278
+msgid "Enter a description to make it easier to identify the saved payment method (optional)."
+msgstr "Enter a description to make it easier to identify the saved payment method (optional)."
+
+#: src/Checkout/TwintGateway.php:235
+msgid "Update the payment method for all my subscriptions."
+msgstr "Update the payment method for all my subscriptions."
+
+#: src/Checkout/TwintGateway.php:269
+msgid "Save payment information to my account for future purchases."
+msgstr "Save payment information to my account for future purchases."
+
+#: src/Checkout/TwintGateway.php:388
+#: src/Checkout/TwintGateway.php:420
+msgid "TWINT is not available at the moment. Please try another payment method or contact the website administrator."
+msgstr "TWINT is not available at the moment. Please try another payment method or contact the website administrator."
+
+#: src/Checkout/TwintGateway.php:43
+msgid "Payment gateway for payments with TWINT."
+msgstr "Payment gateway for payments with TWINT."
+
+#: src/Checkout/TwintGateway.php:659
+#: src/Checkout/TwintGateway.php:692
+msgid "Payment error. Please try again or use a different payment method."
+msgstr "Payment error. Please try again or use a different payment method."
+
+#: src/Checkout/TwintGateway.php:687
+#: src/Checkout/TwintGateway.php:746
+msgid "TWINT is not available for the selected currency."
+msgstr "TWINT is not available for the selected currency."
+
+#: src/Checkout/TwintGateway.php:751
+msgid "Error: please try again or use a different payment method."
+msgstr "Error: please try again or use a different payment method."
+
+#: src/Checkout/TwintGateway.php:78
+msgid "Enable TWINT payment gateway."
+msgstr "Enable TWINT payment gateway."
+
+#: src/Checkout/TwintGateway.php:80
+msgid "Pay with your smartphone"
+msgstr "Pay with your smartphone"
+
+#: src/Engine/Adapter/DirectMailer.php:109
+msgid "TWINT certificate expired"
+msgstr "TWINT certificate expired"
+
+#: src/Engine/Adapter/DirectMailer.php:111
+msgid "The TWINT certificate for the website %1$s expired. Please renew the certificate from the TWINT settings in the WordPress backend or from the TWINT portal."
+msgstr "The TWINT certificate for the website %1$s expired. Please renew the certificate from the TWINT settings in the WordPress backend or from the TWINT portal."
+
+#: src/Engine/Adapter/DirectMailer.php:123
+msgid "TWINT certificate will expire soon."
+msgstr "TWINT certificate will expire soon."
+
+#: src/Engine/Adapter/DirectMailer.php:125
+msgid "The TWINT certificate for the website %1$s will expire in %2$s days. Please renew the certificate from the TWINT settings in the WordPress backend or from the TWINT portal."
+msgstr "The TWINT certificate for the website %1$s will expire in %2$s days. Please renew the certificate from the TWINT settings in the WordPress backend or from the TWINT portal."
+
+#: src/Engine/Adapter/DirectMailer.php:137
+msgid "TWINT payment was successful but not confirmed"
+msgstr "TWINT payment was successful but not confirmed"
+
+#: src/Engine/Adapter/DirectMailer.php:139
+msgid "The TWINT payment for order %1$s was successful but not confirmed. Please confirm the payment in the order edit screen of the WP backend."
+msgstr "The TWINT payment for order %1$s was successful but not confirmed. Please confirm the payment in the order edit screen of the WP backend."
+
+#: src/Engine/Adapter/DirectMailer.php:15
+#: src/Engine/Adapter/DirectMailer.php:68
+msgid "TWINT failed on the checkout"
+msgstr "TWINT failed on the checkout"
+
+#: src/Engine/Adapter/DirectMailer.php:158
+msgid "Possible solutions:"
+msgstr "Possible solutions:"
+
+#: src/Engine/Adapter/DirectMailer.php:160
+msgid "Please check if the payment gateway works on the WooCommerce checkout page. You can check the connection to TWINT in the WooCommerce TWINT plugin settings (WooCommerce > Settings > TWINT) by clicking the \"Enroll\" button."
+msgstr "Please check if the payment gateway works on the WooCommerce checkout page. You can check the connection to TWINT in the WooCommerce TWINT plugin settings (WooCommerce > Settings > TWINT) by clicking the \"Enroll\" button."
+
+#: src/Engine/Adapter/DirectMailer.php:161
+msgid "If the enrollment fails, please start the setup assistant on the page „WooCommerce > Settings > TWINT“ and check if you can complete the setup. If this is not possible, please upload the p12 certificate again (you can download it from the TWINT portal on the page „Settings“). If you get a red error message after uploading the certificate, then most probably the password is not correct. The password might have been overwritten, e.g. by the browser or a browser extension."
+msgstr "If the enrollment fails, please start the setup assistant on the page „WooCommerce > Settings > TWINT“ and check if you can complete the setup. If this is not possible, please upload the p12 certificate again (you can download it from the TWINT portal on the page „Settings“). If you get a red error message after uploading the certificate, then most probably the password is not correct. The password might have been overwritten, e.g. by the browser or a browser extension."
+
+#: src/Engine/Adapter/DirectMailer.php:162
+msgid "If you forgot the certificate password you can directly contact TWINT to create a new certificate: support@twint.ch"
+msgstr "If you forgot the certificate password you can directly contact TWINT to create a new certificate: support@twint.ch"
+
+#: src/Engine/Adapter/DirectMailer.php:163
+msgid "Please also check the logs in the WP backend on the page <strong>WooCommerce > Settings > TWINT > Logs</strong>"
+msgstr "Please also check the logs in the WP backend on the page <strong>WooCommerce > Settings > TWINT > Logs</strong>"
+
+#: src/Engine/Adapter/DirectMailer.php:17
+msgid "A transaction for TWINT failed on the checkout for the order %1$s on the website %2$s."
+msgstr "A transaction for TWINT failed on the checkout for the order %1$s on the website %2$s."
+
+#: src/Engine/Adapter/DirectMailer.php:32
+msgid "TWINT cashier register enrolment failed"
+msgstr "TWINT cashier register enrolment failed"
+
+#: src/Engine/Adapter/DirectMailer.php:34
+msgid "Cashier register could not be enrolled for website %1$s."
+msgstr "Cashier register could not be enrolled for website %1$s."
+
+#: src/Engine/Adapter/DirectMailer.php:37
+msgid "Error message : "
+msgstr "Error message : "
+
+#: src/Engine/Adapter/DirectMailer.php:49
+msgid "TWINT system check failed"
+msgstr "TWINT system check failed"
+
+#: src/Engine/Adapter/DirectMailer.php:51
+msgid "System check for website %1$s failed."
+msgstr "System check for website %1$s failed."
+
+#: src/Engine/Adapter/DirectMailer.php:54
+#: src/Engine/Adapter/DirectMailer.php:72
+#: src/Engine/Adapter/DirectMailer.php:95
+msgid "Response : "
+msgstr "Response : "
+
+#: src/Engine/Adapter/DirectMailer.php:69
+msgid "Failed to connect to TWINT on the checkout."
+msgstr "Failed to connect to TWINT on the checkout."
+
+#: src/Engine/Adapter/DirectMailer.php:87
+msgid "TWINT certificate renewal failed"
+msgstr "TWINT certificate renewal failed"
+
+#: src/Engine/Adapter/DirectMailer.php:89
+msgid "The automatic renewal of the TWINT certificate failed for the website %1$s."
+msgstr "The automatic renewal of the TWINT certificate failed for the website %1$s."
+
+#: src/Engine/Adapter/DirectMailer.php:90
+msgid "Please try manually renewing the certificate from either the TWINT settings in the WordPress backend or from the TWINT portal. Please make sure that all other websites/shops using the same TWINT account are updated accordingly."
+msgstr "Please try manually renewing the certificate from either the TWINT settings in the WordPress backend or from the TWINT portal. Please make sure that all other websites/shops using the same TWINT account are updated accordingly."
+
+#: src/Engine/Adapter/DirectMailer.php:93
+msgid "The old certificates expires %1$s"
+msgstr "The old certificates expires %1$s"
+
+#: src/Engine/Adapter/DomainEvents.php:180
+msgid "TWINT payment was successful but only partial amount was approved"
+msgstr "TWINT payment was successful but only partial amount was approved"
+
+#: src/Engine/Adapter/DomainEvents.php:182
+msgid "The TWINT payment for order %1$s was successful but only a partial amount was approved. The WooCommerce order was not successful."
+msgstr "The TWINT payment for order %1$s was successful but only a partial amount was approved. The WooCommerce order was not successful."
+
+#: src/Engine/Adapter/DomainEvents.php:185
+msgid "Payment failed because it was only partially approved. Please contact the shop administrator."
+msgstr "Payment failed because it was only partially approved. Please contact the shop administrator."
+
+#: src/Engine/Adapter/DomainEvents.php:211
+msgid "The payment with TWINT was not confirmed, but may still have been successful. Please contact the website administrator if you don't receive a confirmation email for your order."
+msgstr "The payment with TWINT was not confirmed, but may still have been successful. Please contact the website administrator if you don't receive a confirmation email for your order."
+
+#: src/Engine/Adapter/DomainEvents.php:240
+msgid "The payment timed out. Please try again or choose a different payment method."
+msgstr "The payment timed out. Please try again or choose a different payment method."
+
+#: src/Engine/Adapter/DomainEvents.php:255
+msgid "Payment not successful. Please try again or choose a different payment method."
+msgstr "Payment not successful. Please try again or choose a different payment method."
+
+#: src/Engine/Adapter/DomainEvents.php:283
+msgid "Error in transaction. Please contact the shop administrator."
+msgstr "Error in transaction. Please contact the shop administrator."
+
+#: src/Engine/Adapter/DomainEvents.php:310
+#: src/Engine/Adapter/DomainEvents.php:320
+msgid "Error in transaction. Please try again later or choose a different payment method."
+msgstr "Error in transaction. Please try again later or choose a different payment method."
+
+#: src/Engine/Adapter/DomainEvents.php:343
+msgid "TWINT payment failed."
+msgstr "TWINT payment failed."
+
+#: src/Engine/Service/BackofficeTransactionService.php:52
+msgid "Cash register successfully enrolled"
+msgstr "Cash register successfully enrolled"
+
+#: src/Engine/Service/TransactionService.php:422
+msgid "Deferred"
+msgstr "Deferred"
+
+#: src/Engine/Service/TransactionService.php:422
+msgid "Immediate"
+msgstr "Immediate"
+
+#: src/Engine/Soap/TwintSoapClient.php:152
+msgid "SOAP connection to TWINT not set up yet"
+msgstr "SOAP connection to TWINT not set up yet"
+
+#: src/Pay4All/AdminPage.php:100
+msgid "Activer ma licence"
+msgstr "Activate my license"
+
+#: src/Pay4All/AdminPage.php:104
+msgid "Acheter une licence"
+msgstr "Buy a license"
+
+#: src/Pay4All/AdminPage.php:157
+msgid "Activation impossible : %s"
+msgstr "Activation impossible: %s"
+
+#: src/Pay4All/AdminPage.php:202
+msgid "erreur inconnue"
+msgstr "unknown error"
+
+#: src/Pay4All/AdminPage.php:213
+msgid "Actif"
+msgstr "Active"
+
+#: src/Pay4All/AdminPage.php:214
+msgid "Essai gratuit"
+msgstr "Free trial"
+
+#: src/Pay4All/AdminPage.php:215
+msgid "Paiement en retard"
+msgstr "Payment overdue"
+
+#: src/Pay4All/AdminPage.php:217
+msgid "Suspendu"
+msgstr "Suspended"
+
+#: src/Pay4All/AdminPage.php:220
+msgid "En attente de l'installation"
+msgstr "Awaiting installation"
+
+#: src/Pay4All/AdminPage.php:221
+msgid "En attente de souscription"
+msgstr "Awaiting subscription"
+
+#: src/Pay4All/AdminPage.php:222
+msgid "Inconnu"
+msgstr "Unknown"
+
+#: src/Pay4All/AdminPage.php:41
+msgid "Licence Pay4All"
+msgstr "Pay4All license"
+
+#: src/Pay4All/AdminPage.php:45
+msgid "WordPress Multisite n'est pas pris en charge pour la gestion des licences en V1. Activez le plugin par site."
+msgstr "WordPress Multisite is not supported for license management in V1. Activate the plugin per site."
+
+#: src/Pay4All/AdminPage.php:66
+msgid "Statut Pay4All"
+msgstr "Pay4All status"
+
+#: src/Pay4All/AdminPage.php:70
+msgid "TWINT visible au checkout"
+msgstr "TWINT visible at checkout"
+
+#: src/Pay4All/AdminPage.php:81
+msgid "Identifiant d'installation"
+msgstr "Installation identifier"
+
+#: src/Pay4All/Cron.php:30
+msgid "Pay4All — toutes les 48 heures"
+msgstr "Pay4All — every 48 hours"
+
+#: src/Support/Cipher.php:30
+#: src/Support/Cipher.php:61
+msgid "The constant LOGGED_IN_KEY is missing."
+msgstr "The constant LOGGED_IN_KEY is missing."
+
+#: src/Support/Cipher.php:34
+#: src/Support/Cipher.php:65
+msgid "The constant LOGGED_IN_SALT is missing."
+msgstr "The constant LOGGED_IN_SALT is missing."
+
+#: src/Support/Cipher.php:38
+#: src/Support/Cipher.php:69
+msgid "OpenSSL not activated."
+msgstr "OpenSSL not activated."
+
+#: src/Support/WpBridge.php:26
+msgid "Upload"
+msgstr "Upload"
+
+#: src/Update/LicenseManager.php:112
+msgid "License removed."
+msgstr "License removed."
+
+#: src/Update/LicenseManager.php:126
+msgid "License active."
+msgstr "License active."
+
+#: src/Update/LicenseManager.php:96
+msgid "License saved."
+msgstr "License saved."
+
+#: src/Wallet/TwintToken.php:30
+#: src/Woo/frontend.php:12
+msgid "TWINT: %1$s"
+msgstr "TWINT: %1$s"
+
+#: src/Wallet/WalletPaymentHandler.php:256
+msgid "Registration"
+msgstr "Registration"
+
+#: src/Wallet/WalletPaymentHandler.php:258
+msgid "Alias payment"
+msgstr "Alias payment"
+
+#: src/Wallet/WalletPaymentHandler.php:261
+msgid "Payment"
+msgstr "Payment"
+
+#: src/Wallet/WalletPaymentHandler.php:269
+msgid "Pending"
+msgstr "Pending"
+
+#: src/Wallet/WalletPaymentHandler.php:271
+msgid "Captured"
+msgstr "Captured"
+
+#: src/Wallet/WalletPaymentHandler.php:273
+#: src/Backend/ConfigPage.php:531
+msgid "Failed"
+msgstr "Failed"
+
+#: src/Wallet/WalletPaymentHandler.php:275
+#: src/Backend/ConfigPage.php:539
+msgid "Cancelled"
+msgstr "Cancelled"
+
+#: src/Wallet/WalletPaymentHandler.php:277
+msgid "Authorized"
+msgstr "Authorized"
+
+msgid "There was a problem with in the request. Please check the order status or contact the shop administrator."
+msgstr "There was a problem with in the request. Please check the order status or contact the shop administrator."
+
+msgid "An error occurred. Please check the order status or contact the shop administrator."
+msgstr "An error occurred. Please check the order status or contact the shop administrator."
+
+msgid "There was a problem in the request. Please try again or choose a different payment method."
+msgstr "There was a problem in the request. Please try again or choose a different payment method."
+
+msgid "There was a problem with the payment. Please try again or choose a different payment method."
+msgstr "There was a problem with the payment. Please try again or choose a different payment method."
+
+msgid "TWINT payment successful."
+msgstr "TWINT payment successful."
+
+msgid "Transaction cancelled by the customer."
+msgstr "Transaction cancelled by the customer."
+
+msgid "Error in TWINT transaction: %1$s"
+msgstr "Error in TWINT transaction: %1$s"
+
+msgid "Transaction unsuccessful. Status: %1$s"
+msgstr "Transaction unsuccessful. Status: %1$s"
+
+msgid "Changed payment method to %1$s."
+msgstr "Changed payment method to %1$s."
+
+msgid "Payment method could not be added"
+msgstr "Payment method could not be added"
+
+msgid "Successfully added new payment method"
+msgstr "Successfully added new payment method"
+
+#: src/Wallet/WalletSubscription.php:180
+msgid "No alias found."
+msgstr "No alias found."
+
+#: src/Wallet/WalletSubscription.php:185
+msgid "Recurring payment failed."
+msgstr "Recurring payment failed."
+
+#: templates/metabox/return-transactions.php:10
+msgid "Reference"
+msgstr "Reference"
+
+#: templates/metabox/return-transactions.php:11
+msgid "Type"
+msgstr "Type"
+
+#: templates/metabox/return-transactions.php:12
+msgid "Amount"
+msgstr "Amount"
+
+#: templates/metabox/return-transactions.php:13
+msgid "Fee"
+msgstr "Fee"
+
+#: templates/metabox/return-transactions.php:9
+msgid "Date"
+msgstr "Date"
+
+#: templates/wizard/direct-page-1.php:14
+#: templates/wizard/twnt-page-1.php:14
+msgid "Enter the license key"
+msgstr "Enter the license key"
+
+#: templates/wizard/direct-page-1.php:4
+#: templates/wizard/twnt-page-1.php:4
+msgid "1. Enter license key"
+msgstr "1. Enter license key"
+
+#: templates/wizard/direct-page-1.php:9
+#: templates/wizard/twnt-page-1.php:9
+msgid "Please enter the plugin license key you received by email. You can always find your license keys in your account at %1$spay4all.net%2$s."
+msgstr "Please enter the plugin license key you received by email. You can always find your license keys in your account at %1$spay4all.net%2$s."
+
+#: templates/wizard/direct-page-2.php:15
+msgid "Store UUID"
+msgstr "Store UUID"
+
+#: templates/wizard/direct-page-2.php:17
+msgid "The UUID of your store can be found in the TWINT account by selecting your shop on the page <strong>STORES > [edit store button]</strong>. If the list of stores is empty you will first have to create a store."
+msgstr "The UUID of your store can be found in the TWINT account by selecting your shop on the page <strong>STORES > [edit store button]</strong>. If the list of stores is empty you will first have to create a store."
+
+#: templates/wizard/direct-page-2.php:21
+msgid "Enter the store UUID"
+msgstr "Enter the store UUID"
+
+#: templates/wizard/direct-page-2.php:29
+msgid "Certificate passphrase"
+msgstr "Certificate passphrase"
+
+#: templates/wizard/direct-page-2.php:31
+msgid "The password for the certificate which was set in the TWINT account when the certificate was created. This is not the password for the TWINT account. Please only use the following special characters in your password: ~!@#%^*_+-={}[]:,./<br>If you forgot the password for your certificate or if you used any special character which is not allowed, you can contact TWINT to create a new certificate: <a href=\"mailto:support@twint.ch\">support@twint.ch</a>"
+msgstr "The password for the certificate which was set in the TWINT account when the certificate was created. This is not the password for the TWINT account. Please only use the following special characters in your password: ~!@#%^*_+-={}[]:,./<br>If you forgot the password for your certificate or if you used any special character which is not allowed, you can contact TWINT to create a new certificate: <a href=\"mailto:support@twint.ch\">support@twint.ch</a>"
+
+#: templates/wizard/direct-page-2.php:35
+msgid "Enter the certificate password"
+msgstr "Enter the certificate password"
+
+#: templates/wizard/direct-page-2.php:4
+msgid "2. Enter TWINT credentials"
+msgstr "2. Enter TWINT credentials"
+
+#: templates/wizard/direct-page-2.php:44
+msgid "Cash Register ID"
+msgstr "Cash Register ID"
+
+#: templates/wizard/direct-page-2.php:46
+msgid "Choose any ID to identify transactions from your sales point in the TWINT backend. You can choose any name but names have to be different for shops which use the same TWINT account."
+msgstr "Choose any ID to identify transactions from your sales point in the TWINT backend. You can choose any name but names have to be different for shops which use the same TWINT account."
+
+#: templates/wizard/direct-page-2.php:50
+msgid "Enter a cash register ID"
+msgstr "Enter a cash register ID"
+
+#: templates/wizard/direct-page-2.php:8
+msgid "Enter the information below after you created a new store in the %1$sTWINT%2$s portal."
+msgstr "Enter the information below after you created a new store in the %1$sTWINT%2$s portal."
+
+#: templates/wizard/direct-page-3.php:27
+msgid "Upload file"
+msgstr "Upload file"
+
+#: templates/wizard/direct-page-3.php:4
+msgid "3. Convert the TWINT certificate"
+msgstr "3. Convert the TWINT certificate"
+
+#: templates/wizard/direct-page-3.php:41
+msgid "Certificate file exists. Upload a new certificate if the current certificate has expired."
+msgstr "Certificate file exists. Upload a new certificate if the current certificate has expired."
+
+#: templates/wizard/direct-page-3.php:44
+msgid "Use existing certificate file"
+msgstr "Use existing certificate file"
+
+#: templates/wizard/direct-page-3.php:9
+msgid "Upload the certificate you downloaded from your TWINT account in p12 format to automatically convert it.<br><br>If automatic conversion fails you will have to manually convert the certificate to PEM format and either rename it twint.txt and use the upload button or directly upload the renamed file twint.pem to the directory wp-content/uploads/t4a_twint.<br><br>Read the %1$s documentation %2$s for more information."
+msgstr "Upload the certificate you downloaded from your TWINT account in p12 format to automatically convert it.<br><br>If automatic conversion fails you will have to manually convert the certificate to PEM format and either rename it twint.txt and use the upload button or directly upload the renamed file twint.pem to the directory wp-content/uploads/t4a_twint.<br><br>Read the %1$s documentation %2$s for more information."
+
+#: templates/wizard/direct-page-4.php:12
+msgid "Enroll"
+msgstr "Enroll"
+
+#: templates/wizard/direct-page-4.php:4
+msgid "4. Enroll cash register"
+msgstr "4. Enroll cash register"
+
+#: templates/wizard/direct-page-4.php:7
+msgid "Click the button below to enroll the cash register and complete the setup.<br><br>The (virtual) cash register has to be enrolled once before you can use TWINT on the checkout page. If you change the register ID you will have to enroll the cash register again. If enrolment fails either store UUID or certificate password is not correct or the certificate has not been correctly converted."
+msgstr "Click the button below to enroll the cash register and complete the setup.<br><br>The (virtual) cash register has to be enrolled once before you can use TWINT on the checkout page. If you change the register ID you will have to enroll the cash register again. If enrolment fails either store UUID or certificate password is not correct or the certificate has not been correctly converted."
+
+#: templates/wizard/direct-page-5.php:10
+#: templates/wizard/twnt-page-4.php:9
+msgid "The setup for the TWINT plugin is complete. You can now activate the payment method on the WooCommerce checkout and make a test payment."
+msgstr "The setup for the TWINT plugin is complete. You can now activate the payment method on the WooCommerce checkout and make a test payment."
+
+#: templates/wizard/direct-page-5.php:13
+#: templates/wizard/twnt-page-4.php:12
+msgid "Enable gateway"
+msgstr "Enable gateway"
+
+#: templates/wizard/direct-page-5.php:14
+#: templates/wizard/twnt-page-4.php:13
+msgid "Enable TWINT on the WooCommerce checkout"
+msgstr "Enable TWINT on the WooCommerce checkout"
+
+#: templates/wizard/direct-page-5.php:5
+#: templates/wizard/twnt-page-4.php:4
+msgid "The following settings apply to the WooCommerce checkout."
+msgstr "The following settings apply to the WooCommerce checkout."
+
+#: templates/wizard/direct-page-5.php:8
+#: templates/wizard/twnt-page-4.php:7
+msgid "Setup complete"
+msgstr "Setup complete"
+
+#: templates/wizard/footer-direct.php:4
+#: templates/wizard/footer-twnt.php:4
+msgid "Back"
+msgstr "Back"
+
+#: templates/wizard/footer-direct.php:6
+#: templates/wizard/footer-twnt.php:6
+msgid "Next"
+msgstr "Next"
+
+#: templates/wizard/footer-direct.php:8
+#: templates/wizard/footer-twnt.php:8
+msgid "Close"
+msgstr "Close"
+
+#: templates/wizard/footer-twnt.php:12
+msgid "Process TWINT payments on your server (not recommended)"
+msgstr "Process TWINT payments on your server (not recommended)"
+
+#: templates/wizard/integration-selector.php:11
+msgid "Recommended"
+msgstr "Recommended"
+
+#: templates/wizard/integration-selector.php:16
+msgid "TWINT integration via twnt"
+msgstr "TWINT integration via twnt"
+
+#: templates/wizard/integration-selector.php:18
+msgid "<strong>Best performance</strong>: does not depend on the server of your webhosting. The payment process takes place on the secure servers of twnt."
+msgstr "<strong>Best performance</strong>: does not depend on the server of your webhosting. The payment process takes place on the secure servers of twnt."
+
+#: templates/wizard/integration-selector.php:19
+msgid "Less computation load on your own server / online shop."
+msgstr "Less computation load on your own server / online shop."
+
+#: templates/wizard/integration-selector.php:20
+msgid "Environment-independent payment process: Less plugin and theme conflicts."
+msgstr "Environment-independent payment process: Less plugin and theme conflicts."
+
+#: templates/wizard/integration-selector.php:21
+msgid "High security standards for communication with TWINT and saving credentials."
+msgstr "High security standards for communication with TWINT and saving credentials."
+
+#: templates/wizard/integration-selector.php:24
+msgid "Supports <strong>subscription payments</strong> for %1$sWoo Subscriptions%2$s."
+msgstr "Supports <strong>subscription payments</strong> for %1$sWoo Subscriptions%2$s."
+
+#: templates/wizard/integration-selector.php:26
+msgid "Allows customers to save TWINT as a payment method for future purchases."
+msgstr "Allows customers to save TWINT as a payment method for future purchases."
+
+#: templates/wizard/integration-selector.php:3
+msgid "Select integration"
+msgstr "Select integration"
+
+#: templates/wizard/integration-selector.php:36
+msgid "TWINT integration on your server"
+msgstr "TWINT integration on your server"
+
+#: templates/wizard/integration-selector.php:38
+msgid "The payment process takes place on your server."
+msgstr "The payment process takes place on your server."
+
+#: templates/wizard/integration-selector.php:39
+msgid "The performance of the payment process depends on the performance of your server."
+msgstr "The performance of the payment process depends on the performance of your server."
+
+#: templates/wizard/integration-selector.php:4
+msgid "Choose whether you want to make the integration via our servers for the best performance or to run the payment process on your own server. You can change the settings later."
+msgstr "Choose whether you want to make the integration via our servers for the best performance or to run the payment process on your own server. You can change the settings later."
+
+#: templates/wizard/integration-selector.php:40
+msgid "Security depends on your WordPress installation and the webhosting."
+msgstr "Security depends on your WordPress installation and the webhosting."
+
+#: templates/wizard/navigation-direct.php:4
+#: templates/wizard/navigation-twnt.php:4
+msgid "License"
+msgstr "License"
+
+#: templates/wizard/navigation-direct.php:5
+#: src/Backend/ConfigPage.php:339
+msgid "TWINT credentials"
+msgstr "TWINT credentials"
+
+#: templates/wizard/navigation-direct.php:6
+msgid "Convert certificate"
+msgstr "Convert certificate"
+
+#: templates/wizard/navigation-direct.php:7
+msgid "Enroll cash register"
+msgstr "Enroll cash register"
+
+#: templates/wizard/navigation-twnt.php:5
+msgid "API credentials"
+msgstr "API credentials"
+
+#: templates/wizard/navigation-twnt.php:6
+msgid "Select TWINT store"
+msgstr "Select TWINT store"
+
+#: templates/wizard/twnt-page-2.php:12
+msgid "2. Enter API credentials"
+msgstr "2. Enter API credentials"
+
+#: templates/wizard/twnt-page-2.php:14
+msgid "Enter the API credentials for connecting to twnt."
+msgstr "Enter the API credentials for connecting to twnt."
+
+#: templates/wizard/twnt-page-2.php:20
+msgid "API token"
+msgstr "API token"
+
+#: templates/wizard/twnt-page-2.php:24
+msgid "You can create API tokens in your account at %1$spay4all.net%2$s on the page <strong>Settings > API settings</strong>."
+msgstr "You can create API tokens in your account at %1$spay4all.net%2$s on the page <strong>Settings > API settings</strong>."
+
+#: templates/wizard/twnt-page-2.php:37
+msgid "Please contact your webhosting company to activate OpenSSL for your hosting"
+msgstr "Please contact your webhosting company to activate OpenSSL for your hosting"
+
+#: templates/wizard/twnt-page-2.php:48
+msgid "The saved API token could not be decrypted. Please save the API token again. Error message: %1$s"
+msgstr "The saved API token could not be decrypted. Please save the API token again. Error message: %1$s"
+
+#: templates/wizard/twnt-page-2.php:53
+msgid "Enter the API token"
+msgstr "Enter the API token"
+
+#: templates/wizard/twnt-page-2.php:62
+msgid "API webhook key"
+msgstr "API webhook key"
+
+#: templates/wizard/twnt-page-2.php:66
+msgid "You can generate the API webhook key in your account at %1$spay4all.net%2$s on the page <strong>Settings > API settings</strong>."
+msgstr "You can generate the API webhook key in your account at %1$spay4all.net%2$s on the page <strong>Settings > API settings</strong>."
+
+#: templates/wizard/twnt-page-2.php:70
+msgid "Enter the API webhook key"
+msgstr "Enter the API webhook key"
+
+#: templates/wizard/twnt-page-3.php:16
+msgid "Add new store"
+msgstr "Add new store"
+
+#: templates/wizard/twnt-page-3.php:19
+msgid "Load stores"
+msgstr "Load stores"
+
+#: templates/wizard/twnt-page-3.php:4
+msgid "3. Select store"
+msgstr "3. Select store"
+
+#: templates/wizard/twnt-page-3.php:8
+msgid "Select the TWINT store to connect to. You can add new stores by clicking the button below or in your account at %1$spay4all.net%2$s"
+msgstr "Select the TWINT store to connect to. You can add new stores by clicking the button below or in your account at %1$spay4all.net%2$s"
+
+#: templates/wizard/wizard.php:10
+msgid "TWINT Setup Assistant"
+msgstr "TWINT Setup Assistant"
+
+#: templates/wizard/wizard.php:18
+msgid "Restart"
+msgstr "Restart"
+
+#: templates/wizard/wizard.php:21
+msgid "Cancel setup"
+msgstr "Cancel setup"
+
+#: templates/wizard/wizard.php:55
+msgid "<strong>Caution:</strong> You are using the direct integration, which performs the entire TWINT payment process on your own server (<strong>not recommended</strong> - <a target=\"_blank\" href=\"https://docs.pay4all.net/integration-via-your-own-server-not-recommended/?lang=en\">click here to see why</a>)."
+msgstr "<strong>Caution:</strong> You are using the direct integration, which performs the entire TWINT payment process on your own server (<strong>not recommended</strong> - <a target=\"_blank\" href=\"https://docs.pay4all.net/integration-via-your-own-server-not-recommended/?lang=en\">click here to see why</a>)."
+
+#: templates/wizard/wizard.php:57
+msgid "Change to integration via twnt"
+msgstr "Change to integration via twnt"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Remboursement TWINT"
+msgstr "TWINT refund"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Historique des remboursements"
+msgstr "Refund history"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Montant"
+msgstr "Amount"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Motif"
+msgstr "Reason"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "reste %1$s sur %2$s"
+msgstr "%1$s remaining out of %2$s"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "reste"
+msgstr "remaining"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Motif (optionnel)"
+msgstr "Reason (optional)"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Rembourser via TWINT"
+msgstr "Refund via TWINT"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Transaction TWINT :"
+msgstr "TWINT transaction:"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Nonce invalide."
+msgstr "Invalid nonce."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Commande introuvable."
+msgstr "Order not found."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Échec du remboursement TWINT (exception) : %s"
+msgstr "TWINT refund failed (exception): %s"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Remboursement TWINT %1$s — %2$s — motif : %3$s"
+msgstr "TWINT refund %1$s — %2$s — reason: %3$s"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Remboursement TWINT %1$s — %2$s."
+msgstr "TWINT refund %1$s — %2$s."
+
+#: src/Backend/WooTeaser.php:46
+#: src/Backend/WooTeaser.php:69
+msgid "TWINT pour WooCommerce"
+msgstr "TWINT for WooCommerce"
+
+#: src/Backend/WooTeaser.php:82
+msgid "Ce que Pay4All Pro ajoute pour WooCommerce"
+msgstr "What Pay4All Pro adds for WooCommerce"
+
+#: src/Backend/WooTeaser.php:86
+msgid "Passerelle TWINT WooCommerce"
+msgstr "TWINT WooCommerce gateway"
+
+#: src/Backend/WooTeaser.php:93
+msgid "Textes multilingues"
+msgstr "Multilingual texts"
+
+#: src/Backend/WooTeaser.php:100
+msgid "Auto-completion des commandes"
+msgstr "Order auto-completion"
+
+#: src/Backend/WooTeaser.php:107
+msgid "Remboursements TWINT"
+msgstr "TWINT refunds"
+
+#: src/Backend/WooTeaser.php:121
+msgid "Webhooks TWINT"
+msgstr "TWINT webhooks"
+
+#: src/Backend/ConfigPage.php
+msgid "Statut"
+msgstr "Status"
+
+#: src/Backend/ConfigPage.php
+msgid "Pay4All Shop"
+msgstr "Pay4All Shop"
+
+#: src/Backend/ConfigPage.php
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: src/Backend/ConfigPage.php
+msgid "Ouvrez le portail marchand TWINT."
+msgstr "Open the TWINT merchant portal."
+
+#: src/Backend/ConfigPage.php
+msgid "Afficher TWINT uniquement lorsque la devise du magasin est CHF"
+msgstr "Show TWINT only when the shop currency is CHF"
+
+#: src/Backend/ConfigPage.php
+msgid "Toutes devises"
+msgstr "All currencies"
+
+#. translators: %s: link to install Pay4All Shop
+msgid "Pay4All for TWINT requires %s or WooCommerce to be installed."
+msgstr "Pay4All for TWINT requires %s or WooCommerce to be installed."
+
+#: src/Backend/ConfigPage.php:1023
+msgid "Certificate upload failed."
+msgstr "Certificate upload failed."
+
+#: src/Backend/ConfigPage.php:1036
+msgid "Unsupported certificate format (\"%s\"). Use a .p12, .pfx, .pem or .txt file."
+msgstr "Unsupported certificate format (\"%s\"). Please upload a .p12, .pfx, .pem or .txt file."
+
+#: src/Backend/ConfigPage.php:1037
+#: src/Engine/Adapter/DomainEvents.php:94
+msgid "unknown"
+msgstr "unknown"
+
+#: src/Backend/ConfigPage.php:1047
+msgid "Unable to access the uploaded file."
+msgstr "Unable to access uploaded file."
+
+#: src/Backend/ConfigPage.php:1062
+msgid "OpenSSL is not enabled on the server."
+msgstr "OpenSSL is not enabled on the server."
+
+#: src/Backend/ConfigPage.php:1065
+msgid "The password does not match the certificate, or the file is corrupted."
+msgstr "The password does not match the certificate, or the file is corrupted."
+
+#: src/Backend/ConfigPage.php:1068
+msgid "The server could not read the uploaded file."
+msgstr "The server could not read the uploaded file."
+
+#: src/Backend/ConfigPage.php:1072
+msgid "Certificate conversion failed (%s)."
+msgstr "Certificate conversion failed (%s)."
+
+#: src/Backend/ConfigPage.php:1080
+msgid "Certificate converted and installed successfully."
+msgstr "Certificate successfully converted and installed."
+
+#: src/Backend/ConfigPage.php:111
+msgid "Setup"
+msgstr "Preparation"
+
+#: src/Backend/ConfigPage.php:112
+msgid "Credentials"
+msgstr "Credentials"
+
+#: src/Backend/ConfigPage.php:113
+#: src/Bootstrap.php:355
+#: src/Bootstrap.php:482
+#: src/Bootstrap.php:483
+msgid "Settings"
+msgstr "Settings"
+
+#: src/Backend/ConfigPage.php:115
+msgid "Status"
+msgstr "Status"
+
+#: src/Backend/ConfigPage.php:173
+msgid "Before you begin"
+msgstr "Before you begin"
+
+#: src/Backend/ConfigPage.php:175
+msgid "This wizard walks you through activating TWINT on your shop step by step. To complete the setup, you first need a TWINT merchant account with a shop created in it."
+msgstr "This assistant guides you step by step to enable TWINT on your store. To complete the setup, you must first have a TWINT merchant account and have created a store on it."
+
+#: src/Backend/ConfigPage.php:183
+msgid "Need help setting up your TWINT account and shop?"
+msgstr "Need help setting up your TWINT account and store?"
+
+#: src/Backend/ConfigPage.php:184
+msgid "Check out our video tutorials on pay4all.net"
+msgstr "Watch our video tutorials on pay4all.net"
+
+#: src/Backend/ConfigPage.php:191
+msgid "Create your TWINT account and shop"
+msgstr "Create your TWINT account and store"
+
+#: src/Backend/ConfigPage.php:194
+msgid "Create a TWINT account"
+msgstr "Create a TWINT account"
+
+#: src/Backend/ConfigPage.php:198
+msgid "Go to %s and click \"Sign up\" to open a TWINT merchant account. Provide your company details until the account is validated."
+msgstr "Go to %s then click \"Sign up\" to open a TWINT merchant account. Fill in your company details until the account is validated."
+
+#: src/Backend/ConfigPage.php:202
+msgid "To prepare"
+msgstr "To prepare"
+
+#: src/Backend/ConfigPage.php:202
+msgid "A recent bank statement of your business account in PDF format - required during signup to verify the IBAN TWINT will use for payouts."
+msgstr "A recent bank statement of your business account as PDF — required during signup to verify the IBAN where TWINT will deposit payments."
+
+#: src/Backend/ConfigPage.php:205
+msgid "Add a shop (\"Store\")"
+msgstr "Add a store (\"Store\")"
+
+#: src/Backend/ConfigPage.php:206
+msgid "Once signed in, open the STORES section of the portal and create a shop that matches your website. On validation, TWINT assigns a unique UID."
+msgstr "Once logged in, open the STORES section of the portal and create a store matching your website. Upon validation, TWINT assigns you a unique UID."
+
+#: src/Backend/ConfigPage.php:207
+msgid "Optional"
+msgstr "Optional"
+
+#: src/Backend/ConfigPage.php:207
+msgid "Your shop logo as an 800 x 400 px PNG. It is shown to customers during TWINT payment, but you can add it later from the portal."
+msgstr "Your store logo as a PNG, 800 × 400 px. It will be shown to customers during TWINT payment, but you can add it later from the portal."
+
+#: src/Backend/ConfigPage.php:210
+msgid "Generate the shop certificate"
+msgstr "Generate the store certificate"
+
+#: src/Backend/ConfigPage.php:211
+msgid "Still on the portal, a certificate will be generated for this shop. Set (and write down!) the password that protects it. Then download the generated .p12 file and keep it - you will need it in the next step."
+msgstr "Still on the portal, a certificate will be generated for this store. Set (and write down!) the password that protects it. Then download the generated .p12 file and keep it — you will need it in the next step."
+
+#: src/Backend/ConfigPage.php:217
+msgid "What you will need to provide"
+msgstr "What you will need to provide"
+
+#: src/Backend/ConfigPage.php:224
+msgid "The shop UID"
+msgstr "The store UID"
+
+#: src/Backend/ConfigPage.php:225
+msgid "Unique identifier tied to your TWINT shop."
+msgstr "Unique identifier associated with your TWINT store."
+
+#: src/Backend/ConfigPage.php:233
+msgid "The certificate file (.p12)"
+msgstr "The certificate file (.p12)"
+
+#: src/Backend/ConfigPage.php:234
+msgid "Downloaded from the TWINT portal, to be uploaded in the next step."
+msgstr "Downloaded from the TWINT portal, to upload in the next step."
+
+#: src/Backend/ConfigPage.php:242
+msgid "The certificate password"
+msgstr "The certificate password"
+
+#: src/Backend/ConfigPage.php:243
+msgid "The one you set when generating the certificate on the TWINT portal."
+msgstr "The one you set when creating the certificate on the TWINT portal."
+
+#: src/Backend/ConfigPage.php:252
+msgid "I have everything, continue →"
+msgstr "I have everything, let's continue →"
+
+#: src/Backend/ConfigPage.php:340
+msgid "Enter the information from your TWINT account (merchant portal)."
+msgstr "Enter the information from your TWINT account (merchant portal)."
+
+#: src/Backend/ConfigPage.php:343
+msgid "Email for system notifications"
+msgstr "Email for system notifications"
+
+#: src/Backend/ConfigPage.php:345
+msgid "Where to send notifications when TWINT fails. Defaults to the site administrator's email."
+msgstr "Address used for failure notifications from TWINT. Defaults to the site administrator's email."
+
+#: src/Backend/ConfigPage.php:349
+#: src/Backend/ConfigPage.php:732
+msgid "Shop UID"
+msgstr "Store UID"
+
+#: src/Backend/ConfigPage.php:351
+msgid "Available in the TWINT portal, on the \"STORES\" page via the edit button."
+msgstr "Available in the TWINT portal, on the \"STORES\" page, then the edit button."
+
+#: src/Backend/ConfigPage.php:355
+#: src/Backend/ConfigPage.php:735
+msgid "Register ID"
+msgstr "Store name"
+
+#: src/Backend/ConfigPage.php:357
+msgid "Free-form identifier TWINT uses to distinguish this point of sale."
+msgstr "Free-form identifier letting TWINT distinguish this point of sale."
+
+#: src/Backend/ConfigPage.php:362
+msgid "Certificate"
+msgstr "Certificate"
+
+#: src/Backend/ConfigPage.php:364
+msgid "A valid certificate is already installed. You can replace it below if needed."
+msgstr "A valid certificate is already installed. You can replace it below if needed."
+
+#: src/Backend/ConfigPage.php:366
+msgid "No certificate installed yet."
+msgstr "No certificate installed yet."
+
+#: src/Backend/ConfigPage.php:370
+msgid "Certificate file"
+msgstr "Certificate file"
+
+#: src/Backend/ConfigPage.php:375
+msgid "Choose a file"
+msgstr "Choose a file"
+
+#: src/Backend/ConfigPage.php:377
+#: src/Backend/ConfigPage.php:377
+msgid "No file selected"
+msgstr "No file selected"
+
+#: src/Backend/ConfigPage.php:379
+msgid "Use the certificate you downloaded from your TWINT account. The password below will be used to unlock it."
+msgstr "Use the certificate you downloaded from your TWINT account. The password below will be used to unlock it."
+
+#: src/Backend/ConfigPage.php:383
+msgid "Certificate password"
+msgstr "Certificate password"
+
+#: src/Backend/ConfigPage.php:385
+msgid "Password set when generating the certificate in the TWINT account."
+msgstr "Password set when generating the certificate in the TWINT account."
+
+#: src/Backend/ConfigPage.php:389
+msgid "OpenSSL is not enabled on the server; automatic conversion will not work. Import an already converted .pem file."
+msgstr "OpenSSL is not enabled on the server; automatic conversion won't work. Upload an already-converted .pem file."
+
+#: src/Backend/ConfigPage.php:406
+msgid "Connected to TWINT"
+msgstr "Connected to TWINT"
+
+#: src/Backend/ConfigPage.php:411
+#: src/Backend/ConfigPage.php:907
+#: src/Engine/Service/BackofficeTransactionService.php:74
+msgid "TWINT connection is up and running."
+msgstr "The connection to TWINT is operational."
+
+#: src/Backend/ConfigPage.php:419
+#: src/Backend/ConfigPage.php:907
+msgid "Connection test failed."
+msgstr "The connection test failed."
+
+#: src/Backend/ConfigPage.php:426
+msgid "No test has been run yet. Click the button below to save your credentials and verify the TWINT connection."
+msgstr "No test performed yet. Click the button below to save your credentials and verify the connection to TWINT."
+
+#: src/Backend/ConfigPage.php:432
+msgid "Test TWINT connection"
+msgstr "Test the connection to TWINT"
+
+#: src/Backend/ConfigPage.php:439
+msgid "← Previous"
+msgstr "← Previous"
+
+#: src/Backend/ConfigPage.php:443
+#: src/Backend/ConfigPage.php:602
+#: src/Backend/ConfigPage.php:673
+msgid "Save and continue →"
+msgstr "Save and continue →"
+
+#: src/Backend/ConfigPage.php:474
+msgid "On hold"
+msgstr "Pending"
+
+#: src/Backend/ConfigPage.php:475
+#: src/Backend/ConfigPage.php
+msgid "Processing"
+msgstr "In progress"
+
+#: src/Backend/ConfigPage.php:476
+msgid "Completed"
+msgstr "Completed"
+
+#: src/Backend/ConfigPage.php:501
+msgid "Order paid (physical product)"
+msgstr "Order paid (physical product)"
+
+#: src/Backend/ConfigPage.php:510
+msgid "Order paid (virtual product)"
+msgstr "Order paid (virtual product)"
+
+#: src/Backend/ConfigPage.php:519
+#: src/Backend/ConfigPage.php
+msgid "Deferred payment - awaiting confirmation"
+msgstr "Deferred payment (awaiting confirmation)"
+
+#: src/Backend/ConfigPage.php:528
+msgid "Payment failed"
+msgstr "Payment failed"
+
+#: src/Backend/ConfigPage.php:530
+#: src/Backend/ConfigPage.php:538
+msgid "Pending payment"
+msgstr "Awaiting payment"
+
+#: src/Backend/ConfigPage.php:536
+msgid "Payment cancelled"
+msgstr "Payment cancelled"
+
+#: src/Backend/ConfigPage.php:545
+msgid "Advanced settings"
+msgstr "Advanced settings"
+
+#: src/Backend/ConfigPage.php:546
+msgid "Technical settings you rarely need to change. Click a section to expand it."
+msgstr "Technical settings rarely to be modified. Click a section to expand it."
+
+#: src/Backend/ConfigPage.php:550
+msgid "Connection & network"
+msgstr "Connection & network"
+
+#: src/Backend/ConfigPage.php:557
+msgid "Payment timeout (s)"
+msgstr "Payment timeout (s)"
+
+#: src/Backend/ConfigPage.php:572
+msgid "Order verification (minutes)"
+msgstr "Order check (minutes)"
+
+#: src/Backend/ConfigPage.php:574
+msgid "Cron task that recovers payments whose confirmation failed. 0 = disabled."
+msgstr "Cron task that catches up on payments whose confirmation failed. 0 = disabled."
+
+#: src/Backend/ConfigPage.php:580
+msgid "Force cURL requests to IPv4"
+msgstr "Force cURL requests to IPv4"
+
+#: src/Backend/ConfigPage.php:586
+msgid "Proxy host"
+msgstr "Proxy host"
+
+#: src/Backend/ConfigPage.php:601
+#: src/Backend/ConfigPage.php:672
+msgid "← Previous step"
+msgstr "← Previous step"
+
+#: src/Backend/ConfigPage.php:621
+msgid "French"
+msgstr "French"
+
+#: src/Backend/ConfigPage.php:639
+msgid "Texts displayed by WooCommerce"
+msgstr "WooCommerce-displayed texts"
+
+#: src/Backend/ConfigPage.php:641
+msgid "Fill in the title, description and optional instructions for each language your site handles. The plugin automatically picks the right version based on the active language (WPML and Polylang compatible)."
+msgstr "Fill in the title, description and any instructions for each language supported by your site. The plugin automatically picks the right version for the active language (compatible with WPML and Polylang)."
+
+#: src/Backend/ConfigPage.php:659
+msgid "Displayed as the payment method name on the checkout page."
+msgstr "Shown as the payment method name on the checkout page."
+
+#: src/Backend/ConfigPage.php:664
+msgid "Short line shown under the title in the list of payment methods."
+msgstr "Short sentence shown under the title in the payment methods list."
+
+#: src/Backend/ConfigPage.php:716
+msgid "Plugin status"
+msgstr "Plugin status"
+
+#: src/Backend/ConfigPage.php:718
+#: src/Pay4All/AdminPage.php:85
+msgid "Plugin version"
+msgstr "Plugin version"
+
+#: src/Backend/ConfigPage.php:722
+#: src/Backend/ConfigPage.php:822
+#: src/Backend/ConfigPage.php:825
+msgid "Enabled"
+msgstr "Enabled"
+
+#: src/Backend/ConfigPage.php:722
+#: src/Pay4All/AdminPage.php:219
+msgid "Disabled"
+msgstr "Disabled"
+
+#: src/Backend/ConfigPage.php:724
+msgid "Detected language"
+msgstr "Detected language"
+
+#: src/Backend/ConfigPage.php:730
+msgid "TWINT connection"
+msgstr "Connection to TWINT"
+
+#: src/Backend/ConfigPage.php:733
+msgid "missing"
+msgstr "missing"
+
+#: src/Backend/ConfigPage.php:738
+msgid "Certificate installed"
+msgstr "Certificate installed"
+
+#: src/Backend/ConfigPage.php:740
+#: src/Backend/ConfigPage.php:769
+msgid "Yes"
+msgstr "Yes"
+
+#: src/Backend/ConfigPage.php:740
+#: src/Backend/ConfigPage.php:797
+#: src/Backend/ConfigPage.php:807
+#: src/Backend/ConfigPage.php:822
+#: src/Backend/ConfigPage.php:825
+msgid "Missing"
+msgstr "Missing"
+
+#: src/Backend/ConfigPage.php:749
+msgid "Certificate expiration"
+msgstr "Certificate expiration"
+
+#: src/Backend/ConfigPage.php:753
+#: src/Pay4All/AdminPage.php:218
+msgid "Expired"
+msgstr "Expired"
+
+#: src/Backend/ConfigPage.php:757
+#: src/Backend/ConfigPage.php:762
+msgid "in %d days"
+msgstr "in %d days"
+
+#: src/Backend/ConfigPage.php:768
+msgid "Register connected to TWINT"
+msgstr "Cash register connected to TWINT"
+
+#: src/Backend/ConfigPage.php:769
+msgid "No"
+msgstr "No"
+
+#: src/Backend/ConfigPage.php:797
+#: src/Backend/ConfigPage.php:807
+msgid "Installed"
+msgstr "Installed"
+
+#: src/Backend/ConfigPage.php:800
+msgid "Install WooCommerce"
+msgstr "Install WooCommerce"
+
+#: src/Backend/ConfigPage.php:831
+msgid "Install Pay4All Shop"
+msgstr "Install Pay4All Shop"
+
+#: src/Backend/ConfigPage.php:826
+msgid "The simplest way to build an order form with built-in TWINT payment."
+msgstr "The simplest system to create an order form with integrated TWINT payment."
+
+#: src/Backend/ConfigPage.php:819
+msgid "Server environment"
+msgstr "Server environment"
+
+#: src/Backend/ConfigPage.php:821
+msgid "SOAP extension"
+msgstr "SOAP extension"
+
+#: src/Backend/ConfigPage.php:824
+msgid "OpenSSL extension"
+msgstr "OpenSSL extension"
+
+#: src/Backend/ConfigPage.php:827
+msgid "PHP version"
+msgstr "PHP version"
+
+#: src/Backend/ConfigPage.php:852
+#: src/Backend/ConfigPage.php:938
+#: src/Backend/ConfigPage.php:961
+msgid "Invalid security token, please try again."
+msgstr "Invalid security token, please try again."
+
+#: src/Backend/ConfigPage.php:893
+msgid "Unable to initialize the TWINT client. Check the certificate and its password."
+msgstr "Unable to initialize the TWINT client. Please check the certificate and its password."
+
+#: src/Backend/ConfigPage.php:955
+msgid "Settings saved."
+msgstr "Settings saved."
+
+#: src/Backend/ConfigPage.php:990
+msgid "Translations saved and TWINT enabled at checkout."
+msgstr "Translations saved and TWINT enabled at checkout."
+
+#: src/Backend/ConfigPage.php:857
+msgid "Disabling TWINT for WooCommerce..."
+msgstr "Disabling TWINT for WooCommerce…"
+
+#: src/Backend/ConfigPage.php:860
+msgid "Disable TWINT"
+msgstr "Disable TWINT"
+
+#: src/Backend/ConfigPage.php:1060
+msgid "TWINT enabled at WooCommerce checkout."
+msgstr "TWINT enabled on WooCommerce checkout."
+
+#: src/Backend/ConfigPage.php:1062
+msgid "TWINT disabled at WooCommerce checkout."
+msgstr "TWINT disabled on WooCommerce checkout."
+
+#: src/Bootstrap.php:266
+#: src/Bootstrap.php:274
+msgid "TWINT video guide"
+msgstr "TWINT video guide"
+
+#: src/Bootstrap.php:678
+msgid "Order status manually changed to \"Refunded\"."
+msgstr "Order status manually changed to \"Refunded\"."
+
+#: src/Bootstrap.php:687
+msgid "Automatic TWINT refund attempt failed: %s"
+msgstr "Automatic TWINT refund attempt failed: %s"
+
+#: src/Bootstrap.php:691
+msgid "TWINT refund triggered automatically after status change to \"Refunded\"."
+msgstr "TWINT refund triggered automatically following the status change to \"Refunded\"."
+
+#: src/Engine/Adapter/DomainEvents.php:276
+msgid "The TWINT payment is still in progress. If you confirmed it in the app, your order will be updated automatically within a few minutes."
+msgstr "Le paiement TWINT est toujours en cours. Si vous l'avez confirmé dans l'application, votre commande sera mise à jour automatiquement dans quelques minutes."
+
+#: src/Engine/Adapter/DomainEvents.php:92
+msgid "Paid via TWINT. Paid on %1$s. Customer IP address: %2$s."
+msgstr "Payment by TWINT. Paid on %1$s. Customer IP address: %2$s."
+
+#: src/Engine/Service/BackofficeTransactionService.php:70
+msgid "TWINT connection test failed. Check the certificate, password, and shop UID."
+msgstr "The TWINT connection test failed. Check the certificate, password and store UID."
+
+#: src/Pay4All/AdminPage.php:127
+msgid "Pay4All registration refused: %s"
+msgstr "Pay4All registration refused: %s"
+
+#: src/Pay4All/AdminPage.php:142
+msgid "Pay4All license activated. Status: %s."
+msgstr "Pay4All license activated. Status: %s."
+
+#: src/Pay4All/AdminPage.php:165
+msgid "Pay4All activation confirmed."
+msgstr "Pay4All activation confirmed."
+
+#: src/Pay4All/AdminPage.php:216
+msgid "Cancelled at the end of the period"
+msgstr "Cancelled at end of period"
+
+#: src/Pay4All/AdminPage.php:52
+msgid "The primary domain has changed: previously %1$s, currently %2$s. Click \"Check now\" or \"Add my domain\" to re-register it in Pay4All."
+msgstr "The main domain has changed: previously %1$s, now %2$s. Click \"Check now\" or \"Add my domain\" to re-register it in Pay4All."
+
+#: src/Pay4All/AdminPage.php:62
+msgid "Primary domain detected"
+msgstr "Main domain detected"
+
+#: src/Pay4All/AdminPage.php:72
+msgid "TWINT hidden at checkout"
+msgstr "TWINT hidden at checkout"
+
+#: src/Pay4All/AdminPage.php:77
+msgid "Last successful check"
+msgstr "Last successful check"
+
+#: src/Pay4All/AdminPage.php:90
+msgid "Last error"
+msgstr "Last error"
+
+#: src/Pay4All/FormDomainEvents.php:113
+msgid "TWINT payment confirmed on %s."
+msgstr "TWINT payment confirmed on %s."
+
+#: src/Pay4All/FormDomainEvents.php:125
+msgid "TWINT payment failed (%s)."
+msgstr "TWINT payment failed (%s)."
+
+#: src/Pay4All/FormIntegration.php:125
+msgid "Automated TWINT payment is not available: Pay4All license inactive."
+msgstr "Automated TWINT payment is not available: Pay4All license inactive."
+
+#: src/Pay4All/FormIntegration.php:152
+msgid "Unable to start the TWINT payment."
+msgstr "Unable to initiate TWINT payment."
+
+#: src/Pay4All/FormIntegration.php:91
+msgid "Pay for your order right now with the TWINT app. Payment status is confirmed automatically."
+msgstr "Pay your order right away with the TWINT app. The payment status is confirmed automatically."
+
+#: src/Pay4All/FormIntegration.php:94
+msgid "TWINT (immediate payment)"
+msgstr "TWINT (instant payment)"
+
+#: src/Pay4All/LicenseManager.php:79
+msgid "Domain not detectable."
+msgstr "Domain not detectable."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Total refunded"
+msgstr "Refunded total"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "This order has been fully refunded."
+msgstr "This order has been fully refunded."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "A TWINT refund can only be issued on an order whose payment status is \"paid\" or \"partially refunded\"."
+msgstr "TWINT refunds are only allowed on orders whose payment status is « paid » or « partially refunded »."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Cannot refund: no TWINT transaction ID is stored on this order. Issue the refund from the merchant TWINT app."
+msgstr "Refund not possible: no TWINT transaction identifier is stored on this order. Process the refund from the TWINT merchant app."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "The full order amount has already been refunded."
+msgstr "The full order amount has already been refunded."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "The refund is sent to TWINT. Leave the field empty to refund the remaining amount (%1$s %2$s), or enter a smaller amount."
+msgstr "The refund is sent to TWINT. Leave the field empty to refund the remaining balance (%1$s %2$s) or enter a smaller amount."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Amount to refund"
+msgstr "Amount to refund"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "e.g. damaged item, customer cancellation..."
+msgstr "e.g. damaged item, customer cancellation…"
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Permission denied."
+msgstr "Permission denied."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "No TWINT transaction ID found on this order."
+msgstr "No TWINT transaction identifier found on this order."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "The full amount has already been refunded."
+msgstr "The full amount has already been refunded."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Missing configuration: TWINT merchant ID (T4A_MERCHANT_UUID) is not defined."
+msgstr "Missing configuration: TWINT merchant identifier (T4A_MERCHANT_UUID) is not defined."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Unable to initialize the TWINT SOAP client. Check the certificate and password."
+msgstr "Unable to initialize the TWINT (SOAP) client. Please check the certificate and password."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "TWINT refund failed (%s)."
+msgstr "The TWINT refund failed (%s)."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "TWINT refund failed. Check the Pay4All log for details."
+msgstr "The TWINT refund failed. Check the Pay4All log for details."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Refund completed. The order is now fully refunded."
+msgstr "Refund processed. The order is now fully refunded."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Refund completed successfully (%s)."
+msgstr "Refund processed successfully (%s)."
+
+#: src/Pay4All/FormOrderRefund.php
+msgid "Confirm the refund? This action is irreversible on the TWINT side."
+msgstr "Confirm the refund? This action is irreversible on the TWINT side."
+
+#: src/Backend/WooTeaser.php:75
+msgid "The TWINT WooCommerce integration requires Pay4All Pro."
+msgstr "TWINT's WooCommerce integration requires Pay4All Pro."
+
+#: src/Backend/WooTeaser.php:78
+#. translators: %s: link to install Pay4All Shop
+msgid "The free Pay4All for TWINT plugin lets you accept TWINT payments inside %s. Pay4All Pro enables TWINT for WooCommerce."
+msgstr "The free Pay4All for TWINT plugin lets you accept TWINT payments inside %s. Pay4All Pro enables TWINT for WooCommerce."
+
+msgid "Download and try Pay4All Pro for 30 days."
+msgstr "Download and try Pay4All Pro for 30 days."
+
+#: src/Backend/WooTeaser.php:88
+msgid "TWINT shows up as a payment method in the classic checkout and in Checkout Blocks. HPOS-compatible (High-Performance Order Storage)."
+msgstr "TWINT appears as a payment method in the classic checkout and in Checkout Blocks. Compatible with HPOS (High-Performance Order Storage)."
+
+#: src/Backend/WooTeaser.php:95
+msgid "Set the TWINT method title and description separately in FR / DE / IT / EN. Works with WPML and Polylang: the page language switches automatically."
+msgstr "Configure the TWINT method's title and description separately in FR / DE / IT / EN. Compatible with WPML and Polylang: the page language switches automatically."
+
+#: src/Backend/WooTeaser.php:102
+msgid "Choose how TWINT-paid orders are handled: automatic move to \"Completed\" for virtual or downloadable products, \"Processing\" for physical ones."
+msgstr "Choose how orders paid via TWINT are processed: automatic move to \"Completed\" for virtual or downloadable products, \"Processing\" for physical products."
+
+#: src/Backend/WooTeaser.php:109
+msgid "The \"Refund\" button in WooCommerce automatically triggers the SOAP refund on TWINT. Mirrors the \"Refunded\" status when the admin flips the status manually."
+msgstr "The \"Refund\" button in WooCommerce automatically triggers the SOAP refund on the TWINT side. Mirrors the \"Refunded\" status when the admin switches the status manually."
+
+#: src/Backend/WooTeaser.php:114
+msgid "Background monitoring"
+msgstr "Background monitoring"
+
+#: src/Backend/WooTeaser.php:116
+msgid "Asynchronous tracking of pending TWINT payments. The customer does not wait for the SOAP polling to finish in their browser: the redirect is immediate."
+msgstr "Asynchronous tracking of pending TWINT payments. The customer does not wait for the SOAP polling to finish in their browser: the redirect is immediate."
+
+#: src/Backend/WooTeaser.php:123
+msgid "TWINT OUN and redirect callbacks are routed to WooCommerce automatically - no REST configuration required on the merchant portal side."
+msgstr "TWINT's OUN and redirect callbacks are routed to WooCommerce automatically — no REST configuration to set up in the merchant portal."
+
+#: src/Backend/WooTeaser.php:130
+msgid "Discover Pay4All Pro"
+msgstr "Discover Pay4All Pro"
+
+#: src/Backend/WooTeaser.php:135
+msgid "Pay4All Pro is distributed from Pay4All.net with a one-month free trial. No license key entry until the trial ends."
+msgstr "Pay4All Pro is distributed from Pay4All.net with a one-month free trial. No license entry required until the trial ends."
+
+#: src/Backend/ConfigPage.php
+msgid "Compatible plugins"
+msgstr "Compatible plugin"
+
+#: src/Backend/ConfigPage.php
+msgid "The paid %s add-on is required to enable the TWINT gateway at WooCommerce checkout."
+msgstr "The paid %s add-on is required to enable the TWINT gateway at WooCommerce checkout."
+
+#: src/Backend/ConfigPage.php
+msgid "The WooCommerce TWINT gateway is provided by the paid Pay4All Pro add-on."
+msgstr "The TWINT gateway for WooCommerce is provided by the paid Pay4All Pro add-on."
+
+#: src/Backend/ConfigPage.php
+msgid "Pay4All Shop order status after TWINT payment"
+msgstr "Pay4All Shop order status after TWINT payment"
+
+#: src/Backend/ConfigPage.php
+msgid "Choose the status the Pay4All Shop order should take as soon as the TWINT payment is confirmed."
+msgstr "Choose the status the Pay4All Shop order should switch to as soon as the TWINT payment is confirmed."
+
+#: src/Backend/ConfigPage.php
+msgid "Order containing only virtual products or tickets"
+msgstr "Order containing only virtual products or tickets"
+
+#: src/Backend/ConfigPage.php
+msgid "Applied only when every product in the order is virtual or a ticket. No logistical preparation is required, the order can be completed automatically."
+msgstr "Applied only when every product in the order is virtual or a ticket. No logistical preparation is required — the order can be completed automatically."
+
+#: src/Backend/ConfigPage.php
+msgid "Order containing at least one physical product"
+msgstr "Order containing at least one physical product"
+
+#: src/Backend/ConfigPage.php
+msgid "As soon as a single physical product is present, the order must be prepared and shipped before being marked completed."
+msgstr "As soon as a single physical product is present, the order must be prepared and shipped before being marked as completed."
+
+#: src/Backend/ConfigPage.php
+msgid "Awaiting pickup"
+msgstr "Awaiting pickup"
+
+#: src/Backend/ConfigPage.php
+msgid "Order statuses saved."
+msgstr "Order statuses saved."
+
+#: src/Backend/ConfigPage.php
+msgid "Order"
+msgstr "Order"
+
+#: src/Backend/ConfigPage.php
+msgid "New"
+msgstr "New"
+
+#: src/Backend/ConfigPage.php
+msgid "Shipped"
+msgstr "Shipped"
+
+#: src/Backend/ConfigPage.php
+msgid "WooCommerce order status after TWINT payment"
+msgstr "WooCommerce order status after TWINT payment"
+
+#: src/Backend/ConfigPage.php
+msgid "Sets which status the WooCommerce order moves to as soon as the TWINT payment is confirmed, based on product type and transaction outcome."
+msgstr "Defines which status the WooCommerce order switches to as soon as the TWINT payment is confirmed, depending on product type and transaction outcome."
+
+#: src/Backend/ConfigPage.php
+msgid "These statuses are applied to WooCommerce orders only when the paid %s add-on is active."
+msgstr "These statuses only apply to WooCommerce orders when the paid %s add-on is active."
+
+#: src/Backend/ConfigPage.php
+msgid "Order paid - physical product"
+msgstr "Paid order — physical product"
+
+#: src/Backend/ConfigPage.php
+msgid "Order paid - virtual / downloadable product"
+msgstr "Paid order — virtual / downloadable product"
+
+#: src/Backend/ConfigPage.php
+msgid "Recommended: \"Processing\" (the product needs to be shipped)."
+msgstr "Recommended: “In progress” (the product needs to be shipped)."
+
+#: src/Backend/ConfigPage.php
+msgid "Recommended: \"Completed\" (nothing to ship, the customer accesses the product immediately)."
+msgstr "Recommended: “Completed” (nothing to ship — the customer accesses the product immediately)."
+
+#: src/Backend/ConfigPage.php
+msgid "More settings"
+msgstr "More settings"
+
+#: src/Backend/ConfigPage.php
+msgid "Show / hide password"
+msgstr "Show / hide password"
+
+#: src/Backend/ConfigPage.php
+msgid "Pay4All Shop order status"
+msgstr "Pay4All Shop order status"
+
+#: src/Backend/ConfigPage.php
+msgid "WooCommerce order status"
+msgstr "WooCommerce order status"
+
+#: src/Backend/ConfigPage.php
+msgid "Check out the Pay4All tutorial."
+msgstr "Read the Pay4All tutorial."
+
+msgid "Order containing only virtual / downloadable products"
+msgstr "Order containing only virtual / downloadable products"
+

@@ -1,0 +1,99 @@
+/**
+ * SpicyHOF - Infinite Scroll Styles
+ */
+
+/* Hide traditional pagination buttons when infinite scroll is active */
+.spicyhof-infinite-active nav.woocommerce-pagination,
+.spicyhof-infinite-active .woocommerce-pagination,
+nav.woocommerce-pagination.spicyhof-hidden,
+.woocommerce-pagination.spicyhof-hidden {
+    display: none !important;
+}
+
+/* Infinite Scroll Status Container */
+.spicyhof-infinite-status {
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 30px auto 40px auto !important;
+    padding: 10px !important;
+    box-sizing: border-box !important;
+    clear: both !important;
+}
+
+/* Loading badge */
+.spicyhof-infinite-loading {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    padding: 10px 24px !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 30px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    color: #475569 !important;
+    animation: spicyhofFadeIn 0.25s ease !important;
+}
+
+/* Clean CSS Spinner */
+.spicyhof-spinner {
+    width: 20px !important;
+    height: 20px !important;
+    border: 2.5px solid #e2e8f0 !important;
+    border-top-color: #c61f31 !important; /* SpicyHOF brand red */
+    border-radius: 50% !important;
+    animation: spicyhofSpin 0.7s linear infinite !important;
+    display: inline-block !important;
+}
+
+@keyframes spicyhofSpin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes spicyhofFadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* End of Catalog Badge */
+.spicyhof-infinite-end {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    padding: 10px 22px !important;
+    background: #f8fafc !important;
+    border: 1px dashed #cbd5e1 !important;
+    border-radius: 20px !important;
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+    color: #64748b !important;
+    margin-top: 10px !important;
+    animation: spicyhofFadeIn 0.3s ease !important;
+}
+
+/* Retry Button */
+.spicyhof-infinite-retry {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px 22px !important;
+    background: #c61f31 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 20px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: background 0.2s ease !important;
+}
+
+.spicyhof-infinite-retry:hover {
+    background: #96101e !important;
+}

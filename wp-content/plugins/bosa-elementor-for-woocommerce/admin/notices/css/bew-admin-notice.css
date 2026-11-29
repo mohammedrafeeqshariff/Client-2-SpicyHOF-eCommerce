@@ -1,0 +1,489 @@
+/*bew notification style start*/
+.bew-notice {
+    display: -moz-flex;
+    display: -ms-flex;
+    display: -o-flex;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -ms-flex-wrap: wrap;
+    -o-flex-wrap: wrap;
+    flex-wrap: wrap;
+    gap: 20px;
+    row-gap: 25px;
+}
+@media only screen and (max-width: 992px) {
+    .bew-notice {
+        gap: 40px;
+    }
+}
+.display-grid {
+    display: -ms-grid;
+    display: grid;
+    gap: 30px;
+}
+.display-flex {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 30px;
+}
+.align-items-center {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.bew-notice p {
+    font-size: 14px;
+    line-height: 1.5em;
+    color: #6B6B80;
+}
+.bew-notice {
+    background-color: #ffffff;
+    margin: 40px 20px 0 0;
+    position: relative;
+    padding: 20px 30px 20px 21px;
+    border: 1px solid #d5d5d5;
+    -webkit-box-shadow: 0 1px 1px rgb(0 0 0 / 4%);
+    box-shadow: 0 1px 1px rgb(0 0 0 / 4%);
+    clear: right;
+    justify-content: space-between;
+}
+.left-thick-border {
+    border-left-color: #00a32a;
+    border-left-color: #7968e4;
+    border-width: 1px 1px 1px 4px;
+}
+.bew-notice .getting-img {
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+    text-align: right;
+}
+.bew-notice .getting-img img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+}
+.bew-notice .admin-notice-dismiss {
+    position: absolute;
+    top: 0;
+    right: 0px;
+    border: none;
+    margin: 0;
+    background: 0 0;
+    cursor: pointer;
+    text-decoration: none;
+    vertical-align: top;
+}
+.bew-notice .notice-dismiss {
+    padding: 5px;
+    text-decoration: none;
+}
+.bew-notice .getting-content .notice-sub-title {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 500;
+    background-color: #ad152b;
+    color: #fff;
+    padding: 6px 17px 7px;
+    border-radius: 30px;
+    margin: 0;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+.bew-notice .getting-content h2 {
+    margin-bottom: 20px;
+    margin-top: 0;
+    display: block;
+    line-height: 1.2;
+    padding: 0;
+}
+.bew-notice .getting-content h2.notice-title {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.bew-notice .getting-content .bew-demo-info-list {
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 15px;
+    list-style: none;
+}
+.bew-notice .getting-content .bew-demo-info-list li {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 8px;
+    font-size: 12px;
+    line-height: 1.4em;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 10px;
+    text-align: left;
+}
+.bew-notice .getting-content ul.bew-demo-info-list li:before {
+    content: "\2714";
+    font-weight: 700;
+    font-size: inherit;
+    color: #00a32a;
+}
+.bew-notice .getting-content .text {
+    margin: 0 0 20px;
+}
+.bew-notice .quick-link {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 15px;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+.bew-notice .button {
+    padding: 10px 24px;
+    margin: 0;
+    border: none;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: normal;
+    line-height: 1.3;
+    border-radius: 5px;
+    min-height: auto;
+    background-color: #7968e4;
+}
+
+.bew-notice .button.button-secondary {
+    background-color: transparent;
+    border: 1px solid #7968e4;
+    color: #7968e4;
+}
+.bew-notice .button:hover {
+    background: #624fe0;
+    border-color: #624fe0;
+    color: #fff;
+}
+.bew-notice .button.button-secondary:hover {
+    background: #624fe0;
+    border-color: #624fe0;
+    color: #fff;
+}
+.bew-notice .button.button-transparent {
+    background-color: transparent;
+    border: none;
+    color: #a7a7a7;
+    padding: 0;
+}
+.bew-notice .button.button-transparent:hover {
+    color: #624fe0;
+}
+.upgrade-to-pro .getting-content h2.notice-title {
+    margin-bottom: 10px;
+}
+.upgrade-to-pro .quick-link {
+    align-items: center;
+    gap: 10px 14px;
+}
+.upgrade-to-pro .remindme-button.button-secondary {
+    border-color: #b5b5b5;
+    color: #b5b5b5;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+.upgrade-to-pro .remindme-button.button-secondary:hover {
+    color: #624fe0;
+    background: transparent;
+}
+
+/*bew notification style end*/
+
+/*bew notification for rating style start*/
+.bew-rating-notice .getting-img {
+    flex-basis: 100px;
+    margin: 0;
+    text-align: center
+}
+.bew-rating-notice .getting-content h2.notice-title {
+    font-size: 24px;
+}
+.bew-rating-notice .getting-content p.text {
+    margin-bottom: 15px;
+}
+.bew-rating-notice .button {
+    padding: 10px 25px;
+    font-size: 13px;
+}
+.bew-rating-notice .button.button-transparent {
+    padding: 0;
+    min-height: auto;
+}
+.bew-rating-notice .bew-btn-wrapper {
+    margin: 0;
+    padding: 0;
+    width: initial;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+}
+.bew-rating-notice.notice .bew-btn-wrapper.button .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #7968e4;
+}
+.bew-rating-notice.notice .bew-btn-wrapper.button:hover .dashicons {
+    color: #624fe0;
+}
+.bew-rating-notice .bew-upgrade-pro:after {
+    content: "\279E";
+    margin-left: 5px;
+    font-weight: 700;
+}
+.bew-rating-notice .bew-top-dissmiss-btn,
+.bew-pro-notice .bew-top-dissmiss-btn {
+    color: #3c434a;
+    position: absolute;
+    top: 8px;
+    right: 35px;
+    border: none;
+    margin: 0;
+    padding: 5px 6px 2px;
+    background: 0 0;
+    cursor: pointer;
+    text-decoration: none;
+    vertical-align: top;
+    text-transform: capitalize;
+    font-size: 12px;
+}
+.bew-rating-notice .bew-top-dissmiss-btn:hover,
+.bew-pro-notice .bew-top-dissmiss-btn:hover {
+    color: #624fe0;
+}
+
+/*bew notification for rating style end*/
+
+@media only screen and (max-width: 768px) {
+    .bew-notice {
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        margin-right: 12px;
+        gap: 30px;
+    }
+    .bew-notice.upgrade-to-pro .getting-content {
+        order: 2;
+    }
+    .bew-notice .getting-content {
+        width: auto;
+        padding: 0;
+    }
+    .bew-notice .quick-link {
+        justify-content: center;
+    }
+    .upgrade-to-pro .getting-img {
+        -ms-flex-preferred-size: 180px;
+        flex-basis: 180px;
+
+    }
+}
+@media only screen and (max-width: 576px) {
+    .bew-notice .getting-content h2.notice-title {
+        font-size: 32px;
+
+    }
+    .bew-notice {
+        padding: 40px 20px;
+    }
+    .bew-notice p,
+    .bew-notice .getting-content .bew-demo-info-list li {
+        font-size: 14px;
+    }
+    .bew-notice .button {
+        font-size: 13px;
+    }
+    .upgrade-to-pro .getting-content h2.notice-title {
+        font-size: 22px;
+    }
+}
+
+@media only screen and (min-width: 769px) {
+
+    .bew-notice.updated.notice {
+        padding-left: 20px;
+    }
+    .bew-notice .getting-img {
+        -ms-flex-preferred-size: 100px;
+        flex-basis: 100px;
+        margin: 0;
+
+    }
+    .bew-rating-notice {
+        gap: 35px;
+        padding: 25px 20px 25px 20px;
+        justify-content: flex-start;
+    }
+    .bew-rating-notice .getting-img {
+        -ms-flex-preferred-size: 80px;
+        flex-basis: 80px;
+        margin: 0;
+        text-align: center;
+    }
+    .bew-notice .getting-content {
+        -webkit-box-flex: 1;
+        -ms-flex-positive: 1;
+        flex-grow: 1;
+        padding: 0;
+        width: min-content;
+        /*        max-width: 780px;*/
+    }
+    .bew-rating-notice .getting-content {
+        max-width: initial;
+    }
+
+    .bew-notice .getting-content h2 {
+        font-size: 20px;
+        margin-top: 0;
+        margin-bottom: 12px;
+    }
+    .bew-notice .getting-content h3 {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (min-width: 1400px) {
+    .bew-notice.bew-pro-notice .getting-img {
+        -ms-flex-preferred-size: 100px;
+        flex-basis: 100px;
+        margin: 0;
+    }
+    .bew-notice.bew-pro-notice .getting-content h2.notice-title {
+        font-size: 20px;
+    }
+    .bew-notice.bew-pro-notice .getting-content .bew-demo-info-list li {
+        font-size: 14px;
+    }
+    .bew-notice .button {
+        font-size: 13px;
+        padding: 9px 18px 10px 18px;
+    }
+}
+
+/*bew sale notice start*/
+.notice.bew-sale-notice {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    /* Right padding keeps the text clear of WordPress's dismiss X. */
+    padding: 14px 38px 14px 16px;
+    border-left: 4px solid #624fe0;
+    background: linear-gradient(90deg, #f4f2ff 0%, #ffffff 60%);
+}
+.notice.bew-sale-notice img {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+.notice.bew-sale-notice > div {
+    flex: 1;
+    min-width: 0;
+}
+.notice.bew-sale-notice p {
+    margin: 2px 0;
+}
+.notice.bew-sale-notice .bew-sale-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+}
+.notice.bew-sale-notice .bew-sale-countdown {
+    color: #624fe0;
+    font-weight: 600;
+    /* Equal-width digits so the text doesn't jitter as it ticks. */
+    font-variant-numeric: tabular-nums;
+}
+.notice.bew-sale-notice .button-primary {
+    background: #624fe0;
+    border-color: #624fe0;
+}
+.notice.bew-sale-notice .button-primary:hover,
+.notice.bew-sale-notice .button-primary:focus,
+.notice.bew-sale-notice .button-primary:active {
+    background: #7968e4;
+    border-color: #7968e4;
+}
+.notice.bew-sale-notice .button-primary:focus {
+    box-shadow: 0 0 0 1px #fff, 0 0 0 3px #624fe0;
+}
+/*bew sale notice end*/
+
+/*bew theme notice start*/
+.notice.bew-theme-notice h3 {
+    margin: .9em 0 .4em;
+    /* Keeps the title clear of the "Maybe later" button in the corner. */
+    padding-right: 140px;
+    font-size: 16px;
+    font-weight: 600;
+}
+.notice.bew-theme-notice .bew-theme-notice-later {
+    position: absolute;
+    top: 12px;
+    right: 48px;
+}
+/* Gray, never underlined or recoloured (WordPress's .button-link goes blue on hover/focus). */
+.notice.bew-theme-notice .bew-theme-notice-later,
+.notice.bew-theme-notice .bew-theme-notice-later:hover,
+.notice.bew-theme-notice .bew-theme-notice-later:active,
+.notice.bew-theme-notice .bew-theme-notice-later:focus {
+    color: #50575e;
+    text-decoration: none;
+}
+.notice.bew-theme-notice .bew-theme-notice-actions {
+    margin: 14px 0 12px;
+}
+/* BEW button look (same as .bew-button-primary / .bew-button-secondary on BEW's own
+   pages, whose stylesheet isn't loaded on Dashboard, Plugins or Themes). */
+.notice.bew-theme-notice .bew-theme-notice-actions .button {
+    /* content-box like BEW's own buttons (WordPress's .button is border-box), so they are 42px tall too. */
+    box-sizing: content-box;
+    min-height: 40px;
+    margin: 0 4px 0 0;
+    padding: 0 16px;
+    border: 1px solid #c3c4c7;
+    border-radius: 3px;
+    background: #f0f0f1;
+    color: #2c3338;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 2.92307692;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.notice.bew-theme-notice .bew-theme-notice-actions .button:hover,
+.notice.bew-theme-notice .bew-theme-notice-actions .button:focus {
+    border-color: #b4b4b4;
+    background: #dcdcde;
+    color: #1d2327;
+}
+.notice.bew-theme-notice .bew-theme-notice-actions .button-primary {
+    border-color: #7968e4;
+    background: #7968e4;
+    color: #fff;
+}
+.notice.bew-theme-notice .bew-theme-notice-actions .button-primary:hover,
+.notice.bew-theme-notice .bew-theme-notice-actions .button-primary:focus {
+    border-color: #624fe0;
+    background: #624fe0;
+    color: #fff;
+}
+.notice.bew-theme-notice .bew-theme-notice-actions .button:focus {
+    box-shadow: 0 0 0 1px #fff, 0 0 0 3px #7968e4;
+}
+/*bew theme notice end*/

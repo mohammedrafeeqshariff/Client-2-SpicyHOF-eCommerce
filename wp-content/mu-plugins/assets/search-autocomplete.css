@@ -1,0 +1,539 @@
+/**
+ * SpicyHOF - Clean, Modern E-Commerce Search Bar Styles
+ * Version 1.3.0 - Complete Clean Redesign
+ */
+
+/* 1. Header Layout & Contact Protection */
+.site-header .bottom-contact {
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    margin-left: 1.5rem !important;
+}
+
+.site-header .bottom-contact a,
+.site-header .bottom-contact .content,
+.site-header .bottom-contact .title,
+.site-header .bottom-contact .sub-title {
+    white-space: nowrap !important;
+    display: block !important;
+}
+
+.site-header .header-cat-search-form {
+    flex: 1 1 auto !important;
+    min-width: 200px !important;
+    max-width: 450px !important;
+    margin: 0 auto !important;
+}
+
+/* 2. Outer Form Container */
+.header-cat-search-form form,
+.header-search form {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    display: block !important;
+}
+
+/* 3. Completely Eliminate Legacy Theme Form Children & Pseudo Chevrons */
+.header-cat-search-form form div.d-inline-block,
+.header-cat-search-form form div.d-inline-block:after,
+.header-cat-search-form form div.position-relative:after,
+.header-cat-search-form form select.header-search-select,
+.header-cat-search-form form button.header-search-button,
+.header-search form select,
+.header-search form button.header-search-button,
+.header-cat-search-form form div:after,
+.header-cat-search-form form div:before,
+.header-cat-search-form form .spicy-search-bar-inner:after,
+.header-cat-search-form form .spicy-search-bar-inner:before,
+.header-cat-search-form form .spicy-search-submit:after,
+.header-cat-search-form form .spicy-search-submit:before,
+.header-cat-search-form form button:after,
+.header-cat-search-form form button:before {
+    display: none !important;
+    content: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    position: absolute !important;
+    pointer-events: none !important;
+    visibility: hidden !important;
+}
+
+/* 4. Unified Search Bar Inner (Clean Pill) */
+.spicy-search-bar-inner {
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    height: 42px !important;
+    background: #ffffff !important;
+    border: 2px solid #e2e8f0 !important;
+    border-radius: 22px !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04) !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.spicy-search-bar-inner:focus-within {
+    border-color: #c61f31 !important;
+    box-shadow: 0 0 0 3px rgba(198, 31, 49, 0.12) !important;
+}
+
+/* 5. Left Search Icon */
+.spicy-search-icon {
+    flex: 0 0 36px !important;
+    width: 36px !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #94a3b8 !important;
+    pointer-events: none !important;
+    padding-left: 6px !important;
+    box-sizing: border-box !important;
+}
+
+.spicy-search-icon svg {
+    width: 16px !important;
+    height: 16px !important;
+    fill: currentColor !important;
+}
+
+/* 6. Text Input */
+.spicy-search-bar-inner input.header-search-input {
+    flex: 1 1 auto !important;
+    width: 100% !important;
+    height: 100% !important;
+    padding: 0 6px 0 2px !important;
+    font-size: 14px !important;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    color: #1e293b !important;
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.spicy-search-bar-inner input.header-search-input::placeholder {
+    color: #94a3b8 !important;
+    font-size: 13.5px !important;
+}
+
+/* 7. Clear Button (only shown when typing) */
+.spicy-search-clear {
+    flex: 0 0 28px !important;
+    width: 28px !important;
+    height: 28px !important;
+    border: none !important;
+    background: transparent !important;
+    color: #94a3b8 !important;
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    display: none;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 14px !important;
+    line-height: 1 !important;
+    padding: 0 !important;
+    margin-right: 4px !important;
+    transition: color 0.15s ease, background 0.15s ease !important;
+}
+
+.spicy-search-clear:hover {
+    color: #c61f31 !important;
+    background: #fee2e2 !important;
+}
+
+/* 8. Right Search Submit Button (Solid Red Pill End) */
+.spicy-search-submit {
+    flex: 0 0 46px !important;
+    width: 46px !important;
+    height: 100% !important;
+    background-color: #c61f31 !important;
+    color: #ffffff !important;
+    border: none !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transition: background-color 0.15s ease !important;
+}
+
+.spicy-search-submit:hover {
+    background-color: #96101e !important;
+}
+
+.spicy-search-submit svg {
+    width: 15px !important;
+    height: 15px !important;
+    fill: #ffffff !important;
+}
+
+/* ==========================================================================
+   9. Autocomplete Dropdown Container
+   ========================================================================== */
+.header-cat-search-form form .spicy-search-dropdown,
+.header-search form .spicy-search-dropdown {
+    position: absolute !important;
+    top: calc(100% + 6px) !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.14), 0 4px 12px rgba(0, 0, 0, 0.04) !important;
+    z-index: 999999 !important;
+    overflow: hidden !important;
+    max-height: 480px !important;
+    display: none;
+    flex-direction: column !important;
+    animation: spicy-fade-in 0.15s ease-out !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+@keyframes spicy-fade-in {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Reset theme rules inside dropdown */
+.header-cat-search-form form .spicy-search-dropdown div,
+.header-search form .spicy-search-dropdown div {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: auto !important;
+    border: none !important;
+    position: static !important;
+    float: none !important;
+    box-sizing: border-box !important;
+}
+
+.header-cat-search-form form .spicy-search-dropdown div:after,
+.header-cat-search-form form .spicy-search-dropdown div:before,
+.header-search form .spicy-search-dropdown div:after,
+.header-search form .spicy-search-dropdown div:before {
+    display: none !important;
+    content: none !important;
+}
+
+/* 10. Dropdown Body - 100% Full Width */
+.header-cat-search-form form .spicy-dropdown-body,
+.header-search form .spicy-dropdown-body {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+    position: relative !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    max-height: 400px !important;
+    -webkit-overflow-scrolling: touch !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* 11. Suggestion Rows */
+.header-cat-search-form form .spicy-suggestion-item,
+.header-search form .spicy-suggestion-item {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 10px 14px !important;
+    text-decoration: none !important;
+    color: #1e293b !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    border-left: 3px solid transparent !important;
+    transition: background-color 0.12s ease, border-left-color 0.12s ease !important;
+    cursor: pointer !important;
+    background: #ffffff !important;
+}
+
+.header-cat-search-form form .spicy-suggestion-item:last-child,
+.header-search form .spicy-suggestion-item:last-child {
+    border-bottom: none !important;
+}
+
+.header-cat-search-form form .spicy-suggestion-item:hover,
+.header-cat-search-form form .spicy-suggestion-item.is-active,
+.header-search form .spicy-suggestion-item:hover,
+.header-search form .spicy-suggestion-item.is-active {
+    background-color: #f8fafc !important;
+    border-left-color: #c61f31 !important;
+}
+
+/* Product thumbnail */
+.header-cat-search-form form .spicy-item-thumb-box,
+.header-search form .spicy-item-thumb-box {
+    flex: 0 0 52px !important;
+    width: 52px !important;
+    height: 52px !important;
+    min-width: 52px !important;
+    max-width: 52px !important;
+    border-radius: 6px !important;
+    background-color: #f8f9fa !important;
+    border: 1px solid #edf2f7 !important;
+    margin-right: 12px !important;
+    overflow: hidden !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    position: relative !important;
+}
+
+.header-cat-search-form form .spicy-item-thumb-box img,
+.header-search form .spicy-item-thumb-box img {
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+/* Product information block */
+.header-cat-search-form form .spicy-item-info,
+.header-search form .spicy-item-info {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+    position: relative !important;
+}
+
+/* Brand & SKU meta row */
+.header-cat-search-form form .spicy-item-meta-row,
+.header-search form .spicy-item-meta-row {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    width: 100% !important;
+}
+
+.spicy-item-brand {
+    font-weight: 700 !important;
+    color: #64748b !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.4px !important;
+    font-size: 11px !important;
+}
+
+.spicy-item-sku,
+.spicy-item-category {
+    color: #64748b !important;
+    background: #f1f5f9 !important;
+    padding: 1px 6px !important;
+    border-radius: 4px !important;
+    font-size: 10.5px !important;
+    font-weight: 500 !important;
+    text-transform: lowercase !important;
+    letter-spacing: 0.2px !important;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+/* Product title */
+.header-cat-search-form form .spicy-item-title,
+.header-search form .spicy-item-title {
+    font-size: 13.5px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    line-height: 1.35 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    width: 100% !important;
+    display: block !important;
+    text-align: left !important;
+}
+
+/* Highlighted match */
+mark.spicy-hl {
+    background-color: #fee2e2 !important;
+    color: #b91c1c !important;
+    font-weight: 700 !important;
+    padding: 0 2px !important;
+    border-radius: 2px !important;
+}
+
+/* Price & stock row */
+.header-cat-search-form form .spicy-item-bottom-row,
+.header-search form .spicy-item-bottom-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    margin-top: 2px !important;
+    width: 100% !important;
+}
+
+.spicy-item-price {
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    color: #008000 !important;
+    line-height: 1.2 !important;
+}
+
+.spicy-stock-badge {
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    padding: 2px 7px !important;
+    border-radius: 10px !important;
+    line-height: 1.2 !important;
+    display: inline-block !important;
+}
+
+.spicy-stock-badge.in-stock {
+    background-color: #ecfdf5 !important;
+    color: #047857 !important;
+    border: 1px solid #d1fae5 !important;
+}
+
+/* 12. Dropdown States (Loading, Empty, Error) */
+.header-cat-search-form form .spicy-dropdown-loading,
+.header-cat-search-form form .spicy-dropdown-empty,
+.header-cat-search-form form .spicy-dropdown-error,
+.header-search form .spicy-dropdown-loading,
+.header-search form .spicy-dropdown-empty,
+.header-search form .spicy-dropdown-error {
+    padding: 24px 16px !important;
+    text-align: center !important;
+    color: #64748b !important;
+    font-size: 13px !important;
+    width: 100% !important;
+}
+
+.spicy-dropdown-empty p,
+.spicy-dropdown-error p {
+    margin: 0 0 4px 0 !important;
+    font-weight: 600 !important;
+    color: #334155 !important;
+}
+
+.spicy-dropdown-empty small,
+.spicy-dropdown-error small {
+    font-size: 12px !important;
+    color: #94a3b8 !important;
+}
+
+/* 13. Dropdown Footer */
+.header-cat-search-form form .spicy-dropdown-footer,
+.header-search form .spicy-dropdown-footer {
+    background: #f8fafc !important;
+    border-top: 1px solid #edf2f7 !important;
+    padding: 10px 14px !important;
+    text-align: center !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    box-sizing: border-box !important;
+    display: block !important;
+    position: relative !important;
+}
+
+.spicy-view-all-link {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    color: #c61f31 !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    background: none !important;
+    border: none !important;
+    width: 100% !important;
+    padding: 4px !important;
+    transition: color 0.15s ease !important;
+}
+
+.spicy-view-all-link:hover {
+    color: #96101e !important;
+    text-decoration: underline !important;
+}
+
+.spicy-view-all-link svg {
+    width: 14px !important;
+    height: 14px !important;
+    fill: currentColor !important;
+    transition: transform 0.15s ease !important;
+}
+
+.spicy-view-all-link:hover svg {
+    transform: translateX(3px) !important;
+}
+
+/* 14. Mobile Responsiveness */
+@media (max-width: 767px) {
+    .spicy-search-bar-inner {
+        height: 40px !important;
+    }
+
+    .header-cat-search-form form .spicy-search-dropdown,
+    .header-search form .spicy-search-dropdown {
+        position: fixed !important;
+        top: 60px !important;
+        left: 10px !important;
+        right: 10px !important;
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: none !important;
+        max-height: calc(100vh - 75px) !important;
+    }
+
+    .header-cat-search-form form .spicy-dropdown-body,
+    .header-search form .spicy-dropdown-body {
+        max-height: calc(100vh - 140px) !important;
+    }
+}
+
+/* 15. Global Page Title Banner: remove grey background, reduce size, clean text across all pages */
+.page-head,
+.page-header,
+.woocommerce-products-header,
+.inner-banner-wrap .breadcrumb-wrap {
+    background-color: transparent !important;
+    background: none !important;
+    padding-top: 24px !important;
+    padding-bottom: 8px !important;
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+.page-head .page-title,
+.page-header .page-title,
+.woocommerce-products-header .page-title,
+.wrap-detail-page .page-title,
+h1.page-title {
+    font-size: 22px !important;
+    font-weight: 500 !important;
+    color: #111827 !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+    letter-spacing: -0.2px !important;
+}

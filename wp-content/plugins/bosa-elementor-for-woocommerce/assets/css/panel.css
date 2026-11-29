@@ -1,0 +1,184 @@
+@font-face {
+    font-family: 'bew';
+    src: url('../fonts/bew.eot');
+    src: url('../fonts/bew.eot#iefix') format('embedded-opentype'),
+        url('../fonts/bew.woff') format('woff'),
+        url('../fonts/bew.ttf') format('truetype'),
+        url('../fonts/bew.svg#bew') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+[class^="bew-icon-"], [class*=" bew-icon-"] {
+    font-family: 'bew' !important;
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.bew-icon-cart:before { content: "\e909"; }
+.bew-icon-dropdown:before { content: "\e908"; }
+.bew-icon-account:before { content: "\e900"; }
+.bew-icon-search:before { content: "\e907"; }
+.bew-icon-compare:before { content: "\e905"; }
+.bew-icon-wishlist:before { content: "\e901"; }
+
+.bew-widget:after {
+    color: #ededed;
+    content: 'BEW';
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    font-size: 9px;
+    background-color: #616161;
+    font-weight: 400;
+    padding: 2px 4px;
+    line-height: 10px;
+    display: inline-block;
+    border-radius: 2px;
+    font-family: "Open Sans",Roboto,Helvetica,Arial,sans-serif;
+}
+
+.elementor-panel-category .elementor-element .eicon-carousel {
+  font-size: 40px;
+  line-height: 0;
+  vertical-align: middle;
+}
+
+.bew-pro-widget:after {
+    color: #ededed;
+    content: 'BEW Pro';
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    font-size: 9px;
+    background-color: #624fe0;
+    font-weight: 400;
+    padding: 2px 4px;
+    line-height: 10px;
+    display: inline-block;
+    border-radius: 2px;
+    font-family: "Open Sans",Roboto,Helvetica,Arial,sans-serif;
+}
+
+.bew-pro-widget-promotion:after {
+    color: #ededed;
+    content: 'BEW Pro';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    font-size: 9px;
+    background-color: #624fe0;
+    font-weight: 400;
+    padding: 2px 4px;
+    line-height: 10px;
+    display: inline-block;
+    border-radius: 2px;
+    font-family: "Open Sans",Roboto,Helvetica,Arial,sans-serif;
+}
+
+/* Locked "requires WooCommerce" tiles: tier badge top-left so the lock icon
+   (top-right, see below) never overlaps it. */
+.bew-woo-widget-promotion:after {
+    color: #ededed;
+    content: 'BEW';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    font-size: 9px;
+    background-color: #616161;
+    font-weight: 400;
+    padding: 2px 4px;
+    line-height: 10px;
+    display: inline-block;
+    border-radius: 2px;
+    font-family: "Open Sans",Roboto,Helvetica,Arial,sans-serif;
+}
+
+.bew-woo-widget-promotion.bew-woo-lock-pro:after {
+    content: 'BEW Pro';
+    background-color: #624fe0;
+}
+
+/* BEW Pro upgrade dialog button */
+#elementor-element--promotion__dialog .bew-go-pro-button-wrapper {
+    padding: 0 20px 20px;
+}
+
+#elementor-element--promotion__dialog .bew-go-pro-button-wrapper .bew-pro-urls {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    padding: 7px 25px;
+    border-radius: 3px;
+    border: none;
+    box-shadow: none;
+    color: #fff;
+    background-color: #7968e4;
+    cursor: pointer;
+    margin: 0;
+    text-align: center;
+    transition: all 0.4s;
+    text-decoration: none;
+}
+
+#elementor-element--promotion__dialog .bew-go-pro-button-wrapper .bew-pro-urls:hover {
+    background-color: #624fe0;
+}
+
+/* BEW brand purple on the CTA of Elementor's promotion card, for BEW tiles only
+   (bew-editor.js tags that one button with .bew-promo-cta). */
+.bew-promo-cta.MuiButton-root,
+a.bew-promo-cta {
+    background-color: #7968e4 !important;
+    color: #fff !important;
+}
+
+.bew-promo-cta.MuiButton-root:hover,
+.bew-promo-cta.MuiButton-root:focus-visible,
+a.bew-promo-cta:hover {
+    background-color: #624fe0 !important;
+    color: #fff !important;
+}
+
+.elementor-control-bew_section_pro .elementor-panel-heading:after {
+    content: url("data:image/svg+xml;utf8,<svg fill='%238382f3' aria-hidden='true' class='e-font-icon-svg e-fas-crown' viewBox='0 0 640 512' xmlns='http://www.w3.org/2000/svg'><path d='M528 448H112c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h416c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16zm64-320c-26.5 0-48 21.5-48 48 0 7.1 1.6 13.7 4.4 19.8L476 239.2c-15.4 9.2-35.3 4-44.2-11.6L350.3 85C361 76.2 368 63 368 48c0-26.5-21.5-48-48-48s-48 21.5-48 48c0 15 7 28.2 17.7 37l-81.5 142.6c-8.9 15.6-28.9 20.8-44.2 11.6l-72.3-43.4c2.7-6 4.4-12.7 4.4-19.8 0-26.5-21.5-48-48-48S0 149.5 0 176s21.5 48 48 48c2.6 0 5.2-.4 7.7-.8L128 416h384l72.3-192.8c2.5.4 5.1.8 7.7.8 26.5 0 48-21.5 48-48s-21.5-48-48-48z'></path></svg>");
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+}
+
+/* Instant-paint fallback for bew-editor.js's crown-to-lock swap. !important
+   overrides Elementor's own :hover crown color rule. */
+.elementor-element:has(.bew-pro-widget-promotion) > .eicon-upgrade-crown-full,
+.elementor-element:has(.bew-pro-widget-promotion):hover > .eicon-upgrade-crown-full,
+.elementor-element:has(.bew-pro-widget-promotion):focus > .eicon-upgrade-crown-full {
+    color: #ffffff !important;
+    position: absolute !important;
+    top: 5px !important;
+    right: 5px !important;
+}
+
+.elementor-element:has(.bew-pro-widget-promotion) > .eicon-upgrade-crown-full:before {
+    content: "\e96f" !important;
+}
+
+.elementor-element:has(.bew-woo-widget-promotion) > .eicon-upgrade-crown-full,
+.elementor-element:has(.bew-woo-widget-promotion):hover > .eicon-upgrade-crown-full,
+.elementor-element:has(.bew-woo-widget-promotion):focus > .eicon-upgrade-crown-full {
+    color: #ffffff !important;
+    position: absolute !important;
+    top: 5px !important;
+    right: 5px !important;
+}
+
+.elementor-element:has(.bew-woo-widget-promotion) > .eicon-upgrade-crown-full:before {
+    content: "\e96f" !important;
+}

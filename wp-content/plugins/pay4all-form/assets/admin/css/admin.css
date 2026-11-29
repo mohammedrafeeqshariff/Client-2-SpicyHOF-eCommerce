@@ -1,0 +1,587 @@
+/* Pay4All Form — Admin styles */
+
+/* NB : les règles CSS pour les pastilles rouges du menu Pay4All SHOP sont
+ * désormais émises globalement par `Menu::print_menu_badge_styles()` via
+ * `admin_head`, pour rester actives même sur les écrans où admin.css n'est
+ * pas enqueue (Dashboard, autres CPT, plugins tiers). Cf. Menu.php. */
+
+/* Builder */
+#p4all-builder{margin-bottom:8px}
+
+/* Form-level "Modes de paiement" metabox — visibility is derived from the
+ * delivery state (see bindFormPaymentsToggle in admin.js), NOT from Screen
+ * Options. Both rules use !important because we need to override whatever
+ * inline display WP Screen Options set on the postbox. */
+.postbox.p4all-hidden-by-delivery{display:none!important}
+.postbox.p4all-forced-visible{display:block!important}
+
+/* And hide the redundant Screen Options checkbox for this metabox, since
+ * its state has no effect anyway. Cleaner than leaving a dead toggle that
+ * confuses the merchant. */
+label[for="p4all_form_payments-hide"]{display:none!important}
+
+/* Form builder screen — the following metaboxes are structural, an admin
+ * would only break the UI by hiding them. Force them always visible and
+ * hide their Screen Options toggles so the state can't drift. Scoped to
+ * body.post-type-p4all_form so the same #slugdiv on other CPTs is left
+ * alone. */
+body.post-type-p4all_form #p4all_form_shortcode,
+body.post-type-p4all_form #p4all_form_builder,
+body.post-type-p4all_form #p4all_form_products,
+body.post-type-p4all_form #p4all_form_deliveries,
+body.post-type-p4all_form #p4all_form_display{display:block!important}
+body.post-type-p4all_form label[for="p4all_form_shortcode-hide"],
+body.post-type-p4all_form label[for="p4all_form_builder-hide"],
+body.post-type-p4all_form label[for="p4all_form_products-hide"],
+body.post-type-p4all_form label[for="p4all_form_deliveries-hide"],
+body.post-type-p4all_form label[for="p4all_form_display-hide"],
+body.post-type-p4all_form label[for="slugdiv-hide"]{display:none!important}
+
+/* Slug metabox is never useful for the form builder — the shortcode is the
+ * only public reference to a form. Hide the box and its Screen Options
+ * toggle so it doesn't clutter the UI. */
+body.post-type-p4all_form #slugdiv{display:none!important}
+.p4all-fields-list{list-style:none;padding:0;margin:0;border:1px dashed #ccd0d4;border-radius:6px;min-height:60px;background:#fdfdfd}
+.p4all-empty{padding:16px;text-align:center;color:#888}
+.p4all-field-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #eee;background:#fff;cursor:grab}
+.p4all-field-row:last-child{border-bottom:0}
+.p4all-field-row.is-disabled{opacity:.55}
+.p4all-field-row.is-dragging{opacity:.4}
+.p4all-field-row.is-drop-target{outline:2px dashed #2271b1;background:#eef4fb}
+
+/* Donation amounts list — mirrors the .p4all-fields-list pattern used by
+   the form builder : dashed container, white rows with a drag handle,
+   opacity + dashed-outline drop feedback. Kept visually identical so the
+   admin sees the same interaction across every drag-drop widget.       */
+.p4all-donation-amounts{list-style:none;padding:0;margin:0;border:1px dashed #ccd0d4;border-radius:6px;min-height:44px;background:#fdfdfd}
+.p4all-donation-amount-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #eee;background:#fff;cursor:grab}
+.p4all-donation-amount-row:last-child{border-bottom:0}
+.p4all-donation-amount-row.is-dragging{opacity:.4}
+.p4all-donation-amount-row.is-drop-target{outline:2px dashed #2271b1;background:#eef4fb}
+.p4all-donation-amount-row .p4all-donation-amount-input{width:120px}
+.p4all-donation-amount-row .p4all-donation-remove{margin-left:auto;color:#b32d2e;padding:2px;line-height:1}
+.p4all-donation-amount-row .p4all-donation-remove:hover{color:#8a1f1f}
+.p4all-handle{font-size:18px;color:#999;cursor:grab;user-select:none}
+.p4all-field-info{flex:1}
+.p4all-field-info strong{display:block}
+.p4all-field-type{display:block;font-size:11px;color:#888;font-family:Menlo,Consolas,monospace}
+.p4all-field-badges{display:flex;gap:4px}
+.p4all-badge{padding:2px 8px;border-radius:10px;font-size:11px;color:#fff}
+.p4all-badge-req{background:#d63638}
+.p4all-badge-off{background:#999}
+.p4all-badge-untrans{background:#fcf2d3;color:#8a5a00;font-weight:600}
+/* Neutral pill for the per-field desktop width (25/33/50/66/75/100 %) so it
+   sits next to the Modifier button without competing with the status badges
+   (required/off/untranslated) that live in .p4all-field-badges. */
+.p4all-badge-width{background:#eef1f4;color:#1d2327;font-weight:600;align-self:center}
+.p4all-field-actions{display:flex;gap:6px}
+/* Greyed-out × on strictly-locked default fields (firstname / lastname /
+   email / terms) : still visible so the affordance is discoverable, but
+   non-interactive so the merchant can't try to delete them. */
+.p4all-field-actions .button-link-delete[disabled],
+.p4all-field-actions .button-link-delete[aria-disabled="true"]{color:#a7aaad !important;border-color:#dcdcde !important;background:transparent !important;cursor:not-allowed;opacity:.55}
+.p4all-field-actions .button-link-delete[disabled]:hover,
+.p4all-field-actions .button-link-delete[aria-disabled="true"]:hover{background:transparent !important}
+
+.p4all-toolbar{display:flex;gap:8px;margin-top:12px;align-items:center}
+
+/* Language switcher above the field list */
+.p4all-lang-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;background:#f6f7f7;border:1px solid #d0d5dd;border-radius:8px;margin-bottom:10px}
+.p4all-lang-bar-label{font-weight:600;color:#444;margin-right:4px}
+.p4all-lang-btn{padding:4px 12px;font-size:12px}
+.p4all-lang-btn.is-active{background:var(--wp-admin-theme-color);color:#fff;border-color:var(--wp-admin-theme-color)}
+.p4all-lang-btn.is-active small{color:rgba(255,255,255,.8)}
+.p4all-lang-btn small{color:#888;font-weight:400}
+
+/* "Texte par défaut" hint above each translation input */
+.p4all-tr-hint{font-size:12px;color:#665665;font-style:italic;margin:2px 0 6px;padding:4px 8px;background:#fafafa;border-left:3px solid #d0d5dd;border-radius:0 4px 4px 0;word-break:break-word}
+
+/* Modal */
+.p4all-modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px}
+.p4all-modal{background:#fff;border-radius:8px;max-width:520px;width:100%;max-height:90vh;overflow:auto;padding:20px}
+.p4all-modal h2{margin:0 0 12px}
+.p4all-row{display:flex;flex-direction:column;margin-bottom:10px}
+.p4all-row label{font-weight:600;margin-bottom:4px;font-size:13px}
+.p4all-row input,.p4all-row textarea,.p4all-row select{width:100%;padding:6px 8px;border:1px solid #ccc;border-radius:4px;font-size:14px;font-family:inherit}
+.p4all-check{display:flex;align-items:center;gap:6px;margin:8px 0;font-size:13px}
+.p4all-modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+
+/* Sortable lists (products/deliveries on form) — full width of the metabox
+ * so the heading rows (4 language inputs side-by-side) and the product
+ * rows both have room to breathe. */
+.p4all-sortable{list-style:none;padding:0;margin:0;border:1px solid #ddd;border-radius:6px;background:#fff;width:100%}
+.p4all-sortable li{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid #eee;cursor:grab}
+.p4all-sortable li:last-child{border-bottom:0}
+.p4all-sortable li.is-dragging{opacity:.4}
+.p4all-sortable li.is-drop-target{outline:2px dashed #2271b1;background:#eef4fb}
+.p4all-sortable .p4all-remove{margin-left:auto}
+
+/* Section-heading rows inside the product layout list. The yellow tint is
+ * the only visual cue that distinguishes a heading row from a product row,
+ * since the "Titre" badge was removed. */
+.p4all-sortable li.p4all-layout-heading{background:#fffaf0;align-items:flex-start}
+/* All four languages on one line — each takes 25% of the available width.
+ * flex:1 1 25% gives an equal-share fallback (e.g. 50/50 if only two
+ * languages are activated) without forcing a fixed 4-column grid. */
+.p4all-heading-inputs{display:flex;flex-wrap:nowrap;gap:8px;flex:1;min-width:0}
+.p4all-heading-lang{flex:1 1 25%;min-width:0;display:flex;flex-direction:column;gap:2px}
+.p4all-heading-lang .p4all-lang-tag{font-size:10px;font-weight:600;color:#666;background:#eee;padding:2px 5px;border-radius:3px;align-self:flex-start}
+.p4all-heading-lang input[type="text"]{width:100%;min-width:0}
+.p4all-product-label{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* Draggable checkbox lists (payments + deliveries pickers on form). */
+.p4all-drag-list{list-style:none;padding:0;margin:0;border:1px solid #ddd;border-radius:6px;background:#fff;max-width:680px}
+.p4all-drag-list .p4all-drag-row{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid #eee}
+.p4all-drag-list .p4all-drag-row:last-child{border-bottom:0}
+.p4all-drag-list .p4all-drag-row .p4all-handle{cursor:grab;color:#999;font-size:18px;line-height:1;user-select:none;flex:0 0 auto}
+.p4all-drag-list .p4all-drag-row label{flex:1;cursor:pointer}
+.p4all-drag-list .p4all-drag-row.is-dragging{opacity:.4}
+.p4all-drag-list .p4all-drag-row.is-drop-above{box-shadow:inset 0 2px 0 0 #2271b1}
+.p4all-drag-list .p4all-drag-row.is-drop-below{box-shadow:inset 0 -2px 0 0 #2271b1}
+
+/* Order detail view */
+.p4all-order-view .p4all-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.p4all-card{background:#fff;border:1px solid #ccd0d4;border-radius:6px;padding:14px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
+.p4all-card h2,.p4all-card h3{margin-top:0}
+
+/* Order list */
+.p4all-status-pill{display:inline-block;padding:2px 10px;color:#fff;border-radius:10px;font-size:11px;font-weight:600}
+
+/* Notes */
+.p4all-notes-list{list-style:none;padding:0;margin:0;border:1px solid #eee;border-radius:4px}
+.p4all-notes-list li{padding:8px 10px;border-bottom:1px solid #f3f3f3}
+.p4all-notes-list li:last-child{border-bottom:0}
+.p4all-note-meta{font-size:11px;color:#888;margin-bottom:4px}
+.p4all-pill{display:inline-block;padding:1px 8px;border-radius:8px;font-size:10px;margin-left:6px}
+.p4all-pill-cust{background:#e7f1fb;color:#0a4b78}
+.p4all-pill-int{background:#f3f3f3;color:#665665}
+
+/* Dashboard */
+.p4all-dashboard .p4all-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:16px}
+.p4all-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 12px;background:#fff;border:1px solid #ccd0d4;border-radius:8px;text-decoration:none;color:#111;transition:.15s}
+.p4all-tile:hover{border-color:#2271b1;color:#2271b1}
+.p4all-tile-num{font-size:32px;font-weight:700}
+.p4all-tile-label{margin-top:4px;color:#665665}
+.p4all-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px}
+
+/* Dashboard tiles + 2-column grid + checklist (moved here from
+   templates/admin/dashboard.php — wp_add_inline_style() from inside the
+   page render runs AFTER admin_print_styles has already fired, so the
+   inline CSS was silently dropped on the floor). */
+.p4all-dash-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0}
+.p4all-dash-tile{background:#fff;border:1px solid #d0d5dd;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+.p4all-dash-tile:hover{border-color:var(--wp-admin-theme-color);transform:translateY(-1px)}
+.p4all-dash-tile.is-flag{border-left:4px solid var(--wp-admin-theme-color)}
+.p4all-dash-tile-label{color:#555;font-size:12px;text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.p4all-dash-tile-num{font-size:28px;font-weight:700;color:#1a1a1a;line-height:1.1}
+.p4all-dash-tile-sub{font-size:12px;color:#888;margin-top:auto}
+.p4all-dash-grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:8px}
+@media (max-width:980px){.p4all-dash-grid{grid-template-columns:1fr}}
+/* Right column stacks the integration cards (TWINT / Stripe / Age) so the
+ * merchant sees the full plugin family at a glance. Each child is already
+ * a .p4all-color-section (same visual as the left checklist card). */
+.p4all-dash-integrations{display:flex;flex-direction:column;gap:18px;align-self:start}
+.p4all-dash-card{background:#fff;border:1px solid #d0d5dd;border-radius:8px;padding:18px}
+.p4all-dash-card h2{margin:0 0 12px;font-size:15px;color:var(--wp-admin-theme-color)}
+.p4all-checklist{list-style:none;margin:0;padding:0}
+.p4all-checklist li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed #e6e6e6}
+.p4all-checklist li:last-child{border-bottom:0}
+.p4all-checklist .p4all-check{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:2px solid #d0d5dd;flex:0 0 22px;color:transparent;font-weight:700;font-size:13px}
+.p4all-checklist li.is-done .p4all-check{background:#22c55e;border-color:#22c55e;color:#fff}
+.p4all-checklist a{text-decoration:none;color:#333;flex:1}
+.p4all-checklist li.is-done a{color:#888}
+.p4all-checklist li.is-done a .label{text-decoration:line-through}
+.p4all-checklist a:hover{color:var(--wp-admin-theme-color)}
+.p4all-checklist .p4all-checklist-num{font-weight:600;color:#665665;min-width:18px}
+.p4all-checklist li.is-done .p4all-checklist-num{color:#888}
+/* Standalone "active" checkmark badge — same visual as the checklist's
+ * .is-done .p4all-check but usable outside the checklist markup (Dashboard
+ * integration cards, admin notices, etc.). */
+.p4all-check-active{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#22c55e;border:2px solid #22c55e;color:#fff;font-weight:700;font-size:13px;margin-right:6px;vertical-align:middle;line-height:1}
+
+/* Dashboard intro card */
+.p4all-dash-intro{background:linear-gradient(135deg,#eaf4fc 0%,#f7fbff 100%);border:1px solid #cfe2f3;border-radius:8px;padding:18px 22px;margin-bottom:18px}
+.p4all-dash-intro h2{margin:0 0 6px;color:#0a4b78;font-size:18px}
+.p4all-dash-intro p{margin:0;color:#444}
+.p4all-dash-section{background:#fff;border:1px solid #ccd0d4;border-radius:8px;padding:18px;margin-bottom:18px}
+.p4all-dash-section h2{margin:0 0 12px}
+.p4all-todo{list-style:none;padding:0;margin:0}
+.p4all-todo li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed #eee}
+.p4all-todo li:last-child{border-bottom:0}
+.p4all-todo-check{flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:#eee;color:#888;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+.p4all-todo-done .p4all-todo-check{background:#46b450;color:#fff}
+.p4all-todo-link{flex:1;font-weight:500;color:#333;text-decoration:none}
+.p4all-todo-link:hover{color:#2271b1}
+.p4all-progress{background:#eee;border-radius:8px;overflow:hidden;height:8px;margin-top:6px}
+.p4all-progress-bar{background:#46b450;height:100%;transition:width .3s}
+
+/* I18n tabs (shared between Product and Delivery metaboxes) */
+.p4all-delivery-i18n-tabs,.p4all-i18n-tabs{display:flex;gap:4px;border-bottom:1px solid #d0d5dd;margin:0 0 14px;flex-wrap:wrap}
+.p4all-delivery-i18n-tab,.p4all-i18n-tab{padding:8px 14px;background:#f6f7f7;border:1px solid #d0d5dd;border-bottom:0;border-radius:6px 6px 0 0;cursor:pointer;font-weight:600;color:#444;user-select:none}
+.p4all-delivery-i18n-tab small,.p4all-i18n-tab small{color:#888;font-weight:400;margin-left:4px}
+.p4all-delivery-i18n-tab.is-active,.p4all-i18n-tab.is-active{background:#fff;border-color:#d0d5dd;color:var(--wp-admin-theme-color);position:relative;top:1px}
+.p4all-delivery-i18n-pane,.p4all-i18n-pane{display:none;padding:6px 0 0}
+.p4all-delivery-i18n-pane.is-active,.p4all-i18n-pane.is-active{display:block}
+.p4all-delivery-i18n-pane label,.p4all-i18n-pane label{display:block;font-weight:600;margin:0 0 4px;color:#333}
+.p4all-delivery-i18n-pane input[type="text"],
+.p4all-delivery-i18n-pane textarea{width:100%;box-sizing:border-box}
+
+/* Rich-text mini editor (Product short description) — legacy custom toolbar,
+   superseded by wp_editor(). Kept as harmless dead rules in case a merchant
+   downgrades a stale WP_POST payload that still carries the old DOM. */
+.p4all-rt-toolbar{display:flex;gap:4px;background:#f6f7f7;border:1px solid #d0d5dd;border-bottom:0;border-radius:4px 4px 0 0;padding:4px}
+.p4all-rt-toolbar button{background:#fff;border:1px solid #d0d5dd;padding:2px 10px;cursor:pointer;font-size:13px;border-radius:3px;min-width:32px}
+.p4all-rt-toolbar button:hover{background:#eef4fb}
+.p4all-rt-toolbar button b{font-weight:700}
+.p4all-rt-toolbar button i{font-style:italic}
+.p4all-rt-editor{width:100%;min-height:90px;border-radius:0 0 4px 4px;font-family:inherit;padding:8px;box-sizing:border-box;resize:vertical;border-top:0 !important}
+
+/* Variable product editor — variations metabox (groups + nested options,
+   both drag-and-drop reorderable, each option carries per-language label +
+   description, price, stock). */
+.p4all-variation-groups-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.p4all-variation-groups-list li.p4all-variation-group{display:block;background:#f6f7f7;border:1px solid #c3c4c7;border-radius:8px;padding:14px 16px;position:relative}
+.p4all-variation-groups-list li.is-dragging{opacity:.4}
+.p4all-variation-groups-list li.is-drop-target{outline:2px dashed #2271b1;background:#eef4fb}
+.p4all-vgroup-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.p4all-vgroup-drag{cursor:grab;font-size:18px;color:#8c8f94;user-select:none;padding:0 4px}
+.p4all-vgroup-drag:hover{color:#1d2327}
+.p4all-vgroup-title{font-weight:700;font-size:14px;color:#1d2327;flex:1}
+.p4all-vgroup-delete{background:transparent;border:0;color:#a00;cursor:pointer;font-size:20px;padding:0 6px;line-height:1}
+.p4all-vgroup-delete:hover{color:#c00}
+.p4all-vgroup-settings{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:10px 12px;margin-bottom:12px}
+.p4all-vgroup-langtabs{display:flex;gap:0;border-bottom:1px solid #dcdcde;margin-bottom:8px}
+.p4all-vgroup-langtab{padding:4px 10px;font-size:12px;cursor:pointer;border:0;background:transparent;color:#50575e;border-bottom:2px solid transparent;margin-bottom:-1px}
+.p4all-vgroup-langtab.is-active{color:#1d2327;font-weight:600;border-bottom-color:#2271b1}
+.p4all-vgroup-langpane{display:none}
+.p4all-vgroup-langpane.is-active{display:block}
+.p4all-vgroup-langpane label{display:block;font-size:12px;color:#50575e;margin-bottom:2px}
+.p4all-vgroup-langpane input[type=text]{width:100%;font-family:inherit}
+.p4all-vgroup-opts{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:10px;padding-top:10px;border-top:1px dashed #dcdcde;font-size:12px}
+.p4all-vgroup-uimode label{display:inline-flex;align-items:center;gap:4px;margin-left:12px}
+.p4all-vgroup-options{list-style:none;padding:0;margin:0 0 8px;display:flex;flex-direction:column;gap:8px}
+.p4all-vgroup-addrow{margin:0}
+.p4all-variations-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.p4all-vgroup-options li.p4all-variation,
+.p4all-variations-list li.p4all-variation{display:block;background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:12px 14px;position:relative}
+
+/* Product add-on options — grouped structure : one group card contains a
+   nested list of option cards. Same visual language as variation groups. */
+.p4all-addon-groups-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.p4all-addon-groups-list li.p4all-addon-group{display:block;background:#f6f7f7;border:1px solid #c3c4c7;border-radius:8px;padding:14px 16px;position:relative}
+.p4all-addon-groups-list li.is-dragging{opacity:.4}
+.p4all-addon-groups-list li.is-drop-target{outline:2px dashed #2271b1;background:#eef4fb}
+.p4all-agroup-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.p4all-agroup-drag{cursor:grab;font-size:18px;color:#8c8f94;user-select:none;padding:0 4px}
+.p4all-agroup-drag:hover{color:#1d2327}
+.p4all-agroup-title{font-weight:700;font-size:14px;color:#1d2327;flex:1}
+.p4all-agroup-delete{background:transparent;border:0;color:#a00;cursor:pointer;font-size:20px;padding:0 6px;line-height:1}
+.p4all-agroup-delete:hover{color:#c00}
+.p4all-agroup-settings{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:10px 12px;margin-bottom:12px}
+.p4all-agroup-langtabs{display:flex;gap:0;border-bottom:1px solid #dcdcde;margin-bottom:8px}
+.p4all-agroup-langtab{padding:4px 10px;font-size:12px;cursor:pointer;border:0;background:transparent;color:#50575e;border-bottom:2px solid transparent;margin-bottom:-1px}
+.p4all-agroup-langtab.is-active{color:#1d2327;font-weight:600;border-bottom-color:#2271b1}
+.p4all-agroup-langpane{display:none}
+.p4all-agroup-langpane.is-active{display:block}
+.p4all-agroup-langpane label{display:block;font-size:12px;color:#50575e;margin-bottom:2px}
+.p4all-agroup-langpane input[type=text]{width:100%;font-family:inherit}
+.p4all-agroup-mode{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:10px;padding-top:10px;border-top:1px dashed #dcdcde;font-size:12px}
+.p4all-agroup-mode label{display:inline-flex;align-items:center;gap:4px}
+.p4all-agroup-options{list-style:none;padding:0;margin:0 0 8px;display:flex;flex-direction:column;gap:8px}
+.p4all-agroup-addrow{margin:0}
+.p4all-addon-msgph{margin-top:8px}
+/* Internal admin label for addon + variation groups (single string, not
+ * per-language). The customer-facing « Titre du groupe » is shown on the
+ * order form ; the label is used by the admin order screen + emails so
+ * the merchant sees a stable name even if the per-language titles are
+ * tweaked later. Hint below the input explains the split. */
+.p4all-agroup-label,
+.p4all-vgroup-label{display:block;margin:8px 0 4px;font-size:12px;color:#50575e}
+.p4all-agroup-label input[type=text],
+.p4all-vgroup-label input[type=text]{display:block;width:100%;max-width:420px;margin-top:2px;font-family:inherit}
+.p4all-agroup-label-hint,
+.p4all-vgroup-label-hint,
+.p4all-agroup-title-hint,
+.p4all-vgroup-title-hint{display:block;margin-top:4px;font-size:11px;color:#787c82;font-style:italic}
+.p4all-agroup-title-hint,
+.p4all-vgroup-title-hint{margin:2px 0 6px}
+.p4all-agroup-options li.p4all-addon{display:block;background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:12px 14px;position:relative}
+.p4all-agroup-options li.is-dragging{opacity:.4}
+.p4all-agroup-options li.is-drop-target{outline:2px dashed #2271b1;background:#eef4fb}
+/* « Autoriser message » sits ABOVE the per-language « Message d'aide » lang
+ * panes so unchecking it visibly hides the panes underneath. The multiply
+ * flag lives at the bottom of the card next to the price. */
+.p4all-addon-allowmsg{display:flex;align-items:center;gap:6px;margin:0;font-size:12px;color:#50575e}
+/* Wraps « Autoriser » + « Champ obligatoire » on the same row so the
+ * required-flag sits next to its master toggle. admin.js hides the
+ * required-flag whenever « Autoriser » is unchecked. */
+.p4all-addon-msgrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:10px 0 4px}
+.p4all-addon-msgreq{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#50575e}
+/* Force-hide « Champ obligatoire » + per-language « Message d'aide »
+   pane when « Autoriser le client à saisir un message » is off. Some
+   admin themes ship an .is-active { display:block !important } that
+   beats the browser default `[hidden] { display: none }` — this rule
+   makes the hide reliable. */
+.p4all-addon-msgreq[hidden],.p4all-addon-msgph[hidden]{display:none !important}
+/* The parent rule « .p4all-addon-price label » sets flex-direction:column,
+ * which stacks the checkbox on top of the text. Override it here (higher
+ * specificity via the two-class chain) so the checkbox sits INLINE, to the
+ * left of the « Multiplier par la quantité » label text. */
+.p4all-addon-multiply,
+.p4all-addon-price .p4all-addon-multiply{display:inline-flex;flex-direction:row;align-items:center;gap:6px;font-size:12px;color:#50575e}
+.p4all-addon-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.p4all-addon-drag{cursor:grab;font-size:16px;color:#8c8f94;user-select:none;padding:0 4px}
+.p4all-addon-drag:hover{color:#1d2327}
+.p4all-addon-title{font-weight:600;font-size:13px;color:#1d2327;flex:1}
+.p4all-addon-delete{background:transparent;border:0;color:#a00;cursor:pointer;font-size:18px;padding:0 6px;line-height:1}
+.p4all-addon-delete:hover{color:#c00}
+.p4all-addon-langtabs{display:flex;gap:0;border-bottom:1px solid #dcdcde;margin-bottom:8px}
+.p4all-addon-langtab{padding:6px 12px;font-size:12px;cursor:pointer;border:0;background:transparent;color:#50575e;border-bottom:2px solid transparent;margin-bottom:-1px}
+.p4all-addon-langtab.is-active{color:#1d2327;font-weight:600;border-bottom-color:#2271b1}
+.p4all-addon-langpane{display:none}
+.p4all-addon-langpane.is-active{display:block}
+.p4all-addon-langpane label{display:block;font-size:12px;color:#50575e;margin-bottom:2px;margin-top:6px}
+.p4all-addon-langpane input[type=text],
+.p4all-addon-langpane textarea{width:100%;font-family:inherit}
+.p4all-addon-price{margin-top:10px;padding-top:10px;border-top:1px dashed #dcdcde;display:flex;align-items:flex-end;gap:16px}
+.p4all-addon-price label{display:flex;flex-direction:column;font-size:12px;color:#50575e;gap:2px}
+.p4all-addon-price input[type=text]{width:100px}
+/* « + » marker to the LEFT of the addon price input : add-ons are always
+ * additive supplements, so the marker is always visible (unlike variation
+ * groups where CSS reveals it only on the supplement groups). */
+.p4all-addon-price-input-wrap{display:flex;align-items:center;gap:4px}
+.p4all-addon-price-plus{font-weight:700;color:#2271b1;font-size:16px;line-height:1}
+
+/* Cross-product stock matrix panel (rendered by the JS in admin.js) */
+.p4all-stock-matrix-wrap{margin:14px 0 6px;background:#f6f7f7;border:1px solid #c3c4c7;border-radius:8px;padding:14px 16px}
+.p4all-stock-matrix-title{margin:0 0 4px;font-size:14px;font-weight:700;color:#1d2327}
+.p4all-stock-matrix-table{margin-top:10px}
+.p4all-stock-matrix-table th{background:#fff;font-weight:600;color:#1d2327}
+.p4all-stock-matrix-table td input[type=number]{width:100px}
+.p4all-stock-matrix-table td.p4all-stock-matrix-oos{width:1%;white-space:nowrap}
+.p4all-stock-matrix-empty{margin:8px 0 0;color:#665665;font-style:italic}
+.p4all-vgroup-options li.is-dragging,
+.p4all-variations-list li.is-dragging{opacity:.4}
+.p4all-vgroup-options li.is-drop-target,
+.p4all-variations-list li.is-drop-target{outline:2px dashed #2271b1;background:#eef4fb}
+.p4all-variation-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.p4all-variation-drag{cursor:grab;font-size:16px;color:#8c8f94;user-select:none;padding:0 4px}
+.p4all-variation-drag:hover{color:#1d2327}
+.p4all-variation-title{font-weight:600;font-size:13px;color:#1d2327;flex:1}
+.p4all-variation-delete{background:transparent;border:0;color:#a00;cursor:pointer;font-size:18px;padding:0 6px;line-height:1}
+.p4all-variation-delete:hover{color:#c00}
+.p4all-variation-langtabs{display:flex;gap:0;border-bottom:1px solid #dcdcde;margin-bottom:8px}
+.p4all-variation-langtab{padding:6px 12px;font-size:12px;cursor:pointer;border:0;background:transparent;color:#50575e;border-bottom:2px solid transparent;margin-bottom:-1px}
+.p4all-variation-langtab.is-active{color:#1d2327;font-weight:600;border-bottom-color:#2271b1}
+.p4all-variation-langpane{display:none}
+.p4all-variation-langpane.is-active{display:block}
+.p4all-variation-langpane label{display:block;font-size:12px;color:#50575e;margin-bottom:2px;margin-top:6px}
+.p4all-variation-langpane input[type=text],
+.p4all-variation-langpane textarea{width:100%;font-family:inherit}
+.p4all-variation-pricestock{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;margin-top:10px;padding-top:10px;border-top:1px dashed #dcdcde}
+.p4all-variation-pricestock label{display:flex;flex-direction:column;font-size:12px;color:#50575e;gap:2px}
+.p4all-variation-pricestock input[type=text],
+.p4all-variation-pricestock input[type=number]{width:100px}
+/* First variation GROUP anchors the product price ; every subsequent group
+ * is a supplement rendered « +CHF X » on the customer form. This « + »
+ * marker sits to the LEFT of the price input on every option of a group
+ * that isn't the first .p4all-variation-group in its list, so the admin
+ * sees at a glance which price fields carry additive values. Hidden by
+ * default, revealed by the sibling combinator -- drag-reorder + add /
+ * remove of the whole group cards automatically re-evaluate which cards
+ * show the marker without any JS. */
+.p4all-variation-price-input-wrap{display:flex;align-items:center;gap:4px}
+.p4all-variation-price-plus{display:none;font-weight:700;color:#2271b1;font-size:16px;line-height:1}
+.p4all-variation-groups-list > .p4all-variation-group ~ .p4all-variation-group .p4all-variation-price-plus{display:inline}
+/* Same "+" pattern for weight: first variation group anchors the product
+ * weight (no marker), subsequent groups render an additive supplement
+ * ("+X kg" to the customer). Wrap + plus + sibling-combinator rule mirror
+ * the price treatment above. */
+.p4all-variation-weight-input-wrap{display:flex;align-items:center;gap:4px}
+.p4all-variation-weight-plus{display:none;font-weight:700;color:#2271b1;font-size:16px;line-height:1}
+.p4all-variation-groups-list > .p4all-variation-group ~ .p4all-variation-group .p4all-variation-weight-plus{display:inline}
+/* Add-on options are always additive supplements on both price AND weight,
+ * so the "+" marker is always visible next to each. */
+.p4all-addon-weight-input-wrap{display:flex;align-items:center;gap:4px}
+.p4all-addon-weight-plus{display:inline;font-weight:700;color:#2271b1;font-size:16px;line-height:1}
+/* Weight row: dedicated flex sub-row holding the weight input + its
+ * multiply-by-qty checkbox. `flex-basis:100%` makes it take the full
+ * width of the parent flex container (.p4all-variation-pricestock or
+ * .p4all-addon-price), pushing Price + VAT + multiply-price to the row
+ * below without a table. */
+.p4all-variation-pricestock,
+.p4all-addon-price{flex-wrap:wrap}
+.p4all-variation-weight-row,
+.p4all-addon-weight-row{flex-basis:100%;display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.p4all-variation-oos{display:flex;align-items:center;gap:6px;margin-bottom:2px}
+
+/* Settings page accordions (confirmation messages / payment desc / emails / colors) */
+details.p4all-mail-accordion,details.p4all-pay-accordion,details.p4all-confirm-accordion{background:#fff;border:1px solid #d0d5dd;border-radius:8px;margin:14px 0}
+details.p4all-mail-accordion>summary,details.p4all-pay-accordion>summary,details.p4all-confirm-accordion>summary{cursor:pointer;padding:14px 18px;font-size:15px;font-weight:600;list-style:none;user-select:none;border-radius:8px}
+details.p4all-mail-accordion[open]>summary,details.p4all-pay-accordion[open]>summary,details.p4all-confirm-accordion[open]>summary{border-bottom:1px solid #e6e6e6;border-radius:8px 8px 0 0;background:#f6f7f7}
+details.p4all-mail-accordion>summary::after,details.p4all-pay-accordion>summary::after,details.p4all-confirm-accordion>summary::after{content:'\25BE';float:right;transition:transform .15s;color:#665665}
+details.p4all-mail-accordion:not([open])>summary::after,details.p4all-pay-accordion:not([open])>summary::after,details.p4all-confirm-accordion:not([open])>summary::after{transform:rotate(-90deg)}
+details.p4all-mail-accordion .p4all-mail-tplblock{padding:14px 18px;border-top:1px dashed #e6e6e6}
+details.p4all-mail-accordion .p4all-mail-tplblock:first-of-type{border-top:0}
+details.p4all-mail-accordion .p4all-mail-tplblock h4{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--wp-admin-theme-color)}
+details.p4all-mail-accordion .p4all-mail-field{margin-bottom:10px;display:flex;gap:12px;align-items:flex-start}
+details.p4all-mail-accordion .p4all-mail-field label{flex:0 0 110px;padding-top:6px;font-weight:600;color:#333}
+details.p4all-mail-accordion .p4all-mail-field input,
+details.p4all-mail-accordion .p4all-mail-field textarea{flex:1}
+details.p4all-mail-accordion .p4all-mail-field textarea{min-height:70px;font-family:inherit}
+.p4all-mail-langbadge,.p4all-pay-langbadge{background:#e7f1fb;color:#1d5a91;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;text-transform:uppercase;margin-left:8px;vertical-align:middle;letter-spacing:.05em}
+details.p4all-pay-accordion .p4all-pay-method{padding:14px 18px;border-top:1px dashed #e6e6e6}
+details.p4all-pay-accordion .p4all-pay-method:first-of-type{border-top:0}
+details.p4all-pay-accordion .p4all-pay-method h4{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--wp-admin-theme-color)}
+details.p4all-pay-accordion .p4all-pay-field{margin-bottom:0;display:flex;gap:12px;align-items:center}
+details.p4all-pay-accordion .p4all-pay-field input{flex:1}
+details.p4all-pay-accordion .p4all-pay-note{margin-top:10px;padding-top:8px;border-top:1px dashed #e6e6e6;color:#555;font-size:13px}
+
+/* Confirmation messages accordion (Settings › Orders › Confirmation) */
+details.p4all-conf-accordion{background:#fff;border:1px solid #d0d5dd;border-radius:8px;margin:14px 0}
+details.p4all-conf-accordion>summary{cursor:pointer;padding:14px 18px;font-size:15px;font-weight:600;list-style:none;user-select:none;border-radius:8px}
+details.p4all-conf-accordion[open]>summary{border-bottom:1px solid #e6e6e6;border-radius:8px 8px 0 0;background:#f6f7f7}
+details.p4all-conf-accordion>summary::after{content:'\25BE';float:right;transition:transform .15s;color:#665665}
+details.p4all-conf-accordion:not([open])>summary::after{transform:rotate(-90deg)}
+details.p4all-conf-accordion .p4all-conf-slugblock{padding:14px 18px;border-top:1px dashed #e6e6e6}
+details.p4all-conf-accordion .p4all-conf-slugblock:first-of-type{border-top:0}
+details.p4all-conf-accordion .p4all-conf-slugblock h4{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--wp-admin-theme-color)}
+details.p4all-conf-accordion .p4all-conf-field{margin-bottom:10px;display:flex;gap:12px;align-items:flex-start}
+details.p4all-conf-accordion .p4all-conf-field label{flex:0 0 80px;padding-top:6px;font-weight:600;color:#333}
+details.p4all-conf-accordion .p4all-conf-field input,details.p4all-conf-accordion .p4all-conf-field textarea{flex:1}
+details.p4all-conf-accordion .p4all-conf-field textarea{min-height:70px;font-family:inherit}
+details.p4all-conf-accordion .p4all-conf-langbadge{background:#e7f1fb;color:#1d5a91;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;text-transform:uppercase;margin-left:8px;vertical-align:middle;letter-spacing:.05em}
+
+/* Settings › Couleur — grouped sections (Formulaire / Étapes / Boutons).
+ * Each section is a self-contained card so the merchant sees at a glance
+ * which colors belong together instead of one long flat list. */
+.p4all-color-sections{display:grid;gap:18px;margin:8px 0 24px;max-width:780px}
+.p4all-color-section{background:#fff;border:1px solid #ccd0d4;border-radius:6px;padding:16px 22px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
+.p4all-color-section > h2{margin:0 0 14px;font-size:16px;font-weight:600;padding:0 0 10px;border:0;border-bottom:1px solid #f0f0f1;color:var(--wp-admin-theme-color,#2271b1)}
+.p4all-color-section > .description{margin:0 0 12px}
+.p4all-color-section .form-table{margin-top:0}
+.p4all-color-section .form-table th{padding-left:0;width:200px}
+.p4all-color-section .form-table tr:first-child td,
+.p4all-color-section .form-table tr:first-child th{padding-top:8px}
+
+/* Settings page — every tab now wraps its content in the same card pattern
+ * used by the Display tab (.p4all-color-sections > .p4all-color-section).
+ * The rules below just add a few tab-specific tweaks that the shared
+ * pattern doesn't handle:
+ *  - a slightly wider <th> so long labels ("Séparateur décimal (centimes)")
+ *    don't wrap;
+ *  - the accordion / test-email card widths so they align neatly with the
+ *    section container. */
+.p4all-settings .p4all-color-section > .form-table th,
+.p4all-settings .p4all-color-section .form-table th{width:240px;padding-left:0}
+.p4all-settings .p4all-color-section details.p4all-mail-accordion,
+.p4all-settings .p4all-color-section details.p4all-pay-accordion,
+.p4all-settings .p4all-color-section details.p4all-conf-accordion{margin:0 0 12px}
+.p4all-settings .p4all-color-section details.p4all-mail-accordion:last-child,
+.p4all-settings .p4all-color-section details.p4all-pay-accordion:last-child,
+.p4all-settings .p4all-color-section details.p4all-conf-accordion:last-child{margin-bottom:0}
+/* Test-email form (Emails tab) — matches the card look inside its own
+ * .p4all-color-section. The inner form-table label column keeps the
+ * plugin-wide 240px width so both cards on the Emails tab line up. */
+.p4all-test-email-form{background:#fff;border:0;padding:0}
+.p4all-test-email-form .form-table th{width:240px;padding-left:0}
+/* Kill leftover margin on <p class="submit"> at the bottom of a section so
+ * the "Enregistrer" button sits flush with the last card. */
+.p4all-settings p.submit{margin:12px 0 0}
+
+/* Settings color preview block */
+#p4all-color-preview .pv-label{display:block;font-weight:600;margin:0 0 6px;font-size:13px}
+#p4all-color-preview .pv-input{width:100%;padding:8px 10px;border:1px solid #ccc;border-radius:4px;font-size:14px;margin-bottom:14px;box-sizing:border-box;background:#fff}
+#p4all-color-preview .pv-steps{display:flex;gap:8px;list-style:none;margin:0 0 18px;padding:0}
+#p4all-color-preview .pv-steps li{flex:1;text-align:center;padding:10px 8px;border-radius:6px;font-size:13px}
+#p4all-color-preview .pv-buttons{display:flex;justify-content:space-between;gap:8px;margin-top:10px}
+#p4all-color-preview .pv-buttons button{padding:10px 22px;border-radius:6px;border:1px solid #ccc;cursor:default;font-size:14px;font-weight:500}
+/* Alert example shown between the inputs and the buttons in the live
+ * preview. Mirrors the public form's .p4all-cat-errors / .p4all-alert
+ * background and text color so the merchant sees the actual rendering
+ * of the colors they pick. */
+#p4all-color-preview .pv-alert{padding:12px 14px;border-radius:8px;margin:8px 0 14px;font-size:15px;line-height:1.35;font-weight:500;background:#fff4f4;color:#990000}
+
+/* Pro promotion notice */
+.p4all-pro-notice{position:relative}
+.p4all-pro-notice-dismiss{position:absolute;top:6px;right:6px;background:transparent;border:0;font-size:18px;color:#665665;cursor:pointer;line-height:1;padding:4px 8px}
+.p4all-pro-notice-dismiss:hover{color:#000}
+
+/* Status pill (Orders list) */
+.p4all-list-pill{display:inline-block;padding:3px 10px;border-radius:10px;font-size:11px;font-weight:600;letter-spacing:.02em}
+
+/* Destructive admin button (e.g. "Libérer" on the tickets list) — matches
+ * WordPress' "delete" link styling so the merchant immediately reads it
+ * as a dangerous action. */
+.p4all-button-danger{color:#b32d2e !important;border-color:#b32d2e !important}
+.p4all-button-danger:hover,.p4all-button-danger:focus{color:#fff !important;background:#b32d2e !important;border-color:#b32d2e !important}
+
+/* -------------------------------------------------------------------
+ * Content picker on the product edit screen. One picker sits next to
+ * each per-language « Learn more » URL input; the panel opens below,
+ * anchored relatively so it flows with the form.
+ * ------------------------------------------------------------------- */
+.p4all-link-picker{position:relative;display:flex;gap:6px;align-items:stretch;flex-wrap:nowrap}
+.p4all-link-picker__input{flex:1 1 auto;min-width:0}
+.p4all-link-picker__toggle{flex:0 0 auto;white-space:nowrap}
+.p4all-link-picker__panel{position:absolute;top:calc(100% + 4px);left:0;right:0;z-index:1000;background:#fff;border:1px solid #c3c4c7;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.12);padding:8px;max-height:340px;display:flex;flex-direction:column;overflow:hidden}
+.p4all-link-picker__search{width:100%;box-sizing:border-box;padding:6px 8px;font-size:13px}
+.p4all-link-picker__status{padding:6px 4px;color:#665665;font-size:12px;min-height:14px}
+.p4all-link-picker__list{list-style:none;margin:0;padding:0;overflow-y:auto;max-height:260px}
+.p4all-link-picker__item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 8px;cursor:pointer;border-radius:4px}
+.p4all-link-picker__item:hover{background:#f0f0f1}
+.p4all-link-picker__title{flex:1 1 auto;color:#1d2327;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.p4all-link-picker__badge{flex:0 0 auto;background:#eef4fb;color:#2271b1;font-size:11px;font-weight:600;padding:2px 6px;border-radius:3px;text-transform:uppercase;letter-spacing:.02em}
+.p4all-link-picker__item.is-media .p4all-link-picker__badge{background:#f6ebff;color:#7f56d9}
+
+/* ---------- Display tab : docked live preview ----------------------
+ * Below the breakpoint nothing changes : the preview stays in the flow,
+ * under the colour cards. Above it there is room for a second column, so
+ * the colour cards stay on the LEFT and the preview docks on the RIGHT,
+ * sticking to the top while the merchant scrolls through the pickers.
+ * The columns follow the markup order, hence no `order` property.
+ *
+ * The breakpoint is in CSS pixels, not screen pixels : a 1920px monitor
+ * running Windows at 125% scaling reports 1536 CSS px, so a 1920px query
+ * would never match there. 1400px leaves room for that.
+ *
+ * The colour cards shrink from their usual 780px to 600px in this layout
+ * so both columns fit without crowding.
+ *
+ * position:sticky rather than fixed : it follows the content column, so
+ * it stays correct whether the admin menu is expanded or folded.
+ */
+/* Breathing room under the tab bar. The docked layout zeroes the top
+ * margins of both columns so they line up, so the gap is carried by the
+ * container itself. */
+.p4all-display-layout { display: block; margin-top: 10px; }
+.p4all-preview-dock > h2 { margin-top: 24px; }
+
+@media screen and (min-width: 1400px) {
+    .p4all-display-layout {
+        display: flex;
+        align-items: flex-start;
+        gap: 28px;
+    }
+
+    .p4all-display-layout .p4all-preview-dock {
+        position: sticky;
+        top: 46px;
+        flex: 0 0 520px;
+        max-width: 520px;
+        max-height: calc(100vh - 80px);
+        overflow-y: auto;
+    }
+
+    .p4all-display-layout .p4all-preview-dock > h2 {
+        margin-top: 0;
+    }
+
+    /* Overrides the 780px cap set on .p4all-color-sections above. */
+    .p4all-display-layout .p4all-color-sections {
+        flex: 0 1 600px;
+        max-width: 600px;
+        margin-top: 0;
+        min-width: 0;
+    }
+}

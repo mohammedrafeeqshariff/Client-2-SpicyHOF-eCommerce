@@ -1,0 +1,56 @@
+{
+    "packages": [
+        {
+            "name": "payrexx/payrexx",
+            "version": "v2.0.16",
+            "version_normalized": "2.0.16.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/payrexx/payrexx-php",
+                "reference": "446979cb12b3e7dd77b62a7c5d7a4e1be91b32b6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/payrexx/payrexx-php/zipball/446979cb12b3e7dd77b62a7c5d7a4e1be91b32b6",
+                "reference": "446979cb12b3e7dd77b62a7c5d7a4e1be91b32b6",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "php": "^8.0"
+            },
+            "require-dev": {
+                "guzzlehttp/guzzle": "^7.0",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.1"
+            },
+            "time": "2026-08-14T14:09:11+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-0": {
+                    "Payrexx": "lib/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Payrexx AG",
+                    "homepage": "https://www.payrexx.com"
+                }
+            ],
+            "description": "Payrexx PHPLib",
+            "homepage": "https://www.payrexx.com",
+            "keywords": [
+                "gateway",
+                "payment"
+            ],
+            "install-path": "../payrexx/payrexx"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

@@ -1,0 +1,387 @@
+/* Checkbox */
+input,
+textarea {
+    font-size: 13px;
+}
+.customize-control.customize-control-checkbox .customize-inside-control-row {
+    padding-left: 0;
+}
+.customize-control .customize-inside-control-row {
+    margin-left: 0;
+}
+.customize-control-kirki-checkbox input[type="checkbox"]+label,
+.customize-control-checkbox input[type="checkbox"]+label,
+.customize-control-kirki-checkbox input[type="radio"]+label {
+    position: relative;
+}
+.customize-control-kirki-checkbox input[type="checkbox"]+label,
+.customize-control-checkbox input[type="checkbox"]+label {
+    padding-left: 45px;
+    display: block;
+}
+.customize-control-kirki-checkbox input[type="radio"]+label,
+.customize-control-checkbox input[type="radio"]+label {
+    padding-left: 28px;
+}
+.customize-control-kirki-checkbox input[type="checkbox"],
+.customize-control-checkbox input[type="checkbox"],
+.customize-control-kirki-checkbox input[type="radio"] {
+    display: none;
+}
+.customize-control-kirki-checkbox input[type="checkbox"]+label:before,
+.customize-control-kirki-checkbox input[type="checkbox"]+label:after,
+.customize-control-checkbox input[type="checkbox"]+label:before,
+.customize-control-checkbox input[type="checkbox"]+label:after,
+.customize-control-kirki-checkbox input[type="radio"]+label:before,
+.customize-control-kirki-checkbox input[type="radio"]+label:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    box-sizing: border-box;
+    -webkit-transform: translate(0, -50%) !important;
+    -moz-transform: translate(0, -50%) !important;
+    -ms-transform: translate(0, -50%) !important;
+    -o-transform: translate(0, -50%) !important;
+    transform: translate(0, -50%) !important;
+}
+.customize-control-checkbox input[type="checkbox"]+label:before,
+.customize-control-kirki-checkbox input[type="checkbox"]+label:before {
+    width: 35px;
+    height: 20px;
+    left: 0px;
+    background: #CCCCCC;
+    border: 1px solid #e4e3e1;
+    border-radius: 15px;
+}
+.customize-control-kirki-checkbox input[type="checkbox"]+label:after,
+.customize-control-checkbox input[type="checkbox"]+label:after {
+    content: "\f335";
+    font-family: dashicons;
+    width: 15px;
+    height: 15px;
+    left: 3px;
+    background: #fff;
+    border-radius: 50%;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -ms-flex;
+    display: -o-flex;
+    display: flex;
+    -webkit-align-items: center;
+    -moz-align-items: center;
+    -ms-align-items: center;
+    -o-align-items: center;
+    align-items: center;
+    -webkit-justify-content: center;
+    -moz-justify-content: center;
+    -ms-justify-content: center;
+    -o-justify-content: center;
+    justify-content: center;
+    -webkit-transition: all 200ms ease-out;
+    -moz-transition: all 200ms ease-out;
+    -ms-transition: all 200ms ease-out;
+    transition: all 200ms ease-out;
+}
+.customize-control-kirki-checkbox input[type="checkbox"]:checked+label:before,
+.customize-control-checkbox input[type="checkbox"]:checked+label:before {
+    background: #66BB6A;
+
+}
+.customize-control-kirki-checkbox input[type="checkbox"]:checked+label:after,
+.customize-control-checkbox input[type="checkbox"]:checked+label:after {
+    content: "\f15e";
+    font-family: dashicons;
+    left: 17px;
+    background: #fff;
+}
+.customize-control-kirki-checkbox input[type="radio"]+label:before,
+.customize-control-checkbox input[type="radio"]+label:before {
+    width: 20px;
+    height: 20px;
+    left: 0px;
+    background: transparent;
+    border: 1px solid #9B9B9B;
+    border-radius: 100%;
+}
+.customize-control-kirki-checkbox input[type="radio"]:checked+label:after,
+.customize-control-checkbox input[type="radio"]:checked+label:after {
+    background: #0085BA;
+    border-radius: 100%;
+    width: 12px;
+    height: 12px;
+    left: 4px;
+}
+
+.customize-control-kirki-checkbox:has(.description) label {
+    margin-bottom: 10px;
+}
+
+/*repeater*/
+.repeater-fields {
+    padding: 0;
+    border: none;
+    box-shadow: none;
+}
+
+/*style for custom customize control*/
+
+[id*="customize-control-separator"] {
+    display: list-item !important;
+    margin-bottom: 0;
+}
+
+.customize-control-kirki-radio-image label {
+    margin-right: 10px;
+    margin-bottom: 5px;
+    line-height: 1;
+    font-size: 0;
+    position: relative;
+}
+
+.customize-control-kirki-radio-image input:checked+label:before {
+    content: "";
+    display: block;
+    border: 2px solid #2271B1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.customize-control-kirki-radio-image input:checked+label img {
+    box-shadow: none;
+    border: none;
+}
+
+#accordion-section-theme_upsell,
+#accordion-section-theme_getting_started,
+#accordion-section-bosa_footer_info,
+#accordion-section-bosa_header_info {
+    display: block !important;
+    min-height: auto;
+}
+#accordion-section-bosa_header_info .header-footer-info-wrapper,
+#accordion-section-bosa_footer_info .header-footer-info-wrapper {
+    padding: 20px 14px;
+    background-color: #fafafa;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+.header-footer-info-wrapper p,
+.header-footer-info-wrapper h4,
+.header-footer-info-wrapper a {
+    margin: 0;
+    line-height: 1.2;
+}
+.header-footer-info-wrapper p {
+    font-size: 12px;
+    color: #676767;
+    margin-left: 4px;
+}
+.header-footer-info-wrapper h4 {
+    font-size: 13px;
+    font-weight: 600;
+}
+.header-footer-info-wrapper h4.info-title {
+    margin-bottom: 8px;
+}
+.header-footer-info-wrapper p.info-desc {
+    margin-bottom: 5px;
+}
+.header-footer-info-wrapper .link-txt {
+    margin: 0 initial;
+}
+.header-footer-info-wrapper .link-txt a {
+    color: #086abd;
+    margin-top: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: all 0.4s;
+}
+.header-footer-info-wrapper .link-txt a:hover {
+    color: #00437c;
+}
+.header-footer-info-wrapper h4.info-note {
+    margin-top: 16px;
+    font-size: 12px;
+    padding: 8px 10px;
+    border-radius: 4px;
+    background: #efefef;
+    font-weight: 400;
+}
+#customize-theme-controls #accordion-section-theme_getting_started .accordion-section-title {
+    border-left: none;
+}
+
+#accordion-section-theme_getting_started a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 6px 20px;
+    margin-top: 8px;
+}
+
+#accordion-section-theme_upsell h3 {
+    line-height: 2;
+}
+
+#accordion-section-theme_upsell h3 a.button {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+#accordion-section-theme_upsell h3 a.button:hover,
+#accordion-section-theme_upsell h3 a.button:focus,
+#accordion-section-theme_upsell h3 a.button:active {
+    background-color: #0071a1;
+    border-color: #0071a1;
+}
+#customize-theme-controls #accordion-section-theme_upsell .accordion-section-title:after,
+#customize-theme-controls #accordion-section-theme_getting_started .accordion-section-title:after {
+    display: none;
+}
+.iris-picker .iris-strip {
+    width: 18px !important;
+}
+#customize-control-main_slider_layout,
+#customize-control-feature_posts_section_layouts {
+    display: none !important;
+}
+
+#customize-control-header_button_separator label,
+#customize-control-fixed_header_separator label,
+#customize-control-header_two_home_separator label,
+#customize-control-header_two_general_separator label,
+#customize-control-contact_details_separator label,
+#customize-control-product_card_separator label,
+#customize-control-product_card_style_separator label,
+#customize-control-sale_tag_separator label,
+#customize-control-sale_tag_style_separator label,
+#customize-control-add_to_cart_separator label,
+#customize-control-add_to_cart_style_separator label,
+#customize-control-icon_group_separator label,
+#customize-control-icon_group_style_separator label {
+    font-weight: 600;
+    display: block;
+}
+
+#customize-control-header_button_separator label,
+#customize-control-fixed_header_separator label,
+#customize-control-header_two_home_separator label,
+#customize-control-header_two_general_separator label,
+#customize-control-contact_details_separator label,
+#customize-control-product_card_separator label,
+#customize-control-product_card_style_separator label,
+#customize-control-sale_tag_separator label,
+#customize-control-sale_tag_style_separator label,
+#customize-control-add_to_cart_separator label,
+#customize-control-add_to_cart_style_separator label,
+#customize-control-icon_group_separator label,
+#customize-control-icon_group_style_separator label {
+    background-color: #2271B1;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.customize-control-kirki-custom label {
+    font-size: 14px;
+}
+
+.customize-control:not(.customize-control-kirki-react-colorful) .customize-control-title {
+    color: #000000;
+    font-size: 13px;
+}
+.customize-control-kirki-slider .kirki-control-form {
+    margin-bottom: 0;
+}
+.customize-control-kirki-checkbox label,
+.customize-control-kirki-radio label {
+    vertical-align: top;
+}
+
+.customize-control-kirki-react-colorful .kirki-control-label .customize-control-title {
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.customize-control-kirki-react-colorful .kirki-trigger-circle-wrapper {
+    height: 28px;
+    padding: 0;
+    width: 28px;
+    top: 1px;
+}
+
+.customize-control-kirki-react-colorful .kirki-trigger-circle {
+    height: 20px;
+    width: 20px;
+}
+
+#customize-control-general_title_font_control .kirki-variant-wrapper {
+    display: none !important;
+}
+
+.customize-control-radio input {
+    margin-left: 0px;
+}
+
+/* Bosa button style: primary buttons match Bosa Starter Sites. */
+#customize-controls .control-section-upsell .button-primary,
+#customize-controls .control-section-getting_started .button-primary {
+	background: #f66c5e;
+	border-color: #f66c5e;
+	color: #fff;
+	border-radius: 4px;
+	font-weight: 600;
+	box-shadow: none;
+	text-shadow: none;
+}
+#customize-controls .control-section-upsell .button-primary:hover,
+#customize-controls .control-section-getting_started .button-primary:hover,
+#customize-controls .control-section-upsell .button-primary:focus,
+#customize-controls .control-section-getting_started .button-primary:focus,
+#customize-controls .control-section-upsell .button-primary:active,
+#customize-controls .control-section-getting_started .button-primary:active {
+	background: #ce4334;
+	border-color: #ce4334;
+	color: #fff;
+	box-shadow: none;
+}
+#customize-controls .control-section-upsell .button-primary:focus-visible,
+#customize-controls .control-section-getting_started .button-primary:focus-visible {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #ce4334;
+	outline: none;
+}
+
+/* Button pair: orange primary + outlined secondary, both uppercase (matches Bosa Starter Sites). */
+#customize-controls .control-section-upsell .button,
+#customize-controls .control-section-getting_started .button {
+	text-transform: uppercase;
+	letter-spacing: .02em;
+	font-size: 13px;
+}
+#customize-controls .control-section-upsell .button:not(.button-primary),
+#customize-controls .control-section-getting_started .button:not(.button-primary) {
+	background: #fff;
+	border: 1px solid #8578c6;
+	color: #1d2327;
+	border-radius: 4px;
+	font-weight: 600;
+	box-shadow: none;
+	text-shadow: none;
+}
+#customize-controls .control-section-upsell .button:not(.button-primary):hover,
+#customize-controls .control-section-getting_started .button:not(.button-primary):hover,
+#customize-controls .control-section-upsell .button:not(.button-primary):focus,
+#customize-controls .control-section-getting_started .button:not(.button-primary):focus,
+#customize-controls .control-section-upsell .button:not(.button-primary):active,
+#customize-controls .control-section-getting_started .button:not(.button-primary):active {
+	background: #f3f1fc;
+	border-color: #5b3fd1;
+	color: #1d2327;
+	box-shadow: none;
+}

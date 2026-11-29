@@ -1,0 +1,3736 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: BEW - Elementor Addons, Templates & AI Builder\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-11 09:43+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.5; wp-7.1.3; php-8.5.0\n"
+"X-Domain: bosa-elementor-for-woocommerce"
+
+#: inc/bew-common.php:1244
+msgid " for more awesome widgets, modules and template library."
+msgstr ""
+
+#: inc/bew-common.php:1244
+msgid " Get the "
+msgstr ""
+
+#: inc/bew-common.php:1244
+msgid " Pro version "
+msgstr ""
+
+#: widgets/bew-elements-blog.php:1170
+msgid "% Comments"
+msgstr ""
+
+#. %1$s: opening <strong> tag, %2$s: closing </strong> tag
+#: bosa-elementor-for-woocommerce.php:330
+#, php-format
+msgid ""
+"%1$sBEW%2$s requires %1$sElementor%2$s plugin to be active. Please activate "
+"Elementor to continue."
+msgstr ""
+
+#. %1$s: opening <strong> tag, %2$s: closing </strong> tag
+#: bosa-elementor-for-woocommerce.php:337
+#, php-format
+msgid ""
+"%1$sBEW%2$s requires %1$sElementor%2$s plugin to be installed and activated. "
+"Please install Elementor to continue."
+msgstr ""
+
+#. %d is replaced client-side with the model count.
+#: admin/class-bew-admin.php:212
+msgid "%d models loaded."
+msgstr ""
+
+#. %d: number of days.
+#: admin/class-bew-ai-editor.php:122
+msgid "%dd ago"
+msgstr ""
+
+#. %d: number of hours.
+#: admin/class-bew-ai-editor.php:120
+msgid "%dh ago"
+msgstr ""
+
+#. %d: number of minutes.
+#: admin/class-bew-ai-editor.php:118
+msgid "%dm ago"
+msgstr ""
+
+#. %s: Plugin name.
+#: inc/template-library/frontend/class-plugin-installer.php:49
+#, php-format
+msgid "%s installed and activated successfully."
+msgstr ""
+
+#. %s: time left in the sale, e.g. "5d 14h 32m 10s".
+#: admin/notices/sale-notice.php:182
+#, php-format
+msgid "%s left"
+msgstr ""
+
+#: admin/ai-provider-models.php:273
+msgid "(Free)"
+msgstr ""
+
+#: inc/bew-common.php:287
+msgid "- Select Contact Form -"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:44
+msgid "-- Select --"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:1170
+msgid "0 Comments"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:1170
+msgid "1 Comment"
+msgstr ""
+
+#: admin/class-bew-system-status.php:45
+msgid "6.9 or higher"
+msgstr ""
+
+#: admin/class-bew-system-status.php:44
+msgid "7.4 or higher"
+msgstr ""
+
+#: admin/class-bew-ai-presets.php:134
+msgid "A preset needs both a name and an instruction."
+msgstr ""
+
+#: admin/partials/page-settings.php:491
+msgid "Actions"
+msgstr ""
+
+#: admin/notices/theme-notice.php:114
+msgid "Activate Bosa"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:332
+msgid "Activate Elementor"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:565
+msgid "Activate License"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:737
+msgid "Activate WooCommerce"
+msgstr ""
+
+#: admin/partials/page-settings.php:585
+msgid ""
+"Activate your BEW Pro license to use Pro widgets, modules, templates, and AI "
+"features."
+msgstr ""
+
+#: admin/partials/page-info.php:89 admin/partials/page-settings.php:584
+msgid "Activate Your License"
+msgstr ""
+
+#: admin/class-bew-system-status.php:134
+msgid "Active"
+msgstr ""
+
+#. %s: plugin version, e.g. "4.3.3".
+#: admin/class-bew-system-status.php:138
+#, php-format
+msgid "Active (%s)"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:420
+#: widgets/bew-elements-carousel-products.php:643
+#: widgets/bew-elements-grid-products.php:606
+#: widgets/bew-elements-products-list.php:593
+#: widgets/bew-elements-products.php:600
+msgid "Active Color"
+msgstr ""
+
+#: admin/class-bew-system-status.php:69
+msgid "Active theme"
+msgstr ""
+
+#: widgets/bew-elements-site-logo.php:44
+msgid "Add Image"
+msgstr ""
+
+#. %s: singular label
+#: inc/template-library/inc/helpers.php:61
+#: inc/template-library/inc/helpers.php:95
+#, php-format
+msgid "Add New %s"
+msgstr ""
+
+#: admin/partials/page-settings.php:480
+msgid "Add Provider"
+msgstr ""
+
+#: inc/bew-common.php:931
+msgid "Add to wishlist"
+msgstr ""
+
+#: admin/partials/page-products.php:54
+msgid ""
+"Add variation swatches, Ajax add to cart, Ajax search, sale countdowns & "
+"more — powerful shop features that boost conversions."
+msgstr ""
+
+#: inc/bew-common.php:582
+msgid "Add your custom id WITHOUT the Pound key. e.g: my-id"
+msgstr ""
+
+#: admin/partials/page-settings.php:490
+msgid "Added"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:253
+#: widgets/bew-elements-grid-products.php:267
+#: widgets/bew-elements-products-list.php:252
+#: widgets/bew-elements-products.php:257
+msgid "Advanced"
+msgstr ""
+
+#: inc/bew-common.php:539
+msgid "After"
+msgstr ""
+
+#: admin/partials/page-settings.php:52 admin/partials/page-settings.php:359
+msgid "AI Builder"
+msgstr ""
+
+#: admin/class-bew-ajax.php:157
+msgid "AI feature settings saved"
+msgstr ""
+
+#: admin/partials/page-settings.php:365
+msgid "AI Features"
+msgstr ""
+
+#: admin/class-bew-ajax.php:257
+msgid "AI provider added"
+msgstr ""
+
+#: admin/partials/page-settings.php:429
+msgid "AI Provider Integration"
+msgstr ""
+
+#: admin/class-bew-ajax.php:594
+msgid "AI provider removed"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:357
+msgid "Alerts"
+msgstr ""
+
+#: inc/bew-common.php:481 widgets/bew-elements-blog.php:109
+#: widgets/bew-elements-carousel-products.php:79
+#: widgets/bew-elements-categories.php:72
+#: widgets/bew-elements-contact-form-7.php:85
+#: widgets/bew-elements-contact-form-7.php:391
+#: widgets/bew-elements-grid-products.php:87
+#: widgets/bew-elements-products-list.php:54
+#: widgets/bew-elements-products.php:85 widgets/bew-elements-site-logo.php:66
+msgid "Alignment"
+msgstr ""
+
+#. %s: plural label
+#: inc/template-library/inc/helpers.php:59
+#: inc/template-library/inc/helpers.php:89
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:62 widgets/bew-elements-search.php:51
+#: widgets/bew-elements-search.php:52 widgets/bew-elements-search.php:162
+#: widgets/bew-elements-search.php:377
+#: inc/template-library/elementor/class-modal.php:138
+msgid "All Categories"
+msgstr ""
+
+#: widgets/bew-elements-search.php:49
+msgid "All Categories Placeholder"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:118
+#: widgets/bew-elements-grid-products.php:134
+#: widgets/bew-elements-products-list.php:119
+#: widgets/bew-elements-products.php:124
+msgid "All Products"
+msgstr ""
+
+#: admin/partials/page-products.php:95
+msgid "All-in-one Bundle"
+msgstr ""
+
+#: admin/ai-provider-types.php:64
+msgid "Anthropic"
+msgstr ""
+
+#: admin/ai-provider-types.php:68
+msgid "Anthropic Account ↗"
+msgstr ""
+
+#: admin/partials/page-settings.php:455 admin/partials/page-settings.php:489
+msgid "API Key"
+msgstr ""
+
+#: admin/class-bew-ajax.php:213 admin/class-bew-ajax.php:498
+msgid "API key is required"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:94
+msgid "Apply"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:41
+#: widgets/bew-elements-carousel-products.php:341
+msgid "Arrows"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:191
+#: widgets/bew-elements-carousel-products.php:300
+#: widgets/bew-elements-categories-list.php:155
+#: widgets/bew-elements-categories.php:184
+#: widgets/bew-elements-grid-products.php:314
+#: widgets/bew-elements-products-list.php:299
+#: widgets/bew-elements-products.php:304
+msgid "ASC"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:35
+msgid "Ask your hosting provider to update this setting."
+msgstr ""
+
+#: widgets/bew-elements-blog.php:208
+msgid "Author"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:65
+msgid "Auto Play"
+msgstr ""
+
+#: admin/class-bew-admin.php:214
+msgid ""
+"Automatic detection isn't available for this provider. Enter the model ID "
+"manually."
+msgstr ""
+
+#: admin/ai-provider-models.php:406
+msgid ""
+"Automatic model detection is not available for this provider. Enter the "
+"model ID manually."
+msgstr ""
+
+#: admin/class-bew-system-status.php:39
+msgid "Available"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:108
+msgid "Back"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:157
+msgid "Back To Kit"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:153
+msgid "Back To Pages"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:154
+msgid "Back To Sections"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:152
+#: inc/template-library/elementor/class-modal.php:156
+msgid "Back To Templates"
+msgstr ""
+
+#: admin/partials/page-settings.php:317
+#: modules/back-to-top/class-site-settings.php:42
+#: modules/back-to-top/class-site-settings.php:65
+msgid "Back to Top"
+msgstr ""
+
+#: inc/bew-common.php:1107 inc/bew-common.php:1129
+#: widgets/bew-elements-carousel-products.php:352
+#: widgets/bew-elements-carousel-products.php:720
+#: widgets/bew-elements-carousel-products.php:742
+#: widgets/bew-elements-cart.php:136 widgets/bew-elements-cart.php:167
+#: widgets/bew-elements-contact-form-7.php:147
+#: widgets/bew-elements-contact-form-7.php:168
+#: widgets/bew-elements-contact-form-7.php:191
+#: widgets/bew-elements-contact-form-7.php:264
+#: widgets/bew-elements-contact-form-7.php:285
+#: widgets/bew-elements-contact-form-7.php:308
+#: widgets/bew-elements-dropdown-nav.php:145
+#: widgets/bew-elements-dropdown-nav.php:176
+#: widgets/bew-elements-grid-products.php:683
+#: widgets/bew-elements-grid-products.php:705
+#: widgets/bew-elements-my-account.php:110
+#: widgets/bew-elements-my-account.php:141
+#: widgets/bew-elements-my-account.php:196
+#: widgets/bew-elements-my-account.php:227
+#: widgets/bew-elements-products-list.php:670
+#: widgets/bew-elements-products-list.php:692
+#: widgets/bew-elements-products.php:677 widgets/bew-elements-products.php:699
+#: widgets/bew-elements-search.php:299 widgets/bew-elements-search.php:321
+#: widgets/bew-elements-yith-compare.php:113
+#: widgets/bew-elements-yith-compare.php:144
+#: widgets/bew-elements-yith-compare.php:201
+#: widgets/bew-elements-yith-compare.php:232
+#: widgets/bew-elements-yith-wishlist.php:108
+#: widgets/bew-elements-yith-wishlist.php:139
+#: widgets/bew-elements-yith-wishlist.php:196
+#: widgets/bew-elements-yith-wishlist.php:227
+msgid "Background"
+msgstr ""
+
+#: inc/bew-common.php:648 inc/bew-common.php:675 inc/bew-common.php:1035
+#: inc/bew-common.php:1048 widgets/bew-elements-blog.php:396
+#: widgets/bew-elements-blog.php:495
+#: widgets/bew-elements-carousel-products.php:318
+#: widgets/bew-elements-carousel-products.php:782
+#: widgets/bew-elements-carousel-products.php:804
+#: widgets/bew-elements-cart.php:205 widgets/bew-elements-cart.php:229
+#: widgets/bew-elements-cart.php:298 widgets/bew-elements-cart.php:419
+#: widgets/bew-elements-cart.php:429
+#: widgets/bew-elements-categories-list.php:184
+#: widgets/bew-elements-categories-list.php:195
+#: widgets/bew-elements-categories-list.php:361
+#: widgets/bew-elements-categories-list.php:374
+#: widgets/bew-elements-categories.php:202
+#: widgets/bew-elements-contact-form-7.php:424
+#: widgets/bew-elements-contact-form-7.php:439
+#: widgets/bew-elements-contact-form-7.php:454
+#: widgets/bew-elements-contact-form-7.php:469
+#: widgets/bew-elements-dropdown-nav.php:379
+#: widgets/bew-elements-grid-products.php:332
+#: widgets/bew-elements-grid-products.php:745
+#: widgets/bew-elements-products-list.php:317
+#: widgets/bew-elements-products-list.php:732
+#: widgets/bew-elements-products-list.php:754
+#: widgets/bew-elements-products.php:322 widgets/bew-elements-products.php:739
+#: widgets/bew-elements-products.php:761 widgets/bew-elements-search.php:79
+#: widgets/bew-elements-search.php:105 widgets/bew-elements-search.php:172
+#: widgets/bew-elements-search.php:232 widgets/bew-elements-search.php:245
+#: modules/back-to-top/class-site-settings.php:240
+#: modules/back-to-top/class-site-settings.php:269
+#: modules/preloader/class-site-settings.php:148
+msgid "Background Color"
+msgstr ""
+
+#: inc/bew-common.php:538
+msgid "Before"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:80 admin/partials/page-settings.php:54
+#: admin/partials/page-settings.php:361
+msgid "Beta"
+msgstr ""
+
+#: admin/class-bew-admin.php:48 admin/class-bew-admin.php:49
+msgid "BEW"
+msgstr ""
+
+#. Name of the plugin
+msgid "BEW - Elementor Addons, Templates & AI Builder"
+msgstr ""
+
+#: admin/class-bew-system-status.php:74
+msgid "BEW adds its widgets and templates inside Elementor."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:79
+msgid "BEW AI"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:25
+msgid "BEW Back to Top"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:982
+msgid "BEW Elements"
+msgstr ""
+
+#: admin/partials/page-info.php:69
+msgid "BEW Free VS Pro"
+msgstr ""
+
+#: admin/class-bew-admin.php:61
+msgid "BEW Info"
+msgstr ""
+
+#: admin/partials/page-info.php:54
+msgid ""
+"BEW is now installed and ready to use. We hope the following information "
+"will help and you enjoy using it!"
+msgstr ""
+
+#: modules/preloader/class-site-settings.php:22
+msgid "BEW Preloader"
+msgstr ""
+
+#: admin/partials/page-products.php:65 admin/partials/page-products.php:77
+msgid "BEW Pro"
+msgstr ""
+
+#: admin/class-bew-admin.php:60
+msgid "BEW Pro Info"
+msgstr ""
+
+#: admin/partials/page-products.php:67
+msgid ""
+"BEW Pro is installed. Activate your license to unlock Pro widgets, modules, "
+"3,000+ templates & AI-powered content generation."
+msgstr ""
+
+#: admin/partials/page-info.php:50
+msgid ""
+"BEW Pro is installed. Activate your license to unlock Pro widgets, modules, "
+"templates and AI content generation."
+msgstr ""
+
+#: admin/partials/page-settings.php:30
+msgid "BEW Settings"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:122
+msgid "BEW Template Library requires Elementor to be installed and activated."
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:117
+#: inc/template-library/elementor/class-modal.php:136
+#: inc/template-library/elementor/class-source.php:32
+msgid "BEW Templates"
+msgstr ""
+
+#: inc/template-library/elementor/class-source.php:136
+#: inc/template-library/elementor/class-source.php:144
+#: inc/template-library/elementor/class-source.php:152
+#: inc/template-library/elementor/class-source.php:160
+#: inc/template-library/elementor/class-source.php:168
+msgid "BEW templates are read-only."
+msgstr ""
+
+#: admin/notices/sale-notice.php:129
+msgid "Black Friday Sale: 40% off BEW Pro"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:16
+msgid "Blog"
+msgstr ""
+
+#: admin/partials/page-settings.php:397
+msgid "Blog Generator"
+msgstr ""
+
+#: admin/partials/page-settings.php:88
+msgid "Blog Grid"
+msgstr ""
+
+#: inc/bew-common.php:145 widgets/bew-elements-blog.php:879
+#: widgets/bew-elements-grid-products.php:872
+#: widgets/bew-elements-products.php:882
+msgid "Border"
+msgstr ""
+
+#: inc/bew-common.php:650 inc/bew-common.php:680
+#: widgets/bew-elements-carousel-products.php:749
+#: widgets/bew-elements-cart.php:430
+#: widgets/bew-elements-categories-list.php:197
+#: widgets/bew-elements-categories-list.php:376
+#: widgets/bew-elements-contact-form-7.php:176
+#: widgets/bew-elements-contact-form-7.php:199
+#: widgets/bew-elements-contact-form-7.php:291
+#: widgets/bew-elements-contact-form-7.php:314
+#: widgets/bew-elements-contact-form-7.php:428
+#: widgets/bew-elements-contact-form-7.php:443
+#: widgets/bew-elements-contact-form-7.php:458
+#: widgets/bew-elements-contact-form-7.php:473
+#: widgets/bew-elements-grid-products.php:712
+#: widgets/bew-elements-my-account.php:234
+#: widgets/bew-elements-products-list.php:699
+#: widgets/bew-elements-products.php:706 widgets/bew-elements-search.php:107
+#: widgets/bew-elements-search.php:247
+msgid "Border Color"
+msgstr ""
+
+#: inc/bew-common.php:1050 inc/bew-common.php:1136
+#: widgets/bew-elements-cart.php:174
+#: widgets/bew-elements-categories-list.php:290
+#: widgets/bew-elements-dropdown-nav.php:183
+#: widgets/bew-elements-dropdown-nav.php:392
+#: widgets/bew-elements-my-account.php:148 widgets/bew-elements-search.php:328
+#: widgets/bew-elements-yith-compare.php:151
+#: widgets/bew-elements-yith-compare.php:239
+#: widgets/bew-elements-yith-wishlist.php:146
+#: widgets/bew-elements-yith-wishlist.php:234
+msgid "Border Hover Color"
+msgstr ""
+
+#: inc/bew-common.php:696 inc/bew-common.php:1065 inc/bew-common.php:1151
+#: widgets/bew-elements-blog.php:400 widgets/bew-elements-blog.php:499
+#: widgets/bew-elements-blog.php:627 widgets/bew-elements-blog.php:884
+#: widgets/bew-elements-carousel-products.php:322
+#: widgets/bew-elements-carousel-products.php:571
+#: widgets/bew-elements-carousel-products.php:764
+#: widgets/bew-elements-carousel-products.php:788
+#: widgets/bew-elements-cart.php:182 widgets/bew-elements-cart.php:209
+#: widgets/bew-elements-cart.php:233 widgets/bew-elements-cart.php:437
+#: widgets/bew-elements-categories-list.php:205
+#: widgets/bew-elements-categories-list.php:292
+#: widgets/bew-elements-categories-list.php:384
+#: widgets/bew-elements-categories.php:206
+#: widgets/bew-elements-categories.php:331
+#: widgets/bew-elements-categories.php:365
+#: widgets/bew-elements-contact-form-7.php:222
+#: widgets/bew-elements-contact-form-7.php:324
+#: widgets/bew-elements-contact-form-7.php:373
+#: widgets/bew-elements-dropdown-nav.php:198
+#: widgets/bew-elements-grid-products.php:336
+#: widgets/bew-elements-grid-products.php:533
+#: widgets/bew-elements-grid-products.php:727
+#: widgets/bew-elements-grid-products.php:751
+#: widgets/bew-elements-grid-products.php:877
+#: widgets/bew-elements-my-account.php:163
+#: widgets/bew-elements-my-account.php:242
+#: widgets/bew-elements-products-list.php:321
+#: widgets/bew-elements-products-list.php:518
+#: widgets/bew-elements-products-list.php:714
+#: widgets/bew-elements-products-list.php:738
+#: widgets/bew-elements-products.php:326 widgets/bew-elements-products.php:523
+#: widgets/bew-elements-products.php:721 widgets/bew-elements-products.php:745
+#: widgets/bew-elements-products.php:887 widgets/bew-elements-search.php:130
+#: widgets/bew-elements-search.php:183 widgets/bew-elements-search.php:255
+#: widgets/bew-elements-search.php:343 widgets/bew-elements-site-logo.php:164
+#: widgets/bew-elements-yith-compare.php:166
+#: widgets/bew-elements-yith-compare.php:254
+#: widgets/bew-elements-yith-wishlist.php:161
+#: widgets/bew-elements-yith-wishlist.php:249
+#: modules/back-to-top/class-site-settings.php:201
+msgid "Border Radius"
+msgstr ""
+
+#: admin/notices/theme-notice.php:111
+msgid ""
+"Bosa is a free, fast Elementor and WooCommerce theme that pairs with BEW, so "
+"its widgets and templates look and work as designed."
+msgstr ""
+
+#: admin/partials/page-products.php:42
+msgid "Bosa Pro"
+msgstr ""
+
+#: admin/partials/page-products.php:90
+msgid "Bosa Pro Extension"
+msgstr ""
+
+#: admin/partials/page-products.php:53
+msgid "Bosa Shop Extension Pro"
+msgstr ""
+
+#. Author of the plugin
+msgid "Bosa Themes"
+msgstr ""
+
+#: widgets/bew-elements-products-list.php:91
+msgid "Bottom"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:98
+msgid "Bottom Left"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:102
+msgid "Bottom Right"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:228
+#: widgets/bew-elements-contact-form-7.php:330
+#: widgets/bew-elements-contact-form-7.php:379
+msgid "Box Shadow"
+msgstr ""
+
+#: admin/partials/page-settings.php:431
+msgid ""
+"Bring the account you already use with your AI providers — no separate "
+"subscription, no markup. Pay the provider directly and choose the model that "
+"best fits your needs and budget."
+msgstr ""
+
+#: modules/preloader/class-site-settings.php:51
+#: modules/preloader/class-site-settings.php:76
+msgid "Built-in Preloader"
+msgstr ""
+
+#: admin/partials/page-settings.php:382
+msgid "Bulk Text & Image Generator"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:696
+#: widgets/bew-elements-grid-products.php:659
+#: widgets/bew-elements-products-list.php:646
+#: widgets/bew-elements-products.php:653
+msgid "Button"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:359 widgets/bew-elements-blog.php:754
+msgid "Button / Read More"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:87
+msgid "Button appears after scrolling this distance."
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:177
+msgid "Button Height"
+msgstr ""
+
+#: inc/bew-common.php:576
+msgid "Button ID"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:62
+msgid "Button Text"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:165
+msgid "Button Width"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:88
+#: widgets/bew-elements-categories.php:117
+msgid "By Parent"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:96 admin/class-bew-ai-editor.php:115
+#: admin/class-bew-ai-editor.php:143
+msgid "Cancel"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:128
+#: widgets/bew-elements-grid-products.php:144
+#: widgets/bew-elements-products-list.php:129
+#: widgets/bew-elements-products.php:134
+msgid "Cat Filter Rule"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:656
+#: inc/template-library/inc/class-template-library.php:96
+msgid "Categories"
+msgstr ""
+
+#: widgets/bew-elements-search.php:213
+msgid "Categories Dropdown"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:320
+msgid "Categories Separator"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:139
+#: inc/template-library/inc/class-template-library.php:95
+msgid "Category"
+msgstr ""
+
+#: inc/bew-common.php:489 widgets/bew-elements-blog.php:117
+#: widgets/bew-elements-blog.php:143
+#: widgets/bew-elements-carousel-products.php:86
+#: widgets/bew-elements-categories-list.php:321
+#: widgets/bew-elements-categories.php:80
+#: widgets/bew-elements-contact-form-7.php:93
+#: widgets/bew-elements-contact-form-7.php:399
+#: widgets/bew-elements-grid-products.php:61
+#: widgets/bew-elements-grid-products.php:94
+#: widgets/bew-elements-products-list.php:61
+#: widgets/bew-elements-products-list.php:87
+#: widgets/bew-elements-products.php:57 widgets/bew-elements-products.php:92
+#: widgets/bew-elements-site-logo.php:74
+msgid "Center"
+msgstr ""
+
+#: admin/partials/components/component-changelog.php:28
+msgid "Changelog"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:22
+msgid "Check"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:85
+msgid "Checking…"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:371
+msgid "Checkout Button"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:130
+msgid "Clear all history for this item"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:112
+msgid "Clear all history for this page"
+msgstr ""
+
+#: inc/bew-common.php:419
+msgid "Click here"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:149
+msgid "Close"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:643 widgets/bew-elements-blog.php:663
+#: widgets/bew-elements-blog.php:682 widgets/bew-elements-blog.php:698
+#: widgets/bew-elements-carousel-products.php:346
+#: widgets/bew-elements-carousel-products.php:418
+#: widgets/bew-elements-carousel-products.php:594
+#: widgets/bew-elements-carousel-products.php:641
+#: widgets/bew-elements-carousel-products.php:784
+#: widgets/bew-elements-carousel-products.php:806
+#: widgets/bew-elements-categories-list.php:304
+#: widgets/bew-elements-categories-list.php:359
+#: widgets/bew-elements-categories-list.php:372
+#: widgets/bew-elements-categories.php:355
+#: widgets/bew-elements-contact-form-7.php:78
+#: widgets/bew-elements-contact-form-7.php:118
+#: widgets/bew-elements-contact-form-7.php:153
+#: widgets/bew-elements-contact-form-7.php:174
+#: widgets/bew-elements-contact-form-7.php:197
+#: widgets/bew-elements-contact-form-7.php:426
+#: widgets/bew-elements-contact-form-7.php:441
+#: widgets/bew-elements-contact-form-7.php:456
+#: widgets/bew-elements-contact-form-7.php:471
+#: widgets/bew-elements-grid-products.php:557
+#: widgets/bew-elements-grid-products.php:575
+#: widgets/bew-elements-grid-products.php:604
+#: widgets/bew-elements-grid-products.php:747
+#: widgets/bew-elements-products-list.php:544
+#: widgets/bew-elements-products-list.php:562
+#: widgets/bew-elements-products-list.php:591
+#: widgets/bew-elements-products-list.php:734
+#: widgets/bew-elements-products-list.php:756
+#: widgets/bew-elements-products.php:551 widgets/bew-elements-products.php:569
+#: widgets/bew-elements-products.php:598 widgets/bew-elements-products.php:741
+#: widgets/bew-elements-products.php:763
+msgid "Color"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:700
+msgid "Color: Hover"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:228
+msgid "Column Gap"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:413 widgets/bew-elements-grid-products.php:349
+#: widgets/bew-elements-products-list.php:334
+#: widgets/bew-elements-products.php:339
+msgid "Columns Gap"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:211
+msgid "Comment Count"
+msgstr ""
+
+#: inc/bew-common.php:805 inc/bew-common.php:899
+#: widgets/bew-elements-yith-compare.php:41
+msgid "Compare"
+msgstr ""
+
+#: inc/bew-common.php:844
+msgid "Compare & Wishlist"
+msgstr ""
+
+#: inc/bew-common.php:963
+msgid "Compare & Wishlist Icon"
+msgstr ""
+
+#: inc/bew-common.php:1076
+msgid "Compare & Wishlist Label"
+msgstr ""
+
+#: inc/bew-common.php:897
+msgid "Compare Label"
+msgstr ""
+
+#: inc/bew-common.php:911
+msgid "Compare Label Tooltip"
+msgstr ""
+
+#: admin/partials/page-settings.php:430
+msgid ""
+"Connect AI providers using your own API keys. Keys are stored encrypted and "
+"are only used by AI-powered features in this plugin."
+msgstr ""
+
+#: admin/class-bew-ajax.php:377
+msgid "Connect an AI provider first"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:82
+msgid "Connect an AI provider in BEW Settings to use this feature."
+msgstr ""
+
+#: admin/partials/page-settings.php:483
+msgid "Connected Providers"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:16
+#: admin/partials/page-settings.php:94
+msgid "Contact Form 7"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:58 widgets/bew-elements-cart.php:62
+#: widgets/bew-elements-categories-list.php:40
+#: widgets/bew-elements-categories.php:40
+#: widgets/bew-elements-dropdown-nav.php:41
+#: widgets/bew-elements-grid-products.php:40
+#: widgets/bew-elements-my-account.php:32
+#: widgets/bew-elements-products-list.php:36
+#: widgets/bew-elements-products.php:36 widgets/bew-elements-site-logo.php:35
+#: widgets/bew-elements-yith-compare.php:32
+#: widgets/bew-elements-yith-wishlist.php:32
+msgid "Content"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:314
+msgid "Content Alignment"
+msgstr ""
+
+#: admin/class-bew-admin.php:205
+msgid "Copied!"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:65
+msgid "Copy system info"
+msgstr ""
+
+#: admin/ai-text-generator.php:33
+msgid ""
+"Could not reach the AI provider (a connection issue, e.g. a timeout) -- this "
+"is not related to your API key or usage limits. Please try again."
+msgstr ""
+
+#: admin/class-bew-ajax.php:231
+msgid ""
+"Could not securely store this API key -- your server is missing the PHP "
+"OpenSSL extension (or it failed unexpectedly). Please contact your host."
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:143
+#: widgets/bew-elements-categories-list.php:343
+#: widgets/bew-elements-categories.php:172
+msgid "Count"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:409
+msgid "Count Height"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:391
+msgid "Count Width"
+msgstr ""
+
+#. Abbreviation for "days" in the sale countdown, e.g. the "d" in "5d 14h".
+#: admin/notices/sale-notice.php:173
+msgctxt "countdown days"
+msgid "d"
+msgstr ""
+
+#. Abbreviation for "hours" in the sale countdown, e.g. the "h" in "5d 14h".
+#: admin/notices/sale-notice.php:175
+msgctxt "countdown hours"
+msgid "h"
+msgstr ""
+
+#. Abbreviation for "minutes" in the sale countdown, e.g. the "m" in "32m 10s".
+#: admin/notices/sale-notice.php:177
+msgctxt "countdown minutes"
+msgid "m"
+msgstr ""
+
+#. Abbreviation for "seconds" in the sale countdown, e.g. the "s" in "32m 10s".
+#: admin/notices/sale-notice.php:179
+msgctxt "countdown seconds"
+msgid "s"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:220
+msgid "Counts"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:300 widgets/bew-elements-cart.php:317
+msgid "Cross Color"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:817 widgets/bew-elements-grid-products.php:810
+#: widgets/bew-elements-products.php:820
+#: admin/partials/tab-system-status.php:23
+#: admin/partials/components/component-changelog.php:35
+msgid "Current"
+msgstr ""
+
+#: widgets/bew-elements-site-logo.php:39
+#: modules/preloader/class-site-settings.php:55
+#: modules/preloader/class-site-settings.php:110
+msgid "Custom Image"
+msgstr ""
+
+#: modules/preloader/class-site-settings.php:122
+msgid "Custom Image Size"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:119
+#: widgets/bew-elements-grid-products.php:135
+#: widgets/bew-elements-products-list.php:120
+#: widgets/bew-elements-products.php:125
+msgid "Custom Query"
+msgstr ""
+
+#: widgets/bew-elements-site-logo.php:98
+msgid "Custom URL"
+msgstr ""
+
+#: admin/partials/page-info.php:110
+msgid "Customization Request"
+msgstr ""
+
+#: inc/bew-common.php:439
+msgid "Danger"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:204
+#: widgets/bew-elements-carousel-products.php:282
+#: widgets/bew-elements-grid-products.php:296
+#: widgets/bew-elements-products-list.php:281
+#: widgets/bew-elements-products.php:286
+msgid "Date"
+msgstr ""
+
+#: admin/class-bew-admin.php:216 inc/bew-common.php:435
+#: widgets/bew-elements-blog.php:189 widgets/bew-elements-blog.php:203
+#: widgets/bew-elements-carousel-products.php:50
+#: widgets/bew-elements-site-logo.php:96 admin/partials/page-settings.php:511
+msgid "Default"
+msgstr ""
+
+#: admin/class-bew-ajax.php:302
+msgid "Default provider updated"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:625
+#: widgets/bew-elements-grid-products.php:588
+#: widgets/bew-elements-products-list.php:575
+#: widgets/bew-elements-products.php:582
+msgid "Del Price Color"
+msgstr ""
+
+#: admin/class-bew-admin.php:206 admin/partials/page-settings.php:533
+msgid "Delete"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:113
+msgid "Delete all saved history for this page? This can't be undone."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:111
+msgid "Delete this entry"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:148
+msgid "Delete this preset"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:190
+#: widgets/bew-elements-carousel-products.php:301
+#: widgets/bew-elements-categories-list.php:156
+#: widgets/bew-elements-categories.php:185
+#: widgets/bew-elements-grid-products.php:315
+#: widgets/bew-elements-products-list.php:300
+#: widgets/bew-elements-products.php:305
+msgid "DESC"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:142
+#: widgets/bew-elements-categories.php:171
+msgid "Description"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:298
+msgid "Display Author"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:309
+msgid "Display Categories"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:287
+msgid "Display Comments"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:276
+msgid "Display Date"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:333
+msgid "Display Excerpt"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:46
+msgid "Display on Hover"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:265
+msgid "Display Title"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:337
+msgid "Divider"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:304 widgets/bew-elements-dropdown-nav.php:355
+msgid "Divider Color"
+msgstr ""
+
+#: admin/partials/page-info.php:78
+msgid "Documentation"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:59
+#: widgets/bew-elements-carousel-products.php:413
+msgid "Dots"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:427
+msgid "Dots Size"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:445
+msgid "Dots Spacing"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:90
+msgid "Drop Icon"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:300
+msgid "Dropdown"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:16 admin/partials/page-settings.php:82
+msgid "Dropdown Nav"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:141
+msgid "e.g. Casual bakery voice"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:90
+msgid "e.g. make it shorter, more playful…"
+msgstr ""
+
+#. %s: singular label
+#: inc/template-library/inc/helpers.php:63
+#: inc/template-library/inc/helpers.php:91
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:248
+msgid "Elements"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:364
+msgid "Enable Button"
+msgstr ""
+
+#: admin/partials/page-settings.php:366
+msgid ""
+"Enable or disable individual AI features. Disabled features will not appear "
+"in the editor."
+msgstr ""
+
+#: admin/partials/page-settings.php:313
+msgid "Enable or disable modules."
+msgstr ""
+
+#: admin/partials/page-settings.php:274
+msgid "Enable or disable the BEW Template Library inside the Elementor editor."
+msgstr ""
+
+#: admin/partials/page-settings.php:68
+msgid ""
+"Enable or disable widgets. Disabled widgets will not appear in Elementor."
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Enhance your website building experience with powerful Elementor widgets and "
+"a versatile, ready-to-use template library & AI-powered Content Generation "
+"for seamless customization and improved workflow efficiency."
+msgstr ""
+
+#: admin/class-bew-admin.php:213
+msgid "Enter model ID, e.g. gpt-4o"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:221 widgets/bew-elements-blog.php:234
+msgid "Enter the categories slugs seperated by a \"comma\""
+msgstr ""
+
+#: admin/partials/page-settings.php:475
+msgid ""
+"Enter your API key above, then load the models it can access and pick one as "
+"the default."
+msgstr ""
+
+#: admin/partials/page-info.php:92
+msgid ""
+"Enter your BEW Pro license key to unlock Pro widgets, modules, 3,000+ "
+"templates & AI-powered Content Generation."
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:312
+msgid "Entrance Animation"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:104 widgets/bew-elements-categories.php:96
+#: widgets/bew-elements-grid-products.php:79
+#: widgets/bew-elements-products.php:75
+msgid "Equal Heights"
+msgstr ""
+
+#: admin/partials/page-products.php:91
+msgid ""
+"Everything to launch your online store — or any website: Bosa Pro with 200+ "
+"pre-built websites, BEW with 3,000+ templates & AI content generation, and "
+"Bosa Shop Extension with conversion-boosting WooCommerce features."
+msgstr ""
+
+#: widgets/bew-elements-blog.php:677
+msgid "Excerpt"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:344
+msgid "Excerpt Length"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:233
+#: widgets/bew-elements-carousel-products.php:133
+#: widgets/bew-elements-grid-products.php:149
+#: widgets/bew-elements-products-list.php:134
+#: widgets/bew-elements-products.php:139
+msgid "Exclude Categories"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:236
+#: widgets/bew-elements-grid-products.php:252
+#: widgets/bew-elements-products-list.php:237
+#: widgets/bew-elements-products.php:242
+msgid "Exclude Current Product"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:205
+#: widgets/bew-elements-grid-products.php:221
+#: widgets/bew-elements-products-list.php:206
+#: widgets/bew-elements-products.php:211
+msgid "Exclude Products"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:164
+#: widgets/bew-elements-grid-products.php:180
+#: widgets/bew-elements-products-list.php:165
+#: widgets/bew-elements-products.php:170
+msgid "Exclude Tags"
+msgstr ""
+
+#: admin/partials/page-settings.php:557
+msgid ""
+"Experiencing an issue with this version? You can rollback the previous "
+"version."
+msgstr ""
+
+#: admin/partials/page-products.php:35
+msgid "Explore our complete suite of premium WordPress products and solutions."
+msgstr ""
+
+#: admin/partials/page-info.php:70
+msgid ""
+"Explore the difference between Free and Pro versions and choose what suits "
+"you best."
+msgstr ""
+
+#: inc/template-library/elementor/class-source.php:176
+msgid "Export is not supported for BEW templates."
+msgstr ""
+
+#: inc/bew-common.php:749
+msgid "Extra Large"
+msgstr ""
+
+#: inc/bew-common.php:745
+msgid "Extra Small"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:317
+msgid "Fade In"
+msgstr ""
+
+#: modules/preloader/class-site-settings.php:189
+msgid "Fade Out Duration (ms)"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:169
+msgid "Failed"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:269
+#: widgets/bew-elements-grid-products.php:283
+#: widgets/bew-elements-products-list.php:268
+#: widgets/bew-elements-products.php:273
+msgid "Featured"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:264
+#: widgets/bew-elements-grid-products.php:278
+#: widgets/bew-elements-products-list.php:263
+#: widgets/bew-elements-products.php:268
+msgid "Filter By"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:98
+msgid "Fit Rows"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:319
+msgid "Float"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:183
+#: widgets/bew-elements-contact-form-7.php:298
+#: widgets/bew-elements-search.php:99
+msgid "Focus"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:70
+msgid "Footer"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:70
+msgid "Footers"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:40
+msgid "Form"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:158
+msgid "Free"
+msgstr ""
+
+#. %s: link to Google AI Studio
+#: admin/ai-provider-types.php:35
+#, php-format
+msgid ""
+"Free to use, no card required (Gemini Flash models, rate-limited). You can "
+"get your API Keys in your %s."
+msgstr ""
+
+#. %s: link to the Groq console API keys page
+#: admin/ai-provider-types.php:100
+#, php-format
+msgid ""
+"Free to use, no card required, across their full model catalog (rate-limited)"
+". Get your API key from your %s."
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:342
+msgid "Full Width Button"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:380
+msgid "Gap"
+msgstr ""
+
+#: inc/bew-common.php:996
+msgid "Gap Between Icons"
+msgstr ""
+
+#: admin/partials/page-settings.php:244
+msgid "General"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:92
+msgid "Generate"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:93
+msgid "Generating…"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:103
+msgid "Get BEW Pro to access advanced AI features."
+msgstr ""
+
+#: admin/partials/page-info.php:119
+msgid ""
+"Get community help, find solutions, & connect with the BEW community. BEW "
+"Pro users can submit a support ticket directly to our core support team."
+msgstr ""
+
+#: admin/partials/page-info.php:118
+msgid "Get Priority Support Access"
+msgstr ""
+
+#: admin/partials/page-info.php:112
+msgid "Get Service"
+msgstr ""
+
+#: admin/notices/sale-notice.php:143
+msgid "Get the deal"
+msgstr ""
+
+#: admin/notices/theme-notice.php:110
+msgid "Get the most from BEW with the Bosa theme."
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:750
+msgid "Get WooCommerce"
+msgstr ""
+
+#: inc/bew-common.php:1226
+msgid "Go Premium for More Features"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:146
+msgid "Go Pro"
+msgstr ""
+
+#: admin/ai-provider-types.php:32
+msgid "Google"
+msgstr ""
+
+#: admin/ai-provider-types.php:36
+msgid "Google AI Studio ↗"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:68
+msgid "Grid Columns"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:380
+msgid "Grid Item"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:94
+msgid "Grid Style"
+msgstr ""
+
+#: admin/ai-provider-types.php:97
+msgid "Groq"
+msgstr ""
+
+#: admin/ai-provider-types.php:101
+msgid "GroqCloud Console ↗"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:69
+msgid "Header"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:69
+msgid "Headers"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:269 widgets/bew-elements-blog.php:280
+#: widgets/bew-elements-blog.php:291 widgets/bew-elements-blog.php:302
+#: widgets/bew-elements-blog.php:313 widgets/bew-elements-blog.php:337
+#: widgets/bew-elements-categories-list.php:127
+#: widgets/bew-elements-categories.php:156
+#: widgets/bew-elements-contact-form-7.php:72
+#: widgets/bew-elements-dropdown-nav.php:55
+#: widgets/bew-elements-dropdown-nav.php:75
+#: widgets/bew-elements-dropdown-nav.php:93
+#: widgets/bew-elements-dropdown-nav.php:111
+#: widgets/bew-elements-dropdown-nav.php:340
+msgid "Hide"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:124
+#: widgets/bew-elements-categories.php:153
+msgid "Hide Empty"
+msgstr ""
+
+#. 1: current item number, 2: total number of items.
+#: admin/class-bew-ai-editor.php:126
+#, php-format
+msgid "History — %1$d of %2$d"
+msgstr ""
+
+#. %s: field name, e.g. "Headline".
+#: admin/class-bew-ai-editor.php:106
+#, php-format
+msgid "History — %s"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:114
+msgid "Horizontal Offset"
+msgstr ""
+
+#: inc/bew-common.php:657 inc/bew-common.php:1042 inc/bew-common.php:1119
+#: widgets/bew-elements-blog.php:491 widgets/bew-elements-blog.php:568
+#: widgets/bew-elements-blog.php:802
+#: widgets/bew-elements-carousel-products.php:512
+#: widgets/bew-elements-carousel-products.php:732
+#: widgets/bew-elements-cart.php:148 widgets/bew-elements-cart.php:311
+#: widgets/bew-elements-cart.php:425
+#: widgets/bew-elements-categories-list.php:191
+#: widgets/bew-elements-categories-list.php:368
+#: widgets/bew-elements-categories.php:272
+#: widgets/bew-elements-contact-form-7.php:160
+#: widgets/bew-elements-contact-form-7.php:275
+#: widgets/bew-elements-dropdown-nav.php:157
+#: widgets/bew-elements-dropdown-nav.php:267
+#: widgets/bew-elements-dropdown-nav.php:386
+#: widgets/bew-elements-grid-products.php:474
+#: widgets/bew-elements-grid-products.php:695
+#: widgets/bew-elements-grid-products.php:795
+#: widgets/bew-elements-my-account.php:122
+#: widgets/bew-elements-my-account.php:208
+#: widgets/bew-elements-products-list.php:459
+#: widgets/bew-elements-products-list.php:682
+#: widgets/bew-elements-products.php:464 widgets/bew-elements-products.php:689
+#: widgets/bew-elements-products.php:805 widgets/bew-elements-search.php:239
+#: widgets/bew-elements-search.php:311 widgets/bew-elements-site-logo.php:215
+#: widgets/bew-elements-yith-compare.php:125
+#: widgets/bew-elements-yith-compare.php:213
+#: widgets/bew-elements-yith-wishlist.php:120
+#: widgets/bew-elements-yith-wishlist.php:208
+#: modules/back-to-top/class-site-settings.php:252
+msgid "Hover"
+msgstr ""
+
+#: widgets/bew-elements-categories.php:359
+msgid "Hover Border Color"
+msgstr ""
+
+#: inc/bew-common.php:131 widgets/bew-elements-blog.php:645
+#: widgets/bew-elements-blog.php:665
+#: widgets/bew-elements-carousel-products.php:422
+#: widgets/bew-elements-carousel-products.php:596
+#: widgets/bew-elements-carousel-products.php:614
+#: widgets/bew-elements-categories-list.php:306
+#: widgets/bew-elements-categories.php:357
+#: widgets/bew-elements-grid-products.php:559
+#: widgets/bew-elements-grid-products.php:577
+#: widgets/bew-elements-products-list.php:546
+#: widgets/bew-elements-products-list.php:564
+#: widgets/bew-elements-products.php:553 widgets/bew-elements-products.php:571
+msgid "Hover Color"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://bew.bosathemes.com"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://bosathemes.com"
+msgstr ""
+
+#: inc/bew-common.php:469 widgets/bew-elements-site-logo.php:108
+msgid "https://your-link.com"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:84
+msgid "I've Connected — Check Again"
+msgstr ""
+
+#: inc/bew-common.php:521 widgets/bew-elements-cart.php:69
+#: widgets/bew-elements-cart.php:89 widgets/bew-elements-dropdown-nav.php:72
+#: widgets/bew-elements-my-account.php:53
+#: widgets/bew-elements-my-account.php:67
+#: widgets/bew-elements-yith-compare.php:51
+#: widgets/bew-elements-yith-compare.php:65
+#: widgets/bew-elements-yith-wishlist.php:51
+#: widgets/bew-elements-yith-wishlist.php:65
+#: modules/back-to-top/class-site-settings.php:50
+msgid "Icon"
+msgstr ""
+
+#: widgets/bew-elements-search.php:262
+msgid "Icon Button"
+msgstr ""
+
+#: inc/bew-common.php:1024 inc/bew-common.php:1046
+#: widgets/bew-elements-cart.php:120 widgets/bew-elements-cart.php:155
+#: widgets/bew-elements-dropdown-nav.php:254
+#: widgets/bew-elements-dropdown-nav.php:274
+#: widgets/bew-elements-my-account.php:98
+#: widgets/bew-elements-my-account.php:129 widgets/bew-elements-search.php:293
+#: widgets/bew-elements-search.php:315 widgets/bew-elements-yith-compare.php:96
+#: widgets/bew-elements-yith-compare.php:132
+#: widgets/bew-elements-yith-wishlist.php:96
+#: widgets/bew-elements-yith-wishlist.php:127
+msgid "Icon Color"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:73
+#: widgets/bew-elements-carousel-products.php:799
+#: widgets/bew-elements-dropdown-nav.php:209
+#: widgets/bew-elements-products-list.php:46
+#: widgets/bew-elements-products-list.php:749
+#: widgets/bew-elements-products.php:79 widgets/bew-elements-products.php:756
+msgid "Icon Group"
+msgstr ""
+
+#: inc/bew-common.php:534
+msgid "Icon Position"
+msgstr ""
+
+#: inc/bew-common.php:974 widgets/bew-elements-blog.php:707
+#: widgets/bew-elements-carousel-products.php:362
+#: widgets/bew-elements-cart.php:97 widgets/bew-elements-dropdown-nav.php:217
+#: widgets/bew-elements-my-account.php:75 widgets/bew-elements-search.php:270
+#: widgets/bew-elements-yith-compare.php:73
+#: widgets/bew-elements-yith-wishlist.php:73
+#: modules/back-to-top/class-site-settings.php:152
+msgid "Icon Size"
+msgstr ""
+
+#: inc/bew-common.php:548 widgets/bew-elements-blog.php:741
+msgid "Icon Spacing"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:210
+msgid "ID"
+msgstr ""
+
+#: admin/partials/page-info.php:128
+msgid ""
+"If you love BEW, please leave a 5-star rating to help other users discover "
+"it."
+msgstr ""
+
+#: widgets/bew-elements-blog.php:521
+#: widgets/bew-elements-carousel-products.php:465
+#: widgets/bew-elements-categories-list.php:258
+#: widgets/bew-elements-categories.php:225
+#: widgets/bew-elements-grid-products.php:427
+#: widgets/bew-elements-products-list.php:412
+#: widgets/bew-elements-products.php:417
+msgid "Image"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1094 admin/partials/page-settings.php:100
+msgid "Image Carousel"
+msgstr ""
+
+#: admin/partials/page-settings.php:377
+msgid "Image Generator"
+msgstr ""
+
+#: inc/bew-common.php:761
+msgid "Image Position"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:255
+#: widgets/bew-elements-categories-list.php:62
+#: widgets/bew-elements-categories-list.php:266
+#: widgets/bew-elements-categories.php:62
+msgid "Image Size"
+msgstr ""
+
+#: inc/bew-common.php:409
+msgctxt "Image Size Control"
+msgid "Full"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:220
+msgid "Include Categories"
+msgstr ""
+
+#. %s: link to the Mistral console API keys page
+#: admin/ai-provider-types.php:51
+#, php-format
+msgid ""
+"Includes a rate-limited free tier for evaluation. Beyond that, you will use "
+"the same balance you already have with Mistral -- BEW AI never adds an extra "
+"charge on top. Get your API key from your %s."
+msgstr ""
+
+#. %s: link to the OpenRouter API keys page
+#: admin/ai-provider-types.php:43
+#, php-format
+msgid ""
+"Includes free models with no card required. For paid models, you will use "
+"the same OpenRouter balance you already top up -- BEW AI never adds an extra "
+"charge on top. Get your API key from your %s."
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:67
+msgid "Infinite Loop"
+msgstr ""
+
+#: inc/bew-common.php:436
+msgid "Info"
+msgstr ""
+
+#: widgets/bew-elements-search.php:61
+msgid "Input"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:127
+msgid "Inputs and Textareas"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:145
+msgid "Insert"
+msgstr ""
+
+#: inc/template-library/admin/class-editor-prompt.php:71
+#: inc/template-library/admin/class-editor-prompt.php:135
+#: inc/template-library/elementor/class-modal.php:166
+msgid "Install & Activate"
+msgstr ""
+
+#: admin/partials/page-settings.php:219
+msgid "Install and activate WooCommerce to use these widgets."
+msgstr ""
+
+#: admin/notices/theme-notice.php:116
+msgid "Install Bosa"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:338
+msgid "Install Elementor"
+msgstr ""
+
+#: inc/template-library/frontend/class-importer.php:191
+msgid "Install the plugin to display the full widget."
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:744
+msgid "Install WooCommerce"
+msgstr ""
+
+#: admin/class-bew-system-status.php:156
+msgid "Installed but inactive"
+msgstr ""
+
+#: inc/template-library/admin/class-editor-prompt.php:70
+#: inc/template-library/elementor/class-modal.php:168
+msgid "Installed ✓"
+msgstr ""
+
+#: inc/template-library/admin/class-editor-prompt.php:69
+#: inc/template-library/elementor/class-modal.php:167
+msgid "Installing…"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:88
+msgid "Instruction (optional)"
+msgstr ""
+
+#: admin/class-bew-ajax.php:114 admin/class-bew-ajax.php:143
+#: admin/class-bew-ajax.php:172
+msgid "Invalid data"
+msgstr ""
+
+#: admin/class-bew-ai-history.php:195
+msgid "Invalid history owner"
+msgstr ""
+
+#: inc/template-library/inc/class-remote-client.php:274
+msgid "Invalid JSON from the remote template service."
+msgstr ""
+
+#: inc/template-library/api/class-api.php:195
+msgid "Invalid kit ID."
+msgstr ""
+
+#: admin/class-bew-ajax.php:61
+msgid "Invalid module ID"
+msgstr ""
+
+#: inc/template-library/frontend/class-plugin-installer.php:64
+msgid "Invalid plugin slug."
+msgstr ""
+
+#: admin/class-bew-ajax.php:283 admin/class-bew-ajax.php:580
+msgid "Invalid provider ID"
+msgstr ""
+
+#: admin/class-bew-ajax.php:209 admin/class-bew-ajax.php:494
+msgid "Invalid provider type"
+msgstr ""
+
+#: inc/template-library/inc/class-remote-client.php:288
+msgid "Invalid response from the remote template service."
+msgstr ""
+
+#: inc/template-library/elementor/class-source.php:97
+#: inc/template-library/frontend/class-importer.php:33
+msgid "Invalid template ID."
+msgstr ""
+
+#: admin/class-bew-ajax.php:606
+msgid "Invalid version specified"
+msgstr ""
+
+#: admin/class-bew-ajax.php:43
+msgid "Invalid widget ID"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:102
+#: widgets/bew-elements-carousel-products.php:313
+#: widgets/bew-elements-categories-list.php:168
+#: widgets/bew-elements-categories.php:197
+#: widgets/bew-elements-dropdown-nav.php:121
+#: widgets/bew-elements-grid-products.php:327
+#: widgets/bew-elements-products-list.php:312
+#: widgets/bew-elements-products.php:317
+msgid "Item"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:842 widgets/bew-elements-grid-products.php:835
+#: widgets/bew-elements-products.php:845
+msgid "Item Size"
+msgstr ""
+
+#: inc/bew-common.php:169 widgets/bew-elements-blog.php:860
+#: widgets/bew-elements-grid-products.php:853
+#: widgets/bew-elements-products.php:863
+msgid "Item Spacing"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:116
+msgid "Just now"
+msgstr ""
+
+#: inc/bew-common.php:497
+msgid "Justified"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:68
+msgid "Kit"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:172
+#: inc/template-library/inc/class-template-library.php:68
+msgid "Kits"
+msgstr ""
+
+#: inc/bew-common.php:881 widgets/bew-elements-contact-form-7.php:61
+#: widgets/bew-elements-dropdown-nav.php:55
+#: widgets/bew-elements-dropdown-nav.php:60
+#: widgets/bew-elements-my-account.php:39
+#: widgets/bew-elements-my-account.php:174
+#: widgets/bew-elements-yith-compare.php:39
+#: widgets/bew-elements-yith-compare.php:177
+#: widgets/bew-elements-yith-wishlist.php:39
+#: widgets/bew-elements-yith-wishlist.php:172
+msgid "Label"
+msgstr ""
+
+#: widgets/bew-elements-my-account.php:46
+#: widgets/bew-elements-yith-compare.php:46
+#: widgets/bew-elements-yith-wishlist.php:46
+msgid "Label Tool Tip"
+msgstr ""
+
+#: inc/bew-common.php:748
+msgid "Large"
+msgstr ""
+
+#: admin/partials/page-products.php:78
+msgid ""
+"Launch and grow your online store — or any website — faster with Elementor "
+"widgets, 3,000+ templates & AI-powered content generation, right inside the "
+"editor."
+msgstr ""
+
+#: admin/notices/theme-notice.php:118 admin/partials/page-info.php:71
+#: admin/partials/page-products.php:44 admin/partials/page-products.php:55
+#: admin/partials/page-products.php:92
+msgid "Learn More"
+msgstr ""
+
+#: admin/partials/page-info.php:129
+msgid "Leave Rating"
+msgstr ""
+
+#: inc/bew-common.php:485 inc/bew-common.php:765
+#: widgets/bew-elements-blog.php:113 widgets/bew-elements-blog.php:139
+#: widgets/bew-elements-carousel-products.php:82
+#: widgets/bew-elements-categories-list.php:317
+#: widgets/bew-elements-categories.php:76
+#: widgets/bew-elements-contact-form-7.php:89
+#: widgets/bew-elements-contact-form-7.php:395
+#: widgets/bew-elements-grid-products.php:57
+#: widgets/bew-elements-grid-products.php:90
+#: widgets/bew-elements-products-list.php:57
+#: widgets/bew-elements-products.php:53 widgets/bew-elements-products.php:88
+#: widgets/bew-elements-site-logo.php:70
+msgid "Left"
+msgstr ""
+
+#: inc/bew-common.php:464 widgets/bew-elements-site-logo.php:92
+#: widgets/bew-elements-site-logo.php:106
+msgid "Link"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:148
+msgid "Live Preview"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:138
+msgid "Load a saved preset"
+msgstr ""
+
+#: admin/partials/page-settings.php:471
+msgid "Load Models"
+msgstr ""
+
+#: admin/class-bew-admin.php:215
+msgid "Load models and choose one before adding this provider."
+msgstr ""
+
+#: modules/preloader/class-site-settings.php:160
+msgid "Loader Size"
+msgstr ""
+
+#: modules/preloader/class-site-settings.php:47
+msgid "Loader Source"
+msgstr ""
+
+#: admin/class-bew-admin.php:210 admin/class-bew-ai-editor.php:123
+#: inc/template-library/elementor/class-modal.php:160
+msgid "Loading…"
+msgstr ""
+
+#: widgets/bew-elements-site-logo.php:123
+msgid "Logo"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:137
+msgid "Manage presets"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:120
+#: widgets/bew-elements-categories-list.php:87
+#: widgets/bew-elements-categories.php:116
+#: widgets/bew-elements-grid-products.php:136
+#: widgets/bew-elements-products-list.php:121
+#: widgets/bew-elements-products.php:126
+msgid "Manual Selection"
+msgstr ""
+
+#: inc/bew-common.php:197 inc/bew-common.php:718
+msgid "Margin"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:99
+msgid "Masonry"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:132
+#: widgets/bew-elements-grid-products.php:148
+#: widgets/bew-elements-products-list.php:133
+#: widgets/bew-elements-products.php:138
+msgid "Match Categories"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:163
+#: widgets/bew-elements-grid-products.php:179
+#: widgets/bew-elements-products-list.php:164
+#: widgets/bew-elements-products.php:169
+msgid "Match Tags"
+msgstr ""
+
+#: admin/class-bew-system-status.php:47
+msgid "Max execution time"
+msgstr ""
+
+#: admin/class-bew-system-status.php:49
+msgid "Max input vars"
+msgstr ""
+
+#: admin/class-bew-system-status.php:48
+msgid "Max upload size"
+msgstr ""
+
+#: admin/notices/theme-notice.php:109
+msgid "Maybe later"
+msgstr ""
+
+#: inc/bew-common.php:747
+msgid "Medium"
+msgstr ""
+
+#: admin/class-bew-system-status.php:46
+msgid "Memory limit"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:212
+#: widgets/bew-elements-carousel-products.php:288
+#: widgets/bew-elements-grid-products.php:302
+#: widgets/bew-elements-products-list.php:287
+#: widgets/bew-elements-products.php:292
+msgid "Menu Order"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:308
+msgid "Menu Width"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:693
+msgid "Meta"
+msgstr ""
+
+#: admin/class-bew-system-status.php:40
+msgid "Missing"
+msgstr ""
+
+#: admin/class-bew-ai-history.php:206 admin/class-bew-ai-history.php:217
+msgid "Missing field key"
+msgstr ""
+
+#: admin/class-bew-ai-history.php:245
+msgid "Missing field key or entry id"
+msgstr ""
+
+#: admin/class-bew-ai-presets.php:146
+msgid "Missing preset id"
+msgstr ""
+
+#: admin/ai-provider-types.php:48
+msgid "Mistral"
+msgstr ""
+
+#: admin/ai-provider-types.php:52
+msgid "Mistral Console ↗"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:87 admin/partials/page-settings.php:468
+msgid "Model"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:207
+msgid "Modified"
+msgstr ""
+
+#: admin/class-bew-ajax.php:186
+msgid "Module settings saved"
+msgstr ""
+
+#: admin/partials/page-settings.php:48 admin/partials/page-settings.php:312
+msgid "Modules"
+msgstr ""
+
+#: widgets/bew-elements-my-account.php:41
+msgid "My Account"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:206
+#: widgets/bew-elements-categories-list.php:140
+#: widgets/bew-elements-categories.php:169 admin/partials/page-settings.php:444
+#: admin/partials/page-settings.php:487
+msgid "Name"
+msgstr ""
+
+#: admin/partials/page-info.php:111
+msgid ""
+"Need custom modifications? Get in touch with our team for professional "
+"customization services."
+msgstr ""
+
+#: admin/partials/page-info.php:101
+msgid "Need More Features?"
+msgstr ""
+
+#: admin/class-bew-system-status.php:80
+msgid "Needed only for the WooCommerce widgets."
+msgstr ""
+
+#. %s: singular label
+#: inc/template-library/inc/helpers.php:65
+#, php-format
+msgid "New %s"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:128
+msgid "Next"
+msgstr ""
+
+#: inc/bew-common.php:855 inc/bew-common.php:884 inc/bew-common.php:914
+#: inc/bew-common.php:946 widgets/bew-elements-blog.php:104
+#: widgets/bew-elements-blog.php:130 widgets/bew-elements-blog.php:364
+#: widgets/bew-elements-carousel-products.php:65
+#: widgets/bew-elements-carousel-products.php:67
+#: widgets/bew-elements-carousel-products.php:71
+#: widgets/bew-elements-carousel-products.php:73
+#: widgets/bew-elements-carousel-products.php:239
+#: widgets/bew-elements-cart.php:78 widgets/bew-elements-cart.php:80
+#: widgets/bew-elements-cart.php:82 widgets/bew-elements-categories.php:96
+#: widgets/bew-elements-grid-products.php:79
+#: widgets/bew-elements-grid-products.php:81
+#: widgets/bew-elements-grid-products.php:255
+#: widgets/bew-elements-my-account.php:46
+#: widgets/bew-elements-my-account.php:48
+#: widgets/bew-elements-products-list.php:44
+#: widgets/bew-elements-products-list.php:46
+#: widgets/bew-elements-products-list.php:240
+#: widgets/bew-elements-products.php:75 widgets/bew-elements-products.php:77
+#: widgets/bew-elements-products.php:79 widgets/bew-elements-products.php:245
+#: widgets/bew-elements-site-logo.php:39
+#: widgets/bew-elements-yith-compare.php:46
+#: widgets/bew-elements-yith-wishlist.php:46
+msgid "No"
+msgstr ""
+
+#. %s: plural label
+#: inc/template-library/inc/helpers.php:73
+#, php-format
+msgid "No %s found in trash."
+msgstr ""
+
+#. %s: plural label
+#: inc/template-library/inc/helpers.php:71
+#: inc/template-library/inc/helpers.php:99
+#, php-format
+msgid "No %s found."
+msgstr ""
+
+#: admin/class-bew-admin.php:209 admin/partials/page-settings.php:497
+msgid "No AI providers connected yet."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:101
+msgid "No AI-eligible fields on this widget yet"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:545
+#: widgets/bew-elements-categories.php:475
+msgid ""
+"No categories found. Please verify that the WooCommerce plugin is active and "
+"there are product categories."
+msgstr ""
+
+#: admin/class-bew-ajax.php:338
+msgid "No eligible fields selected"
+msgstr ""
+
+#. %s: link to the OpenAI API keys page
+#: admin/ai-provider-types.php:59
+#, php-format
+msgid ""
+"No free API tier -- a ChatGPT Plus subscription does not cover this. But you "
+"will use the same API balance you already pay for -- BEW AI never adds an "
+"extra charge on top. You can get your API Keys in your %s."
+msgstr ""
+
+#. %s: link to the Anthropic API keys page
+#: admin/ai-provider-types.php:67
+#, php-format
+msgid ""
+"No free API tier -- a Claude Pro subscription does not cover this. But you "
+"will use the same API balance you already pay for -- BEW AI never adds an "
+"extra charge on top. You can get your API Keys in your %s."
+msgstr ""
+
+#. %s: link to the Replicate API tokens page
+#: admin/ai-provider-types.php:75
+#, php-format
+msgid ""
+"No free tier -- pay-per-run. But you will use the same balance you already "
+"pay for -- BEW AI never adds an extra charge on top. Get your API token from "
+"your %s."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:109
+msgid "No history yet for this field."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:146
+msgid "No presets saved yet."
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:1278
+#: widgets/bew-elements-grid-products.php:1445
+#: widgets/bew-elements-products-list.php:1244
+#: widgets/bew-elements-products.php:1354
+msgid ""
+"No products found. Please verify that the WooCommerce plugin is active and "
+"there are products."
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:161
+msgid "No templates found."
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:268
+#: widgets/bew-elements-grid-products.php:282
+#: widgets/bew-elements-products-list.php:267
+#: widgets/bew-elements-products.php:272 widgets/bew-elements-site-logo.php:97
+#: modules/back-to-top/class-site-settings.php:316
+msgid "None"
+msgstr ""
+
+#: inc/bew-common.php:630 inc/bew-common.php:1020 inc/bew-common.php:1097
+#: widgets/bew-elements-blog.php:392 widgets/bew-elements-blog.php:533
+#: widgets/bew-elements-blog.php:787
+#: widgets/bew-elements-carousel-products.php:477
+#: widgets/bew-elements-carousel-products.php:710
+#: widgets/bew-elements-cart.php:113 widgets/bew-elements-cart.php:292
+#: widgets/bew-elements-cart.php:415
+#: widgets/bew-elements-categories-list.php:180
+#: widgets/bew-elements-categories-list.php:355
+#: widgets/bew-elements-categories.php:237
+#: widgets/bew-elements-contact-form-7.php:139
+#: widgets/bew-elements-contact-form-7.php:254
+#: widgets/bew-elements-dropdown-nav.php:135
+#: widgets/bew-elements-dropdown-nav.php:247
+#: widgets/bew-elements-dropdown-nav.php:373
+#: widgets/bew-elements-grid-products.php:439
+#: widgets/bew-elements-grid-products.php:673
+#: widgets/bew-elements-grid-products.php:782
+#: widgets/bew-elements-my-account.php:91
+#: widgets/bew-elements-my-account.php:186
+#: widgets/bew-elements-products-list.php:424
+#: widgets/bew-elements-products-list.php:660
+#: widgets/bew-elements-products.php:429 widgets/bew-elements-products.php:667
+#: widgets/bew-elements-products.php:790 widgets/bew-elements-search.php:73
+#: widgets/bew-elements-search.php:226 widgets/bew-elements-search.php:289
+#: widgets/bew-elements-site-logo.php:188
+#: widgets/bew-elements-yith-compare.php:89
+#: widgets/bew-elements-yith-compare.php:191
+#: widgets/bew-elements-yith-wishlist.php:89
+#: widgets/bew-elements-yith-wishlist.php:186
+#: modules/back-to-top/class-site-settings.php:223
+msgid "Normal"
+msgstr ""
+
+#: admin/class-bew-system-status.php:66
+msgid "Not active"
+msgstr ""
+
+#: admin/class-bew-system-status.php:157
+msgid "Not installed"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:448
+msgid "Not Valid"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:112
+msgid "Not Valid Notices"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:256 widgets/bew-elements-cart.php:359
+#: widgets/bew-elements-cart.php:385
+msgid "Note"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:129
+msgid "Nothing to show history for yet."
+msgstr ""
+
+#. 1: opening <strong><a> tags linking to the Store Hub demo, 2: closing </a></strong> tags, 3: opening <strong><a> tags linking to the Store Hub Pro demo, 4: closing </a></strong> tags, 5: opening <strong> tags linking to the Template Library, 6: closing </strong> tags
+#: admin/partials/page-settings.php:293
+#, php-format
+msgid ""
+"Notice: All existing Free & Pro templates previews have been moved to "
+"%1$sStore Hub%2$s. They can now be imported directly from the %3$sTemplate "
+"Library%4$s within the Elementor editor, just like any other template. For "
+"more details, please refer to the %5$sHow to Insert Templates%6$s guide."
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:50
+#: widgets/bew-elements-categories.php:50
+msgid "Number of Categories"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:45
+#: widgets/bew-elements-categories.php:45
+#: widgets/bew-elements-grid-products.php:44
+#: widgets/bew-elements-products-list.php:40
+#: widgets/bew-elements-products.php:40
+msgid "Number of Columns"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:248
+#: widgets/bew-elements-grid-products.php:46
+#: widgets/bew-elements-products-list.php:42
+#: widgets/bew-elements-products.php:42
+msgid "Number of Products"
+msgstr ""
+
+#: admin/class-bew-system-status.php:38
+msgid "Off"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:190
+#: widgets/bew-elements-grid-products.php:206
+#: widgets/bew-elements-products-list.php:191
+#: widgets/bew-elements-products.php:196
+msgid "Offset"
+msgstr ""
+
+#: admin/class-bew-system-status.php:119
+msgid "OK"
+msgstr ""
+
+#: admin/class-bew-system-status.php:37
+msgid "On"
+msgstr ""
+
+#: inc/bew-common.php:917 inc/bew-common.php:949
+msgid ""
+"On: shows on hover only, as a tooltip. Off: shows next to the icon at all "
+"times."
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:104
+msgid "Once Weekly"
+msgstr ""
+
+#: inc/bew-common.php:262
+msgid "Only Top Level"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:540 widgets/bew-elements-blog.php:575
+#: widgets/bew-elements-carousel-products.php:484
+#: widgets/bew-elements-carousel-products.php:519
+#: widgets/bew-elements-categories.php:244
+#: widgets/bew-elements-categories.php:279
+#: widgets/bew-elements-grid-products.php:446
+#: widgets/bew-elements-grid-products.php:481
+#: widgets/bew-elements-products-list.php:431
+#: widgets/bew-elements-products-list.php:466
+#: widgets/bew-elements-products.php:436 widgets/bew-elements-products.php:471
+#: widgets/bew-elements-site-logo.php:195
+#: widgets/bew-elements-site-logo.php:221
+#: modules/back-to-top/class-site-settings.php:300
+msgid "Opacity"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:83
+msgid "Open AI Integration Settings"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:82
+msgid "Open Cart on Add to Cart"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:80 widgets/bew-elements-cart.php:242
+msgid "Open Cart on Hover"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:257 widgets/bew-elements-cart.php:360
+#: widgets/bew-elements-cart.php:386
+msgid "Open Preview Changes to View."
+msgstr ""
+
+#: admin/ai-provider-types.php:56
+msgid "OpenAI"
+msgstr ""
+
+#: admin/ai-provider-types.php:60
+msgid "OpenAI Account ↗"
+msgstr ""
+
+#: admin/ai-provider-types.php:40
+msgid "OpenRouter"
+msgstr ""
+
+#: admin/ai-provider-types.php:44
+msgid "OpenRouter Account ↗"
+msgstr ""
+
+#: admin/partials/page-settings.php:450
+msgid "Optional label, e.g. \"Main OpenAI Key\""
+msgstr ""
+
+#: widgets/bew-elements-blog.php:185
+#: widgets/bew-elements-carousel-products.php:296
+#: widgets/bew-elements-categories-list.php:151
+#: widgets/bew-elements-categories.php:180
+#: widgets/bew-elements-grid-products.php:310
+#: widgets/bew-elements-products-list.php:295
+#: widgets/bew-elements-products.php:300
+msgid "Order"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:199
+#: widgets/bew-elements-carousel-products.php:278
+#: widgets/bew-elements-categories-list.php:136
+#: widgets/bew-elements-categories.php:165
+#: widgets/bew-elements-grid-products.php:292
+#: widgets/bew-elements-products-list.php:277
+#: widgets/bew-elements-products.php:282
+msgid "Order By"
+msgstr ""
+
+#: admin/class-bew-admin.php:101 admin/class-bew-admin.php:102
+#: admin/partials/page-products.php:24
+msgid "Our Products"
+msgstr ""
+
+#: inc/bew-common.php:211 inc/bew-common.php:732
+#: widgets/bew-elements-carousel-products.php:399
+#: modules/back-to-top/class-site-settings.php:189
+msgid "Padding"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:66
+msgid "Page"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:173
+#: inc/template-library/inc/class-template-library.php:66
+msgid "Pages"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:130 widgets/bew-elements-blog.php:767
+#: widgets/bew-elements-grid-products.php:48
+#: widgets/bew-elements-grid-products.php:762
+#: widgets/bew-elements-products.php:44 widgets/bew-elements-products.php:770
+msgid "Pagination"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:135 widgets/bew-elements-grid-products.php:53
+#: widgets/bew-elements-products.php:49
+msgid "Pagination Position"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:111
+#: widgets/bew-elements-categories.php:140
+msgid "Parent"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:63
+msgid "Paste this into your support request so we can help faster."
+msgstr ""
+
+#: admin/ai-provider-types.php:88
+msgid "Perplexity"
+msgstr ""
+
+#: admin/ai-provider-types.php:93
+msgid "Perplexity Account ↗"
+msgstr ""
+
+#. %s: link to the Perplexity account/signup page
+#: admin/ai-provider-types.php:92
+#, php-format
+msgid ""
+"Perplexity.ai is a paid service ($10 free credit on signup) -- beyond that, "
+"you will use the same balance you already pay for and BEW AI never adds an "
+"extra charge on top. You can get your API Keys in your %s."
+msgstr ""
+
+#: admin/class-bew-system-status.php:44
+msgid "PHP version"
+msgstr ""
+
+#: widgets/bew-elements-search.php:39
+msgid "Placeholder"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:210
+#: widgets/bew-elements-search.php:84
+msgid "Placeholder Color"
+msgstr ""
+
+#: admin/class-bew-ajax.php:217
+msgid "Please load and select a model before adding this provider"
+msgstr ""
+
+#. %1$s: opening <code> tag, %2$s: closing </code> tag
+#: inc/bew-common.php:585
+#, php-format
+msgid ""
+"Please make sure the ID is unique and not used elsewhere on the page this "
+"form is displayed. This field allows %1$sA-z 0-9%2$s & underscore chars "
+"without spaces."
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:493
+msgid "Please verify that Contact Form 7 plugin is active."
+msgstr ""
+
+#: admin/partials/page-products.php:58 admin/partials/page-products.php:73
+#: admin/partials/page-products.php:82
+msgid "Plugin"
+msgstr ""
+
+#. %s: Plugin slug.
+#: inc/template-library/frontend/class-plugin-installer.php:150
+#, php-format
+msgid "Plugin \"%s\" not found on WordPress.org."
+msgstr ""
+
+#: inc/template-library/frontend/class-plugin-installer.php:169
+msgid "Plugin file not found after installation."
+msgstr ""
+
+#: inc/template-library/frontend/class-plugin-installer.php:163
+msgid "Plugin installation failed."
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:285
+#: widgets/bew-elements-grid-products.php:299
+#: widgets/bew-elements-products-list.php:284
+#: widgets/bew-elements-products.php:289
+msgid "Popularity"
+msgstr ""
+
+#: widgets/bew-elements-my-account.php:48
+msgid "Popup Login"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:94
+msgid "Position"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:175
+msgid "Post Type"
+msgstr ""
+
+#: modules/preloader/class-site-settings.php:39
+msgid "Preloader"
+msgstr ""
+
+#. %d: preloader number
+#: modules/preloader/class-site-settings.php:68
+msgid "Preloader %d"
+msgstr ""
+
+#: admin/partials/page-products.php:43
+msgid ""
+"Premium Elementor & WooCommerce theme with 200+ pre-built websites — launch "
+"any site or online store faster, no coding required."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:140
+msgid "Preset name"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:147
+msgid "Preview"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:127
+msgid "Previous"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:284
+#: widgets/bew-elements-carousel-products.php:607
+#: widgets/bew-elements-grid-products.php:298
+#: widgets/bew-elements-grid-products.php:570
+#: widgets/bew-elements-products-list.php:283
+#: widgets/bew-elements-products-list.php:557
+#: widgets/bew-elements-products.php:288 widgets/bew-elements-products.php:564
+msgid "Price"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:612
+msgid "Price Color"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:302
+msgid "Price Count Color"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:277
+msgid "Price Count Typography"
+msgstr ""
+
+#: admin/partials/components/component-card.php:44
+msgid "PRO"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:133
+#: inc/template-library/elementor/class-modal.php:159
+msgid "Pro"
+msgstr ""
+
+#: admin/partials/page-settings.php:392
+msgid "Products Generator"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:61
+msgid "Products to Display"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:63
+msgid "Products to Scroll"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:86 admin/partials/page-settings.php:434
+#: admin/partials/page-settings.php:488
+msgid "Provider"
+msgstr ""
+
+#: admin/class-bew-ajax.php:297 admin/class-bew-ajax.php:589
+msgid "Provider not found"
+msgstr ""
+
+#. %d: HTTP status code
+#: admin/ai-provider-types.php:167
+msgid "Provider returned HTTP %d."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:89
+msgid ""
+"Providing clear guidance helps AI match your intended tone and direction."
+msgstr ""
+
+#: widgets/bew-elements-blog.php:167
+#: widgets/bew-elements-carousel-products.php:106
+#: widgets/bew-elements-categories-list.php:74
+#: widgets/bew-elements-categories.php:103
+#: widgets/bew-elements-grid-products.php:122
+#: widgets/bew-elements-products-list.php:107
+#: widgets/bew-elements-products.php:112
+msgid "Query"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:209
+#: widgets/bew-elements-carousel-products.php:287
+#: widgets/bew-elements-grid-products.php:301
+#: widgets/bew-elements-products-list.php:286
+#: widgets/bew-elements-products.php:291
+msgid "Random"
+msgstr ""
+
+#: admin/ai-provider-types.php:159
+msgid ""
+"Rate limit or quota reached for this API key. Wait a moment and try again, "
+"or check your usage on the provider's dashboard."
+msgstr ""
+
+#: admin/partials/page-info.php:127
+msgid "Rate This Plugin"
+msgstr ""
+
+#. %s: average product rating out of 5
+#: widgets/bew-elements-grid-products.php:954
+#, php-format
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:71
+#: widgets/bew-elements-carousel-products.php:286
+#: widgets/bew-elements-carousel-products.php:636
+#: widgets/bew-elements-grid-products.php:81
+#: widgets/bew-elements-grid-products.php:300
+#: widgets/bew-elements-grid-products.php:599
+#: widgets/bew-elements-products-list.php:44
+#: widgets/bew-elements-products-list.php:285
+#: widgets/bew-elements-products-list.php:586
+#: widgets/bew-elements-products.php:77 widgets/bew-elements-products.php:290
+#: widgets/bew-elements-products.php:593
+msgid "Rating"
+msgstr ""
+
+#: admin/partials/page-info.php:80
+msgid "Read Docs"
+msgstr ""
+
+#: admin/partials/page-info.php:79
+msgid ""
+"Read our comprehensive documentation to learn how to use all features of the "
+"plugin."
+msgstr ""
+
+#: admin/partials/page-settings.php:327
+msgid "Reading Progressbar"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:24
+msgid "Recommended"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:95
+msgid "Regenerate"
+msgstr ""
+
+#. %s: version number
+#: admin/partials/page-settings.php:563
+#, php-format
+msgid "Reinstall v%s"
+msgstr ""
+
+#. %d: HTTP status code
+#: inc/template-library/inc/class-remote-client.php:264
+msgid "Remote service returned status %d."
+msgstr ""
+
+#. %d: HTTP status code
+#: inc/template-library/inc/class-remote-client.php:150
+msgid "Remote service returned unexpected status code: %d"
+msgstr ""
+
+#: admin/class-bew-admin.php:207
+msgid "Remove this AI provider?"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:147
+msgid "Rename this preset"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:567
+msgid "Renew License"
+msgstr ""
+
+#: admin/partials/page-info.php:93
+msgid ""
+"Renew to add Pro widgets, modules, templates & AI content in the editor "
+"again, and to keep getting updates and priority support."
+msgstr ""
+
+#: admin/partials/page-info.php:90 admin/partials/page-settings.php:587
+msgid "Renew Your License"
+msgstr ""
+
+#: admin/partials/page-settings.php:387
+msgid "Repeater Generator"
+msgstr ""
+
+#: admin/ai-provider-types.php:72
+msgid "Replicate"
+msgstr ""
+
+#: admin/ai-provider-types.php:76
+msgid "Replicate Account ↗"
+msgstr ""
+
+#. %s: comma-separated widget names
+#: inc/template-library/frontend/class-dependency-scanner.php:87
+#, php-format
+msgid "Required by: %s"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:164
+msgid "Required Plugins"
+msgstr ""
+
+#: inc/template-library/admin/class-editor-prompt.php:72
+#: inc/template-library/admin/class-editor-prompt.php:103
+msgid "Required Plugins Missing"
+msgstr ""
+
+#: inc/bew-common.php:858
+msgid ""
+"Requires YITH WooCommerce Compare and/or YITH WooCommerce Wishlist to be "
+"active."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:110
+msgid "Restore"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:124
+msgid "Restored."
+msgstr ""
+
+#: inc/bew-common.php:493 inc/bew-common.php:766
+#: widgets/bew-elements-blog.php:121 widgets/bew-elements-blog.php:147
+#: widgets/bew-elements-carousel-products.php:90
+#: widgets/bew-elements-categories-list.php:325
+#: widgets/bew-elements-categories.php:84
+#: widgets/bew-elements-contact-form-7.php:97
+#: widgets/bew-elements-contact-form-7.php:403
+#: widgets/bew-elements-grid-products.php:65
+#: widgets/bew-elements-grid-products.php:98
+#: widgets/bew-elements-products-list.php:65
+#: widgets/bew-elements-products.php:61 widgets/bew-elements-products.php:96
+#: widgets/bew-elements-site-logo.php:78
+msgid "Right"
+msgstr ""
+
+#: admin/class-bew-ajax.php:671
+msgid "Rollback failed. Please try again."
+msgstr ""
+
+#. %s: minimum version
+#: admin/class-bew-ajax.php:613
+#, php-format
+msgid "Rollback is only supported for version %s and above"
+msgstr ""
+
+#: admin/partials/page-settings.php:556
+msgid "Rollback to Previous Version"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:450
+#: widgets/bew-elements-categories-list.php:210
+#: widgets/bew-elements-grid-products.php:386
+#: widgets/bew-elements-products-list.php:371
+#: widgets/bew-elements-products.php:376
+msgid "Row Gap"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:270
+#: widgets/bew-elements-carousel-products.php:775
+#: widgets/bew-elements-grid-products.php:284
+#: widgets/bew-elements-grid-products.php:738
+#: widgets/bew-elements-products-list.php:269
+#: widgets/bew-elements-products-list.php:725
+#: widgets/bew-elements-products.php:274 widgets/bew-elements-products.php:732
+msgid "Sale"
+msgstr ""
+
+#: widgets/bew-elements-grid-products.php:939
+msgid "Sale!"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:142
+msgid "Save"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:139
+msgid "Save as preset"
+msgstr ""
+
+#: admin/class-bew-admin.php:202 admin/partials/page-settings.php:267
+#: admin/partials/page-settings.php:306 admin/partials/page-settings.php:351
+#: admin/partials/page-settings.php:420
+msgid "Save Changes"
+msgstr ""
+
+#: admin/partials/page-products.php:96
+msgid "Save up to 55% vs buying separately."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:145
+msgid "Saved presets"
+msgstr ""
+
+#: admin/class-bew-admin.php:204
+msgid "Saved!"
+msgstr ""
+
+#: admin/class-bew-admin.php:203
+msgid "Saving…"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:82
+msgid "Scroll Offset (px)"
+msgstr ""
+
+#: modules/back-to-top/class-frontend.php:108
+#: modules/back-to-top/class-site-settings.php:75
+msgid "Scroll to top"
+msgstr ""
+
+#: widgets/bew-elements-search.php:32 widgets/bew-elements-search.php:41
+#: widgets/bew-elements-search.php:42 widgets/bew-elements-search.php:376
+#: widgets/bew-elements-search.php:408
+msgid "Search"
+msgstr ""
+
+#. %s: plural label
+#: inc/template-library/inc/helpers.php:69
+#: inc/template-library/inc/helpers.php:97
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:141
+msgid "Search Kits"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:142
+msgid "Search Pages"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:143
+msgid "Search Sections"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:137
+msgid "Search templates…"
+msgstr ""
+
+#: inc/template-library/inc/class-template-library.php:67
+msgid "Section"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:174
+#: inc/template-library/inc/class-template-library.php:67
+msgid "Sections"
+msgstr ""
+
+#: inc/template-library/frontend/class-plugin-installer.php:29
+msgid "Security check failed."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:100
+msgid "Select at least one field"
+msgstr ""
+
+#: inc/bew-common.php:61 widgets/bew-elements-carousel-products.php:144
+#: widgets/bew-elements-categories-list.php:96
+#: widgets/bew-elements-categories.php:125
+#: widgets/bew-elements-grid-products.php:160
+#: widgets/bew-elements-products-list.php:145
+#: widgets/bew-elements-products.php:150
+msgid "Select Categories"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:47
+msgid "Select Form"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:48
+msgid "Select Menu"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:221
+#: widgets/bew-elements-grid-products.php:237
+#: widgets/bew-elements-products-list.php:222
+#: widgets/bew-elements-products.php:227
+msgid "Select Products"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:207
+#: widgets/bew-elements-grid-products.php:223
+#: widgets/bew-elements-products-list.php:208
+#: widgets/bew-elements-products.php:213
+msgid "Select products to exclude from the query."
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:175
+#: widgets/bew-elements-grid-products.php:191
+#: widgets/bew-elements-products-list.php:176
+#: widgets/bew-elements-products.php:181
+msgid "Select Tags"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:433
+msgid "Sent Error"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:418
+msgid "Sent Success"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:17
+msgid "Server"
+msgstr ""
+
+#: admin/class-bew-admin.php:217 admin/partials/page-settings.php:525
+msgid "Set as Default"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1019 admin/class-bew-admin.php:74
+#: admin/class-bew-admin.php:75
+msgid "Settings"
+msgstr ""
+
+#: admin/class-bew-ajax.php:99
+msgid "Settings saved successfully"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:268 widgets/bew-elements-blog.php:279
+#: widgets/bew-elements-blog.php:290 widgets/bew-elements-blog.php:301
+#: widgets/bew-elements-blog.php:312 widgets/bew-elements-blog.php:336
+#: widgets/bew-elements-carousel-products.php:51
+#: widgets/bew-elements-categories-list.php:126
+#: widgets/bew-elements-categories.php:155
+#: widgets/bew-elements-contact-form-7.php:71
+#: widgets/bew-elements-dropdown-nav.php:55
+#: widgets/bew-elements-dropdown-nav.php:74
+#: widgets/bew-elements-dropdown-nav.php:92
+#: widgets/bew-elements-dropdown-nav.php:110
+#: widgets/bew-elements-dropdown-nav.php:339
+msgid "Show"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:86
+#: widgets/bew-elements-categories.php:115
+msgid "Show All"
+msgstr ""
+
+#: inc/bew-common.php:852
+msgid "Show Compare & Wishlist Buttons"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:69
+msgid "Show Label"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:99
+msgid "Show less"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:98
+msgid "Show more"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:108
+msgid "Show on Click"
+msgstr ""
+
+#: widgets/bew-elements-site-logo.php:15 admin/partials/page-settings.php:76
+msgid "Site Logo"
+msgstr ""
+
+#: admin/partials/page-settings.php:322
+msgid "Site Preloader"
+msgstr ""
+
+#: inc/bew-common.php:509
+msgid "Size"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:170
+msgid "Skip & Import Anyway"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:318
+msgid "Slide Up"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:36
+msgid "Slider"
+msgstr ""
+
+#: widgets/bew-elements-categories-list.php:141
+#: widgets/bew-elements-categories.php:170
+msgid "Slug"
+msgstr ""
+
+#: inc/bew-common.php:746
+msgid "Small"
+msgstr ""
+
+#: admin/class-bew-admin.php:208 admin/class-bew-ai-editor.php:97
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:114
+#: widgets/bew-elements-categories-list.php:82
+#: widgets/bew-elements-categories.php:111
+#: widgets/bew-elements-grid-products.php:130
+#: widgets/bew-elements-products-list.php:115
+#: widgets/bew-elements-products.php:120
+msgid "Source"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:463
+msgid "Spam Blocked"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:670
+#: widgets/bew-elements-grid-products.php:633
+#: widgets/bew-elements-products-list.php:620
+#: widgets/bew-elements-products.php:627
+msgid "Star Size"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:648
+#: widgets/bew-elements-grid-products.php:611
+#: widgets/bew-elements-products-list.php:598
+#: widgets/bew-elements-products.php:605
+msgid "Star Spacing"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:150
+msgid ""
+"Start using this style on your WordPress sites and make your site more "
+"flexible."
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:163
+msgid "Stay tuned! More awesome templates coming soon."
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:144
+#: modules/preloader/class-site-settings.php:140
+msgid "Style"
+msgstr ""
+
+#: widgets/bew-elements-contact-form-7.php:242
+msgid "Submit Button"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:78 widgets/bew-elements-cart.php:193
+msgid "Subtotal"
+msgstr ""
+
+#: inc/bew-common.php:437
+msgid "Success"
+msgstr ""
+
+#. %s: version number
+#: admin/class-bew-ajax.php:680
+#, php-format
+msgid "Successfully rolled back to version %s"
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:162
+msgid "Sync templates"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:62
+msgid "System info"
+msgstr ""
+
+#: admin/partials/page-settings.php:58 admin/partials/tab-system-status.php:14
+msgid "System Status"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:159
+#: widgets/bew-elements-grid-products.php:175
+#: widgets/bew-elements-products-list.php:160
+#: widgets/bew-elements-products.php:165
+msgid "Tag Filter Rule"
+msgstr ""
+
+#: inc/template-library/elementor/class-source.php:119
+#: inc/template-library/frontend/class-importer.php:55
+msgid "Template data is corrupted."
+msgstr ""
+
+#: admin/partials/page-settings.php:279
+msgid "Template Library"
+msgstr ""
+
+#: inc/template-library/elementor/class-source.php:78
+#: inc/template-library/frontend/class-importer.php:39
+msgid "Template not found."
+msgstr ""
+
+#: admin/partials/page-settings.php:45 admin/partials/page-settings.php:273
+msgid "Templates"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1101 admin/partials/page-settings.php:106
+msgid "Testimonial Slider"
+msgstr ""
+
+#: inc/bew-common.php:420
+msgid "Text"
+msgstr ""
+
+#: inc/bew-common.php:638 inc/bew-common.php:665 inc/bew-common.php:1101
+#: inc/bew-common.php:1123 widgets/bew-elements-carousel-products.php:714
+#: widgets/bew-elements-carousel-products.php:736
+#: widgets/bew-elements-cart.php:203 widgets/bew-elements-cart.php:227
+#: widgets/bew-elements-cart.php:418 widgets/bew-elements-cart.php:428
+#: widgets/bew-elements-contact-form-7.php:258
+#: widgets/bew-elements-contact-form-7.php:279
+#: widgets/bew-elements-contact-form-7.php:302
+#: widgets/bew-elements-dropdown-nav.php:139
+#: widgets/bew-elements-dropdown-nav.php:164
+#: widgets/bew-elements-dropdown-nav.php:377
+#: widgets/bew-elements-dropdown-nav.php:390
+#: widgets/bew-elements-grid-products.php:677
+#: widgets/bew-elements-grid-products.php:699
+#: widgets/bew-elements-my-account.php:190
+#: widgets/bew-elements-my-account.php:215
+#: widgets/bew-elements-products-list.php:664
+#: widgets/bew-elements-products-list.php:686
+#: widgets/bew-elements-products.php:671 widgets/bew-elements-products.php:693
+#: widgets/bew-elements-search.php:77 widgets/bew-elements-search.php:103
+#: widgets/bew-elements-search.php:170 widgets/bew-elements-search.php:230
+#: widgets/bew-elements-search.php:243
+#: widgets/bew-elements-yith-compare.php:195
+#: widgets/bew-elements-yith-compare.php:220
+#: widgets/bew-elements-yith-wishlist.php:190
+#: widgets/bew-elements-yith-wishlist.php:215
+#: modules/back-to-top/class-site-settings.php:229
+#: modules/back-to-top/class-site-settings.php:258
+msgid "Text Color"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:81 admin/partials/page-settings.php:372
+msgid "Text Generator"
+msgstr ""
+
+#: admin/partials/page-info.php:46
+msgid ""
+"Thanks for going Pro! <strong>BEW Pro is now installed and ready to use."
+"</strong> We hope the following information will help and you enjoy using it!"
+msgstr ""
+
+#: admin/class-bew-ajax.php:447
+msgid "The AI did not return usable text. Please try again."
+msgstr ""
+
+#: admin/ai-text-generator.php:68
+msgid "The AI response could not be understood. Please try again."
+msgstr ""
+
+#: admin/ai-provider-types.php:163
+msgid "The provider is having issues right now. Please try again shortly."
+msgstr ""
+
+#: admin/partials/page-products.php:47
+msgid "Theme"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:44
+msgid "Theme and plugins"
+msgstr ""
+
+#: admin/partials/tab-system-status.php:15
+msgid ""
+"These checks show whether your server is ready to run BEW and import its "
+"templates. Nothing here changes your settings."
+msgstr ""
+
+#: admin/ai-provider-types.php:161
+msgid ""
+"This API key was rejected. Check that it's correct and still active on the "
+"provider's dashboard."
+msgstr ""
+
+#: admin/partials/page-settings.php:591
+msgid ""
+"This is available in the Pro version. Unlock all premium widgets, templates, "
+"and features for your store."
+msgstr ""
+
+#: inc/template-library/frontend/class-plugin-installer.php:37
+#: inc/template-library/frontend/class-plugin-installer.php:78
+msgid "This plugin is not in the current template dependency list."
+msgstr ""
+
+#: inc/template-library/frontend/class-importer.php:43
+msgid "This post is not a BEW Template Library template."
+msgstr ""
+
+#: admin/ai-text-generator.php:390
+msgid "This provider does not support text generation."
+msgstr ""
+
+#: inc/template-library/api/class-api.php:534
+#: inc/template-library/elementor/class-source.php:113
+#: inc/template-library/elementor/class-source.php:198
+#: inc/template-library/frontend/class-importer.php:49
+msgid "This template has no Elementor data."
+msgstr ""
+
+#: inc/template-library/api/class-api.php:511
+msgid "This template requires BEW Pro."
+msgstr ""
+
+#: inc/template-library/elementor/class-modal.php:165
+msgid ""
+"This template uses widgets from third-party plugins. Install them for the "
+"full design, or skip to import with placeholders."
+msgstr ""
+
+#: inc/template-library/admin/class-editor-prompt.php:73
+#: inc/template-library/admin/class-editor-prompt.php:104
+msgid ""
+"This template uses widgets from third-party plugins. Install them to display "
+"the full design."
+msgstr ""
+
+#. %s: required plugin name
+#: inc/template-library/frontend/class-importer.php:183
+#, php-format
+msgid "This widget requires %s."
+msgstr ""
+
+#: inc/template-library/frontend/class-importer.php:186
+msgid "This widget requires a plugin that is not installed or active."
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:268
+msgid ""
+"This widget requires WooCommerce. Install and activate WooCommerce to use it."
+msgstr ""
+
+#: widgets/bew-elements-blog.php:205 widgets/bew-elements-blog.php:638
+#: widgets/bew-elements-carousel-products.php:283
+#: widgets/bew-elements-carousel-products.php:589
+#: widgets/bew-elements-categories-list.php:299
+#: widgets/bew-elements-categories.php:350
+#: widgets/bew-elements-grid-products.php:297
+#: widgets/bew-elements-grid-products.php:552
+#: widgets/bew-elements-products-list.php:282
+#: widgets/bew-elements-products-list.php:539
+#: widgets/bew-elements-products.php:287 widgets/bew-elements-products.php:546
+msgid "Title"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:296 widgets/bew-elements-cart.php:315
+msgid "Title Color"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:265
+msgid "Title Typography"
+msgstr ""
+
+#. %s: Widget or setting name shown on the card.
+#: admin/partials/components/component-card.php:61
+#, php-format
+msgid "Toggle %s"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:72
+msgid "Tooltip"
+msgstr ""
+
+#: widgets/bew-elements-products-list.php:83
+msgid "Top"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:601
+#: widgets/bew-elements-carousel-products.php:545
+#: widgets/bew-elements-categories.php:305
+#: widgets/bew-elements-grid-products.php:507
+#: widgets/bew-elements-products-list.php:492
+#: widgets/bew-elements-products.php:497
+msgid "Transition Duration"
+msgstr ""
+
+#: widgets/bew-elements-carousel-products.php:69
+msgid "Transition Speed (ms)"
+msgstr ""
+
+#: inc/bew-common.php:431
+msgid "Type"
+msgstr ""
+
+#: inc/bew-common.php:105 widgets/bew-elements-contact-form-7.php:120
+msgid "Typography"
+msgstr ""
+
+#: admin/class-bew-ai-history.php:176 admin/class-bew-ai-presets.php:115
+#: admin/class-bew-ajax.php:36 admin/class-bew-ajax.php:54
+#: admin/class-bew-ajax.php:75 admin/class-bew-ajax.php:106
+#: admin/class-bew-ajax.php:135 admin/class-bew-ajax.php:164
+#: admin/class-bew-ajax.php:197 admin/class-bew-ajax.php:278
+#: admin/class-bew-ajax.php:313 admin/class-bew-ajax.php:328
+#: admin/class-bew-ajax.php:485 admin/class-bew-ajax.php:574
+#: admin/class-bew-ajax.php:601
+msgid "Unauthorized access"
+msgstr ""
+
+#: admin/ai-provider-models.php:50 admin/ai-provider-models.php:108
+#: admin/ai-provider-models.php:154 admin/ai-provider-models.php:218
+#: admin/ai-provider-models.php:258 admin/ai-provider-models.php:315
+#: admin/ai-provider-models.php:356 admin/ai-text-generator.php:46
+#: admin/ai-text-generator.php:111 admin/ai-text-generator.php:151
+#: admin/ai-text-generator.php:187 admin/ai-text-generator.php:221
+#: admin/ai-text-generator.php:255 admin/ai-text-generator.php:289
+#: admin/ai-text-generator.php:323 admin/ai-text-generator.php:357
+msgid "Unexpected response from provider."
+msgstr ""
+
+#: admin/class-bew-system-status.php:41
+msgid "Unlimited"
+msgstr ""
+
+#. %s: sale end date, e.g. "December 2".
+#: admin/notices/sale-notice.php:135
+#, php-format
+msgid ""
+"Unlock 3,000+ templates, Pro WooCommerce widgets, and AI content generation. "
+"Ends %s."
+msgstr ""
+
+#: inc/bew-common.php:1234
+msgid "Unlock More Possibilities"
+msgstr ""
+
+#. %s: singular label
+#: inc/template-library/inc/helpers.php:93
+#, php-format
+msgid "Update %s"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:569 admin/class-bew-ai-editor.php:104
+#: admin/partials/page-products.php:79
+msgid "Upgrade Now"
+msgstr ""
+
+#: admin/class-bew-admin.php:89 admin/class-bew-admin.php:90
+msgid "Upgrade to BEW Pro"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1024 admin/partials/page-settings.php:590
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: admin/partials/page-info.php:102
+msgid ""
+"Upgrade to Pro & unlock premium widgets, modules, 3,000+ templates, & AI-"
+"powered Content Generation."
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:91
+msgid "Using"
+msgstr ""
+
+#. %s: BEW version number, e.g. "2.1.3".
+#: admin/partials/components/component-version-eyebrow.php:17
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: admin/partials/page-settings.php:61 admin/partials/page-settings.php:551
+msgid "Version Control"
+msgstr ""
+
+#: admin/class-bew-ajax.php:629
+msgid "Version not found on WordPress.org"
+msgstr ""
+
+#: widgets/bew-elements-products-list.php:80
+msgid "Vertical Alignment"
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:128
+msgid "Vertical Offset"
+msgstr ""
+
+#: inc/bew-common.php:566
+msgid "View"
+msgstr ""
+
+#. %s: singular label
+#: inc/template-library/inc/helpers.php:67
+#, php-format
+msgid "View %s"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:345
+msgid "View Cart Button"
+msgstr ""
+
+#: admin/partials/components/component-card.php:22
+msgid "VIEW DEMO"
+msgstr ""
+
+#: admin/partials/page-settings.php:283
+msgid "VIEW DEMOS"
+msgstr ""
+
+#: admin/partials/page-info.php:61
+msgid "View Details"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:107
+msgid "View history for this field"
+msgstr ""
+
+#: admin/partials/page-info.php:103
+msgid "View Pricing"
+msgstr ""
+
+#: widgets/bew-elements-blog.php:1175
+msgid "Visit Author Page"
+msgstr ""
+
+#: admin/partials/page-info.php:120
+msgid "Visit Support Center"
+msgstr ""
+
+#: admin/class-bew-system-status.php:123 inc/bew-common.php:438
+msgid "Warning"
+msgstr ""
+
+#: admin/partials/page-settings.php:569
+msgid "Warning: Please backup your database before making the rollback."
+msgstr ""
+
+#: admin/partials/page-info.php:29
+msgid "Welcome to BEW - Elementor Addons, Templates & AI Builder"
+msgstr ""
+
+#: admin/partials/page-info.php:27
+msgid "Welcome to BEW Pro - Premium Elementor Addons, Templates & AI Builder"
+msgstr ""
+
+#: admin/class-bew-ajax.php:128
+msgid "Widget settings saved"
+msgstr ""
+
+#: admin/partials/page-settings.php:42 admin/partials/page-settings.php:67
+msgid "Widgets"
+msgstr ""
+
+#: widgets/bew-elements-search.php:135 widgets/bew-elements-search.php:188
+#: widgets/bew-elements-search.php:348 widgets/bew-elements-site-logo.php:131
+msgid "Width"
+msgstr ""
+
+#: widgets/bew-elements-yith-wishlist.php:41
+msgid "Wishlist"
+msgstr ""
+
+#: inc/bew-common.php:929
+msgid "Wishlist Label"
+msgstr ""
+
+#: inc/bew-common.php:943
+msgid "Wishlist Label Tooltip"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1079
+msgid "Woo - Grid Carousel"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1058
+msgid "Woo - Hot Deals"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1065
+msgid "Woo - Product Slider"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1072
+msgid "Woo - Product Tabs"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:1086
+msgid "Woo - Products Accordion"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:604
+#: widgets/bew-elements-carousel-products.php:16
+#: admin/partials/page-settings.php:128
+msgid "Woo Archive Carousel"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:597 widgets/bew-elements-products.php:16
+#: admin/partials/page-settings.php:122
+msgid "Woo Archive Products"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:639 widgets/bew-elements-cart.php:46
+#: admin/partials/page-settings.php:158
+msgid "Woo Cart"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:618
+#: widgets/bew-elements-categories.php:16 admin/partials/page-settings.php:140
+msgid "Woo Categories"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:625
+#: widgets/bew-elements-categories-list.php:16
+#: admin/partials/page-settings.php:146
+msgid "Woo Categories List"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:689 admin/partials/page-settings.php:201
+msgid "Woo Grid Carousel"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:590
+#: widgets/bew-elements-grid-products.php:16
+#: admin/partials/page-settings.php:116
+msgid "Woo Grid Products"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:668 admin/partials/page-settings.php:183
+msgid "Woo Hot Deals"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:646
+#: widgets/bew-elements-my-account.php:16 admin/partials/page-settings.php:164
+msgid "Woo My Account"
+msgstr ""
+
+#: admin/partials/page-settings.php:207
+msgid "Woo Product Accordion"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:675 admin/partials/page-settings.php:189
+msgid "Woo Product Slider"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:682 admin/partials/page-settings.php:195
+msgid "Woo Product Tabs"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:696
+msgid "Woo Products Accordion"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:611
+#: widgets/bew-elements-products-list.php:16
+#: admin/partials/page-settings.php:134
+msgid "Woo Products List"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:632 widgets/bew-elements-search.php:16
+#: admin/partials/page-settings.php:152
+msgid "Woo Search"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:660
+#: widgets/bew-elements-yith-compare.php:16
+#: admin/partials/page-settings.php:176
+msgid "Woo YITH Compare"
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:653
+#: widgets/bew-elements-yith-wishlist.php:16
+#: admin/partials/page-settings.php:170
+msgid "Woo YITH Wishlist"
+msgstr ""
+
+#: admin/partials/page-settings.php:216
+msgid "WooCommerce"
+msgstr ""
+
+#: widgets/bew-elements-cart.php:494 widgets/bew-elements-my-account.php:306
+msgid "WooCommerce plugin not installed. Please verify plugins are active."
+msgstr ""
+
+#: bosa-elementor-for-woocommerce.php:267
+msgid "WooCommerce Required"
+msgstr ""
+
+#. 1: templates endpoint URL, 2: error detail
+#: inc/template-library/inc/class-remote-client.php:160
+#, php-format
+msgid ""
+"WordPress REST is reachable, but the template list could not be read from "
+"%1$s: %2$s"
+msgstr ""
+
+#: admin/class-bew-system-status.php:45
+msgid "WordPress version"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:144
+msgid "Write an instruction first."
+msgstr ""
+
+#: admin/ai-provider-types.php:80
+msgid "xAI (Grok)"
+msgstr ""
+
+#. %s: link to the xAI console
+#: admin/ai-provider-types.php:83
+#, php-format
+msgid ""
+"xAI (Grok) requires a paid account, but you will use the same balance you "
+"already pay for -- BEW AI never adds an extra charge on top. You can get "
+"your API Keys in your %s."
+msgstr ""
+
+#: admin/ai-provider-types.php:84
+msgid "xAI Console ↗"
+msgstr ""
+
+#: inc/bew-common.php:854 inc/bew-common.php:883 inc/bew-common.php:913
+#: inc/bew-common.php:945 widgets/bew-elements-blog.php:104
+#: widgets/bew-elements-blog.php:130 widgets/bew-elements-blog.php:364
+#: widgets/bew-elements-carousel-products.php:65
+#: widgets/bew-elements-carousel-products.php:67
+#: widgets/bew-elements-carousel-products.php:71
+#: widgets/bew-elements-carousel-products.php:73
+#: widgets/bew-elements-carousel-products.php:238
+#: widgets/bew-elements-cart.php:78 widgets/bew-elements-cart.php:80
+#: widgets/bew-elements-cart.php:82 widgets/bew-elements-categories.php:96
+#: widgets/bew-elements-grid-products.php:79
+#: widgets/bew-elements-grid-products.php:81
+#: widgets/bew-elements-grid-products.php:254
+#: widgets/bew-elements-my-account.php:46
+#: widgets/bew-elements-my-account.php:48
+#: widgets/bew-elements-products-list.php:44
+#: widgets/bew-elements-products-list.php:46
+#: widgets/bew-elements-products-list.php:239
+#: widgets/bew-elements-products.php:75 widgets/bew-elements-products.php:77
+#: widgets/bew-elements-products.php:79 widgets/bew-elements-products.php:244
+#: widgets/bew-elements-site-logo.php:39
+#: widgets/bew-elements-yith-compare.php:46
+#: widgets/bew-elements-yith-wishlist.php:46
+msgid "Yes"
+msgstr ""
+
+#: admin/class-bew-ai-editor.php:114
+msgid "Yes, clear it"
+msgstr ""
+
+#: widgets/bew-elements-yith-compare.php:332
+msgid ""
+"YITH Compare and WooCommerce plugin not installed. Please verify plugins are "
+"active."
+msgstr ""
+
+#: widgets/bew-elements-yith-compare.php:330
+msgid "YITH Compare plugin not installed. Please verify plugin is active."
+msgstr ""
+
+#: widgets/bew-elements-yith-wishlist.php:284
+msgid ""
+"YITH Wishlist and WooCommerce plugin not installed. Please verify plugins "
+"are active."
+msgstr ""
+
+#: widgets/bew-elements-yith-wishlist.php:282
+msgid "YITH Wishlist plugin not installed. Please verify plugin is active."
+msgstr ""
+
+#: admin/class-bew-admin.php:229 admin/class-bew-admin.php:236
+#: admin/class-bew-admin.php:243
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: inc/template-library/api/class-api.php:164
+msgid "You do not have permission to access this resource."
+msgstr ""
+
+#: inc/template-library/frontend/class-plugin-installer.php:33
+#: inc/template-library/frontend/class-plugin-installer.php:70
+msgid "You do not have permission to install plugins."
+msgstr ""
+
+#: admin/partials/page-info.php:52
+msgid ""
+"Your BEW Pro license has expired. Pages you already built keep working; "
+"renew to add Pro widgets, templates and AI content again and to keep getting "
+"updates."
+msgstr ""
+
+#: admin/partials/page-settings.php:588
+msgid ""
+"Your BEW Pro license has expired. Renew it to turn Pro widgets, modules, and "
+"AI features on again."
+msgstr ""
+
+#: admin/partials/page-products.php:68
+msgid ""
+"Your BEW Pro license has expired. Renew to add Pro widgets, templates & AI "
+"content again and to keep getting updates."
+msgstr ""
+
+#: modules/back-to-top/class-site-settings.php:327
+#: modules/preloader/class-site-settings.php:176
+msgid "Z-index"
+msgstr ""
+
+#: widgets/bew-elements-dropdown-nav.php:28
+msgid "— Select Menu —"
+msgstr ""

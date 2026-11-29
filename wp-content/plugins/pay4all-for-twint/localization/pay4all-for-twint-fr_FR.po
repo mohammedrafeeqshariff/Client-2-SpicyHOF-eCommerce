@@ -1,0 +1,2054 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: pay4all-for-twint\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: pay4all-for-twint build-po-mo.php\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "(Cancellation)"
+msgstr "(Annulation)"
+
+msgid "(Settlement)"
+msgstr "(Confirmation)"
+
+msgid "1. Enter license key"
+msgstr "1. Saisir la clé de licence"
+
+msgid "2. Enter API credentials"
+msgstr "2. Saisir les identifiants API"
+
+msgid "2. Enter TWINT credentials"
+msgstr "2. Saisir les identifiants TWINT"
+
+msgid "3. Convert the TWINT certificate"
+msgstr "3. Convertir le certificat TWINT"
+
+msgid "3. Select store"
+msgstr "3. Sélectionner un magasin"
+
+msgid "4. Enroll cash register"
+msgstr "4. Enrôler la caisse"
+
+msgid ""
+"<strong>Best performance</strong>: does not depend on the server of your "
+"webhosting. The payment process takes place on the secure servers of twnt."
+msgstr ""
+"<strong>Meilleures performances</strong> : ne dépend pas de votre "
+"hébergement. Le processus de paiement a lieu sur les serveurs sécurisés de "
+"twnt."
+
+msgid ""
+"<strong>Caution:</strong> You are using the direct integration, which "
+"performs the entire TWINT payment process on your own server (<strong>not "
+"recommended</strong> - <a target=\"_blank\" href=\"https://docs.pay4all.net/"
+"integration-via-your-own-server-not-recommended/?lang=en\">click here to see "
+"why</a>)."
+msgstr ""
+"<strong>Attention :</strong> vous utilisez l'intégration directe, qui "
+"exécute tout le processus de paiement TWINT sur votre serveur (<strong>non "
+"recommandé</strong> - <a target=\"_blank\" href=\"https://docs.pay4all.net/"
+"integration-via-your-own-server-not-recommended/?lang=fr\">voir pourquoi</"
+"a>)."
+
+msgid ""
+"A TWINT refund can only be issued on an order whose payment status is "
+"\"paid\" or \"partially refunded\"."
+msgstr ""
+"Le remboursement TWINT n'est possible que sur une commande dont le statut de "
+"paiement est « payé » ou « partiellement remboursé »."
+
+msgid ""
+"A recent bank statement of your business account in PDF format - required "
+"during signup to verify the IBAN TWINT will use for payouts."
+msgstr ""
+"Un relevé bancaire récent de votre compte professionnel au format PDF - il "
+"vous sera demandé pendant l'inscription pour vérifier l'IBAN sur lequel "
+"TWINT versera les paiements."
+
+msgid ""
+"A transaction for TWINT failed on the checkout for the order %1$s on the "
+"website %2$s."
+msgstr ""
+"Une transaction TWINT a échoué au checkout pour la commande %1$s sur le site "
+"%2$s."
+
+msgid ""
+"A valid certificate is already installed. You can replace it below if needed."
+msgstr ""
+"Un certificat valide est déjà installé. Vous pouvez le remplacer ci-dessous "
+"si nécessaire."
+
+msgid "API credentials"
+msgstr "Identifiants API"
+
+msgid "API token"
+msgstr "Jeton API"
+
+msgid "API webhook key"
+msgstr "Clé webhook API"
+
+msgid "Acheter une licence"
+msgstr "Acheter une licence"
+
+msgid "Actif"
+msgstr "Actif"
+
+msgid "Activation de TWINT pour WooCommerce…"
+msgstr "Activation de TWINT pour WooCommerce…"
+
+msgid "Activation impossible : %s"
+msgstr "Activation impossible : %s"
+
+msgid "Active on this site."
+msgstr "Actif sur ce site."
+
+msgid "Activer TWINT"
+msgstr "Activer TWINT"
+
+msgid "Activer ma licence"
+msgstr "Activer ma licence"
+
+msgid "Add a shop (\"Store\")"
+msgstr "Ajouter une boutique (« Store »)"
+
+msgid "Add new store"
+msgstr "Ajouter un nouveau magasin"
+
+msgid "Add-ons"
+msgstr "Add-ons"
+
+msgid "Advanced settings"
+msgstr "Paramètres avancés"
+
+msgid "Afficher TWINT uniquement lorsque la devise du magasin est CHF"
+msgstr "Afficher TWINT uniquement lorsque la devise du magasin est CHF"
+
+msgid "Afficher TWINT uniquement pour la devise CHF"
+msgstr "Afficher TWINT uniquement pour la devise CHF"
+
+msgid ""
+"Age verification via ID document and selfie with a cross-device QR flow."
+msgstr ""
+"Vérification d'âge par pièce d'identité et selfie avec un parcours QR multi-"
+"appareil."
+
+msgid "Alias not found."
+msgstr "Alias introuvable."
+
+msgid "Alias payment"
+msgstr "Paiement par alias"
+
+msgid "Alias status: %1$s."
+msgstr "Statut de l'alias : %1$s."
+
+msgid "Allemand"
+msgstr "Allemand"
+
+msgid ""
+"Allows customers to save TWINT as a payment method for future purchases."
+msgstr ""
+"Permet aux clients d'enregistrer TWINT comme moyen de paiement pour leurs "
+"futurs achats."
+
+msgid "Amount"
+msgstr "Montant"
+
+msgid "Amount to refund"
+msgstr "Montant à rembourser"
+
+msgid ""
+"An error occurred. Please check the order status or contact the shop "
+"administrator."
+msgstr ""
+"Une erreur est survenue. Veuillez vérifier le statut de la commande ou "
+"contacter l'administrateur de la boutique."
+
+msgid "Anglais"
+msgstr "Anglais"
+
+msgid ""
+"Applied only when every product in the order is virtual or a ticket. No "
+"logistical preparation is required, the order can be completed automatically."
+msgstr ""
+"Appliqué uniquement quand tous les produits de la commande sont virtuels ou "
+"des billets. Aucune préparation logistique n'est requise, la commande peut "
+"être terminée automatiquement."
+
+msgid ""
+"Are you sure you want to cancel the setup? You can always restart the setup "
+"by clicking 'Start setup assistant ' in the settings."
+msgstr ""
+"Voulez-vous vraiment annuler la configuration ? Vous pouvez toujours la "
+"relancer en cliquant sur « Démarrer l'assistant de configuration » dans les "
+"réglages."
+
+msgid "Are you sure you want to cancel the transaction?"
+msgstr "Êtes-vous sûr de vouloir annuler la transaction ?"
+
+msgid "Are you sure you want to confirm the transaction?"
+msgstr "Êtes-vous sûr de vouloir confirmer la transaction ?"
+
+msgid "Are you sure you want to restart the setup?"
+msgstr "Êtes-vous sûr de vouloir recommencer la configuration ?"
+
+msgid ""
+"As soon as a single physical product is present, the order must be prepared "
+"and shipped before being marked completed."
+msgstr ""
+"Dès qu'un seul produit physique est présent, la commande doit être préparée "
+"et expédiée avant d'être marquée comme terminée."
+
+msgid ""
+"Asynchronous tracking of pending TWINT payments. The customer does not wait "
+"for the SOAP polling to finish in their browser: the redirect is immediate."
+msgstr ""
+"Suivi asynchrone des paiements TWINT en attente. Le client n'attend pas la "
+"fin du polling SOAP dans son navigateur : la redirection est immédiate."
+
+msgid "Authorized"
+msgstr "Autorisée"
+
+msgid "Auto-completion des commandes"
+msgstr "Auto-completion des commandes"
+
+msgid "Automated TWINT payment is not available: Pay4All license inactive."
+msgstr ""
+"Le paiement TWINT automatisé n'est pas disponible : licence Pay4All inactive."
+
+msgid "Automated TWINT payments on your forms and WooCommerce checkout."
+msgstr ""
+"Paiements TWINT automatisés sur vos formulaires et sur le checkout "
+"WooCommerce."
+
+msgid "Automatic TWINT refund attempt failed: %s"
+msgstr "Tentative de remboursement automatique TWINT échouée : %s"
+
+msgid ""
+"Available in the TWINT portal, on the \"STORES\" page via the edit button."
+msgstr ""
+"Disponible dans le portail TWINT, page « STORES » puis bouton d'édition."
+
+msgid "Awaiting pickup"
+msgstr "En attente de retrait"
+
+msgid "Back"
+msgstr "Retour"
+
+msgid "Background monitoring"
+msgstr "Monitoring en arrière-plan"
+
+msgid "Before you begin"
+msgstr "Avant de commencer"
+
+msgid "Cancel setup"
+msgstr "Annuler la configuration"
+
+msgid "Cancelled"
+msgstr "Annulée"
+
+msgid "Cancelled at the end of the period"
+msgstr "Résilié à la fin de la période"
+
+msgid ""
+"Cannot refund: no TWINT transaction ID is stored on this order. Issue the "
+"refund from the merchant TWINT app."
+msgstr ""
+"Impossible de rembourser : aucun identifiant de transaction TWINT n'est "
+"stocké sur cette commande. Effectuez le remboursement depuis l'application "
+"TWINT commerçant."
+
+msgid "Captured"
+msgstr "Capturée"
+
+msgid ""
+"Card payment via Stripe Checkout (Visa, Mastercard, Apple Pay, Google Pay, "
+"Link)."
+msgstr ""
+"Paiement par carte via Stripe Checkout (Visa, Mastercard, Apple Pay, Google "
+"Pay, Link)."
+
+msgid ""
+"Card, TWINT, iDEAL, Satispay via myPOS Virtual - free, no license, no "
+"subscription."
+msgstr ""
+"Carte, TWINT, iDEAL, Satispay via myPOS Virtual - gratuit, sans licence, "
+"sans abonnement."
+
+msgid "Cash Register ID"
+msgstr "Identifiant de caisse"
+
+msgid "Cash register successfully enrolled"
+msgstr "Caisse enrôlée avec succès"
+
+msgid "Cashier register could not be enrolled for website %1$s."
+msgstr "La caisse n'a pas pu être enrôlée pour le site %1$s."
+
+msgid "Ce que Pay4All Pro ajoute pour WooCommerce"
+msgstr "Ce que Pay4All Pro ajoute pour WooCommerce"
+
+msgid "Certificate"
+msgstr "Certificat"
+
+msgid "Certificate conversion failed (%s)."
+msgstr "La conversion du certificat a échoué (%s)."
+
+msgid "Certificate converted and installed successfully."
+msgstr "Certificat converti et installé avec succès."
+
+msgid "Certificate expiration"
+msgstr "Expiration du certificat"
+
+msgid "Certificate expires %1$s"
+msgstr "Le certificat expire %1$s"
+
+msgid "Certificate file"
+msgstr "Fichier du certificat"
+
+msgid ""
+"Certificate file exists. Upload a new certificate if the current certificate "
+"has expired."
+msgstr ""
+"Le fichier de certificat existe. Téléversez un nouveau certificat si "
+"l'actuel a expiré."
+
+msgid "Certificate installed"
+msgstr "Certificat installé"
+
+msgid "Certificate passphrase"
+msgstr "Phrase de passe du certificat"
+
+msgid "Certificate password"
+msgstr "Mot de passe du certificat"
+
+msgid "Certificate upload failed."
+msgstr "Le téléversement du certificat a échoué."
+
+msgid "Change to integration via twnt"
+msgstr "Passer à l'intégration via twnt"
+
+msgid "Changed payment method to %1$s."
+msgstr "Moyen de paiement changé en %1$s."
+
+msgid "Check out our video tutorials on pay4all.net"
+msgstr "Consultez nos tutoriels vidéo sur pay4all.net"
+
+msgid "Check out the Pay4All tutorial."
+msgstr "Consultez le tutoriel Pay4All."
+
+msgid "Choose a file"
+msgstr "Choisir un fichier"
+
+msgid ""
+"Choose any ID to identify transactions from your sales point in the TWINT "
+"backend. You can choose any name but names have to be different for shops "
+"which use the same TWINT account."
+msgstr ""
+"Choisissez un identifiant libre pour distinguer les transactions de votre "
+"point de vente dans le backend TWINT. Le nom est libre mais doit être unique "
+"par boutique partageant le même compte TWINT."
+
+msgid ""
+"Choose how TWINT-paid orders are handled: automatic move to \"Completed\" "
+"for virtual or downloadable products, \"Processing\" for physical ones."
+msgstr ""
+"Choisissez comment traiter les commandes payées par TWINT : passage "
+"automatique à « Terminée » pour les produits virtuels ou téléchargeables, "
+"« En cours » pour les produits physiques."
+
+msgid ""
+"Choose the status the Pay4All Shop order should take as soon as the TWINT "
+"payment is confirmed."
+msgstr ""
+"Choisissez le statut que la commande Pay4All Shop doit prendre dès que le "
+"paiement TWINT est confirmé."
+
+msgid ""
+"Choose whether you want to make the integration via our servers for the best "
+"performance or to run the payment process on your own server. You can change "
+"the settings later."
+msgstr ""
+"Choisissez de réaliser l'intégration via nos serveurs pour de meilleures "
+"performances, ou d'exécuter le processus de paiement sur votre serveur. Vous "
+"pourrez modifier ce choix plus tard."
+
+msgid ""
+"Click the button below to enroll the cash register and complete the setup."
+"<br><br>The (virtual) cash register has to be enrolled once before you can "
+"use TWINT on the checkout page. If you change the register ID you will have "
+"to enroll the cash register again. If enrolment fails either store UUID or "
+"certificate password is not correct or the certificate has not been "
+"correctly converted."
+msgstr ""
+"Cliquez sur le bouton ci-dessous pour enrôler la caisse et finaliser la "
+"configuration.<br><br>La caisse (virtuelle) doit être enrôlée une fois avant "
+"de pouvoir utiliser TWINT au checkout. Si vous modifiez l'identifiant de "
+"caisse, vous devrez réenrôler. Si l'enrôlement échoue, l'UUID du magasin ou "
+"le mot de passe du certificat est incorrect, ou le certificat a mal été "
+"converti."
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Commande introuvable."
+msgstr "Commande introuvable."
+
+msgid "Compatible plugins"
+msgstr "Plugin compatible"
+
+msgid "Completed"
+msgstr "Terminée"
+
+msgid "Confirm the refund? This action is irreversible on the TWINT side."
+msgstr "Confirmer le remboursement ? Cette action est irréversible côté TWINT."
+
+msgid "Connected to TWINT"
+msgstr "Connecté à TWINT"
+
+msgid "Connection & network"
+msgstr "Connexion & réseau"
+
+msgid "Connection test failed."
+msgstr "Le test de connexion a échoué."
+
+msgid "Convert certificate"
+msgstr "Convertir le certificat"
+
+msgid "Create a TWINT account"
+msgstr "Créer un compte TWINT"
+
+msgid "Create your TWINT account and shop"
+msgstr "Créer votre compte et votre boutique TWINT"
+
+msgid "Credentials"
+msgstr "Identifiants"
+
+msgid ""
+"Cron task that recovers payments whose confirmation failed. 0 = disabled."
+msgstr ""
+"Tâche cron qui rattrape les paiements dont la confirmation a échoué. 0 = "
+"désactivé."
+
+msgid "Database update successful."
+msgstr "Mise à jour de la base de données réussie."
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Deferred"
+msgstr "Différée"
+
+msgid "Deferred payment - awaiting confirmation"
+msgstr "Paiement différé (en attente de confirmation)"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Description:"
+msgstr "Description :"
+
+msgid "Detected language"
+msgstr "Langue détectée"
+
+msgid "Devise"
+msgstr "Devise"
+
+msgid "Disable TWINT"
+msgstr "Désactiver TWINT"
+
+msgid "Disabled"
+msgstr "Désactivé"
+
+msgid "Disabling TWINT for WooCommerce..."
+msgstr "Désactivation de TWINT pour WooCommerce…"
+
+msgid "Discover Pay4All Pro"
+msgstr "Découvrir Pay4All Pro"
+
+msgid "Displayed as the payment method name on the checkout page."
+msgstr "Affiché comme nom du moyen de paiement sur la page de paiement."
+
+msgid ""
+"Do you really want to run the TWINT payment process on your server? It can "
+"significantly impact performance."
+msgstr ""
+"Voulez-vous vraiment exécuter le processus de paiement TWINT sur votre "
+"serveur ? Cela peut fortement impacter les performances."
+
+msgid "Domain not detectable."
+msgstr "Domaine non détectable."
+
+msgid "Download and try Pay4All Pro for 30 days."
+msgstr "Téléchargez et testez Pay4All Pro durant 30 jours."
+
+msgid "Downloaded from the TWINT portal, to be uploaded in the next step."
+msgstr "Téléchargé depuis le portail TWINT, à téléverser à l'étape suivante."
+
+msgid "Each add-on is independent: install only the ones you need."
+msgstr ""
+"Chaque module est indépendant : installez uniquement ceux dont vous avez "
+"besoin."
+
+msgid "Email for system notifications"
+msgstr "Email pour notifications système"
+
+msgid "En attente de l'installation"
+msgstr "En attente de l'installation"
+
+msgid "En attente de souscription"
+msgstr "En attente de souscription"
+
+msgid "Enable TWINT on the WooCommerce checkout"
+msgstr "Activer TWINT sur le checkout WooCommerce"
+
+msgid "Enable TWINT payment gateway."
+msgstr "Activer la passerelle de paiement TWINT."
+
+msgid "Enable gateway"
+msgstr "Activer la passerelle"
+
+msgid "Enable/disable"
+msgstr "Activer/désactiver"
+
+msgid "Enabled"
+msgstr "Activé"
+
+msgid "Enroll"
+msgstr "Enrôler"
+
+msgid "Enroll cash register"
+msgstr "Enrôler la caisse"
+
+msgid "Enter a cash register ID"
+msgstr "Saisissez un identifiant de caisse"
+
+msgid ""
+"Enter a description to make it easier to identify the saved payment method "
+"(optional)."
+msgstr ""
+"Saisissez une description pour faciliter l’identification du mode de "
+"paiement enregistré (optionnel)."
+
+msgid "Enter the API credentials for connecting to twnt."
+msgstr "Saisissez les identifiants API pour vous connecter à twnt."
+
+msgid "Enter the API token"
+msgstr "Saisissez le jeton API"
+
+msgid "Enter the API webhook key"
+msgstr "Saisissez la clé webhook API"
+
+msgid "Enter the certificate password"
+msgstr "Saisissez le mot de passe du certificat"
+
+msgid ""
+"Enter the information below after you created a new store in the "
+"%1$sTWINT%2$s portal."
+msgstr ""
+"Renseignez les informations ci-dessous après avoir créé une nouvelle "
+"boutique dans le portail %1$sTWINT%2$s."
+
+msgid "Enter the information from your TWINT account (merchant portal)."
+msgstr ""
+"Renseignez les informations issues de votre compte TWINT (portail marchand)."
+
+msgid "Enter the license key"
+msgstr "Saisissez la clé de licence"
+
+msgid "Enter the store UUID"
+msgstr "Saisissez l'UUID du magasin"
+
+msgid ""
+"Environment-independent payment process: Less plugin and theme conflicts."
+msgstr ""
+"Processus de paiement indépendant de l'environnement : moins de conflits "
+"avec les plugins et thèmes."
+
+msgid "Error in TWINT transaction: %1$s"
+msgstr "Erreur dans la transaction TWINT : %1$s"
+
+msgid "Error in response."
+msgstr "Erreur dans la réponse."
+
+msgid "Error in transaction. Please contact the shop administrator."
+msgstr ""
+"Une erreur s’est produite pendant la transaction. Veuillez contacter "
+"l’administrateur de la boutique."
+
+msgid ""
+"Error in transaction. Please try again later or choose a different payment "
+"method."
+msgstr ""
+"Une erreur s’est produite pendant la transaction. Veuillez réessayer ou "
+"utiliser un autre moyen de paiement."
+
+msgid "Error message : "
+msgstr "Message d'erreur : "
+
+msgid "Error. Please check the logs."
+msgstr "Erreur. Veuillez consulter les logs."
+
+msgid "Error: please try again or use a different payment method."
+msgstr "Erreur : veuillez réessayer ou utiliser un autre mode de paiement."
+
+msgid "Essai gratuit"
+msgstr "Essai gratuit"
+
+msgid "Expired"
+msgstr "Expiré"
+
+msgid "Failed"
+msgstr "Échouée"
+
+msgid "Failed to connect to TWINT on the checkout."
+msgstr "Impossible de se connecter à TWINT depuis le checkout."
+
+msgid "Failed to create file"
+msgstr "Échec de la création du fichier"
+
+msgid ""
+"Failed to parse certificate file. Please make sure that the password is "
+"correct. Provided password: %1$s"
+msgstr ""
+"Impossible d'analyser le fichier de certificat. Vérifiez que le mot de passe "
+"est correct. Mot de passe fourni : %1$s"
+
+msgid "Failed to read file."
+msgstr "Échec de la lecture du fichier."
+
+msgid "Fee"
+msgstr "Frais"
+
+msgid "File saved."
+msgstr "Fichier enregistré."
+
+msgid "File successfully converted."
+msgstr "Fichier converti avec succès."
+
+msgid "Filetype not supported. Please upload a p12 or txt file."
+msgstr ""
+"Type de fichier non supporté. Veuillez téléverser un fichier p12 ou txt."
+
+msgid ""
+"Fill in the title, description and optional instructions for each language "
+"your site handles. The plugin automatically picks the right version based on "
+"the active language (WPML and Polylang compatible)."
+msgstr ""
+"Renseignez le titre, la description et les éventuelles instructions pour "
+"chaque langue gérée par votre site. Le plugin sélectionne automatiquement la "
+"bonne version selon la langue active (compatible WPML et Polylang)."
+
+msgid "Force cURL requests to IPv4"
+msgstr "Forcer les requêtes cURL en IPv4"
+
+msgid "Free-form identifier TWINT uses to distinguish this point of sale."
+msgstr "Identifiant libre permettant à TWINT de distinguer ce point de vente."
+
+msgid "French"
+msgstr "Français"
+
+msgid "Generate the shop certificate"
+msgstr "Générer le certificat de la boutique"
+
+msgid ""
+"Go to %s and click \"Sign up\" to open a TWINT merchant account. Provide "
+"your company details until the account is validated."
+msgstr ""
+"Rendez-vous sur %s puis cliquez sur « S'inscrire » pour ouvrir un compte "
+"marchand TWINT. Renseignez les informations de votre entreprise jusqu'à la "
+"validation du compte."
+
+msgid ""
+"High security standards for communication with TWINT and saving credentials."
+msgstr ""
+"Standards de sécurité élevés pour la communication avec TWINT et le stockage "
+"des identifiants."
+
+msgid "Historique des remboursements"
+msgstr "Historique des remboursements"
+
+msgid "I have everything, continue →"
+msgstr "J'ai toutes les informations, je continue →"
+
+msgid "Identifiant d'installation"
+msgstr "Identifiant d'installation"
+
+msgid ""
+"If the enrollment fails, please start the setup assistant on the page "
+"„WooCommerce > Settings > TWINT“ and check if you can complete the setup. If "
+"this is not possible, please upload the p12 certificate again (you can "
+"download it from the TWINT portal on the page „Settings“). If you get a red "
+"error message after uploading the certificate, then most probably the "
+"password is not correct. The password might have been overwritten, e.g. by "
+"the browser or a browser extension."
+msgstr ""
+"Si l'enrôlement échoue, lancez l'assistant de configuration depuis "
+"« WooCommerce > Réglages > TWINT » et voyez si vous pouvez terminer la "
+"configuration. Si ce n'est pas possible, téléversez à nouveau le certificat "
+"p12 (téléchargeable depuis le portail TWINT, page « Settings »). Si vous "
+"voyez un message d'erreur rouge après le téléversement, le mot de passe est "
+"probablement incorrect. Il a pu être écrasé par le navigateur ou une "
+"extension."
+
+msgid ""
+"If you forgot the certificate password you can directly contact TWINT to "
+"create a new certificate: support@twint.ch"
+msgstr ""
+"Si vous avez oublié le mot de passe du certificat, vous pouvez contacter "
+"TWINT directement pour en créer un nouveau : support@twint.ch"
+
+msgid ""
+"If you have multiple shops connected to the same TWINT account please "
+"remember to copy the twint.pem file from the folder <strong>wp-content/"
+"uploads/t4a_twint</strong> to all other installations after the certificate "
+"renewal."
+msgstr ""
+"If you have multiple shops connected to the same TWINT account please "
+"remember to copy the twint.pem file from the folder <strong>wp-content/"
+"uploads/t4a_twint</strong> to all other installations after the certificate "
+"renewal."
+
+msgid "Immediate"
+msgstr "Immédiate"
+
+msgid "Inconnu"
+msgstr "Inconnu"
+
+msgid "Install Pay4All Shop"
+msgstr "Installer Pay4All Shop"
+
+msgid "Install WooCommerce"
+msgstr "Installer WooCommerce"
+
+msgid "Install from WordPress"
+msgstr "Installer depuis WordPress"
+
+msgid "Installed"
+msgstr "Installé"
+
+msgid "Instructions"
+msgstr "Instructions"
+
+msgid "Instructions that will be added to the thank you page and emails."
+msgstr "Instructions ajoutées à la page de remerciement et aux emails."
+
+msgid "Intervalle SOAP (s)"
+msgstr "Intervalle SOAP (s)"
+
+msgid "Invalid security token, please try again."
+msgstr "Jeton de sécurité invalide, merci de réessayer."
+
+msgid "Italien"
+msgstr "Italien"
+
+msgid "Langues"
+msgstr "Langues"
+
+msgid "Last error"
+msgstr "Dernière erreur"
+
+msgid "Last successful check"
+msgstr "Dernière vérification réussie"
+
+msgid "Learn more"
+msgstr "En savoir plus"
+
+msgid "Less computation load on your own server / online shop."
+msgstr "Moins de charge sur votre propre serveur / boutique."
+
+msgid "Licence Pay4All"
+msgstr "Licence Pay4All"
+
+msgid "Licences"
+msgstr "Licences"
+
+msgid "License"
+msgstr "Licence"
+
+msgid "License active."
+msgstr "Licence active."
+
+msgid "License removed."
+msgstr "Licence supprimée."
+
+msgid "License saved."
+msgstr "Licence enregistrée."
+
+msgid "Load stores"
+msgstr "Charger les magasins"
+
+msgid "Missing"
+msgstr "Manquant"
+
+msgid ""
+"Missing configuration: TWINT merchant ID (T4A_MERCHANT_UUID) is not defined."
+msgstr ""
+"Configuration manquante : identifiant marchand TWINT (T4A_MERCHANT_UUID) non "
+"défini."
+
+msgid "Montant"
+msgstr "Montant"
+
+msgid "More settings"
+msgstr "Plus de réglages"
+
+msgid "Motif"
+msgstr "Motif"
+
+msgid "Motif (optionnel)"
+msgstr "Motif (optionnel)"
+
+msgid "Moyen de paiement TWINT :"
+msgstr "Moyen de paiement TWINT :"
+
+msgid "Multilingual online contests with QR codes and random winner draw."
+msgstr ""
+"Concours en ligne multilingues avec QR codes et tirage au sort aléatoire."
+
+msgid "Need help setting up your TWINT account and shop?"
+msgstr "Besoin d'aide pour configurer votre compte et votre boutique TWINT ?"
+
+msgid "New"
+msgstr "Nouvelle"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "No"
+msgstr "Non"
+
+msgid "No TWINT transaction ID found on this order."
+msgstr "Aucun identifiant de transaction TWINT trouvé sur cette commande."
+
+msgid "No alias found."
+msgstr "Aucun alias trouvé."
+
+msgid "No certificate installed yet."
+msgstr "Aucun certificat installé pour le moment."
+
+msgid "No file found"
+msgstr "Aucun fichier trouvé"
+
+msgid "No file selected"
+msgstr "Aucun fichier sélectionné"
+
+msgid "No stores found."
+msgstr "Aucun magasin trouvé."
+
+msgid ""
+"No test has been run yet. Click the button below to save your credentials "
+"and verify the TWINT connection."
+msgstr ""
+"Aucun test effectué pour le moment. Cliquez sur le bouton ci-dessous pour "
+"enregistrer vos identifiants et vérifier la connexion à TWINT."
+
+msgid "Nonce invalide."
+msgstr "Nonce invalide."
+
+msgid "On hold"
+msgstr "En attente"
+
+msgid ""
+"Once signed in, open the STORES section of the portal and create a shop that "
+"matches your website. On validation, TWINT assigns a unique UID."
+msgstr ""
+"Une fois connecté, ouvrez la rubrique STORES du portail et créez une "
+"boutique correspondant à votre site web. À la validation, TWINT vous "
+"attribue un UID unique."
+
+msgid "Once weekly"
+msgstr "Une fois par semaine"
+
+msgid "OpenSSL extension"
+msgstr "Extension OpenSSL"
+
+msgid "OpenSSL is not enabled on the server."
+msgstr "OpenSSL n'est pas actif sur le serveur."
+
+msgid ""
+"OpenSSL is not enabled on the server; automatic conversion will not work. "
+"Import an already converted .pem file."
+msgstr ""
+"OpenSSL n'est pas activé sur le serveur ; la conversion automatique ne "
+"fonctionnera pas. Importez un fichier .pem déjà converti."
+
+msgid "OpenSSL not activated."
+msgstr "OpenSSL n'est pas activé."
+
+msgid "Optional"
+msgstr "Optionnel"
+
+msgid "Order"
+msgstr "Commande"
+
+msgid "Order UUID missing"
+msgstr "UUID de commande manquant"
+
+msgid "Order check: every %1$s minutes"
+msgstr "Vérification des commandes : toutes les %1$s minutes"
+
+msgid "Order containing at least one physical product"
+msgstr "Commande contenant au moins un produit physique"
+
+msgid "Order containing only virtual / downloadable products"
+msgstr "Commande contenant uniquement des produits virtuels / téléchargeable"
+
+msgid "Order containing only virtual products or tickets"
+msgstr "Commande contenant uniquement des produits virtuels ou des billets"
+
+msgid ""
+"Order forms with quantity rules, delivery methods, customer directory and "
+"multilingual invoices."
+msgstr ""
+"Formulaires de commande avec règles de quantité, méthodes de livraison, "
+"répertoire clients et factures multilingues."
+
+msgid "Order paid (physical product)"
+msgstr "Commande payée (produit physique)"
+
+msgid "Order paid (virtual product)"
+msgstr "Commande payée (produit virtuel)"
+
+msgid "Order paid - physical product"
+msgstr "Commande payée — produit physique"
+
+msgid "Order paid - virtual / downloadable product"
+msgstr "Commande payée — produit virtuel / téléchargeable"
+
+msgid "Order status manually changed to \"Refunded\"."
+msgstr "Statut commande changé manuellement sur « Remboursée »."
+
+msgid "Order statuses saved."
+msgstr "Statuts de commande enregistrés."
+
+msgid "Order verification (minutes)"
+msgstr "Vérification des commandes (minutes)"
+
+msgid "Ouvrez le portail marchand TWINT."
+msgstr "Ouvrez le portail marchand TWINT."
+
+msgid "PHP version"
+msgstr "Version de PHP"
+
+msgid "Paid via TWINT. Paid on %1$s. Customer IP address: %2$s."
+msgstr "Paiement par TWINT. Payé le %1$s. Adresse IP du client : %2$s."
+
+msgid "Paiement en retard"
+msgstr "Paiement en retard"
+
+msgid "Passerelle TWINT WooCommerce"
+msgstr "Passerelle TWINT WooCommerce"
+
+msgid "Password set when generating the certificate in the TWINT account."
+msgstr ""
+"Mot de passe défini lors de la génération du certificat dans le compte TWINT."
+
+msgid ""
+"Pay for your order right now with the TWINT app. Payment status is confirmed "
+"automatically."
+msgstr ""
+"Réglez votre commande tout de suite avec l'application TWINT. Le statut de "
+"paiement est confirmé automatiquement."
+
+msgid "Pay with your smartphone"
+msgstr "Payez avec votre smartphone"
+
+msgid "Pay4All Age Verification"
+msgstr "Pay4All Age Verification"
+
+msgid "Pay4All Pro"
+msgstr "Pay4All Pro"
+
+msgid ""
+"Pay4All Pro is distributed from Pay4All.net with a one-month free trial. No "
+"license key entry until the trial ends."
+msgstr ""
+"Pay4All Pro est distribué depuis Pay4All.net avec un essai gratuit d'un "
+"mois. Aucune saisie de licence tant que l'essai n'est pas terminé."
+
+msgid "Pay4All Shop"
+msgstr "Pay4All Shop"
+
+msgid "Pay4All Shop order status"
+msgstr "Statut des commandes Pay4All Shop"
+
+msgid "Pay4All Shop order status after TWINT payment"
+msgstr "Statut des commandes Pay4All Shop après paiement TWINT"
+
+msgid "Pay4All Stripe"
+msgstr "Pay4All Stripe"
+
+msgid "Pay4All TWINT"
+msgstr "Pay4All TWINT"
+
+msgid "Pay4All WIN"
+msgstr "Pay4All WIN"
+
+msgid "Pay4All activation confirmed."
+msgstr "Activation Pay4All confirmée."
+
+msgid "Pay4All add-ons"
+msgstr "Modules Pay4All"
+
+msgid "Pay4All for TWINT"
+msgstr "Pay4All for TWINT"
+
+msgid "Pay4All for TWINT requires %s or WooCommerce to be installed."
+msgstr "Pay4All for TWINT nécessite l'installation de %s ou de WooCommerce."
+
+msgid "Pay4All for myPOS"
+msgstr "Pay4All for myPOS"
+
+msgid "Pay4All license activated. Status: %s."
+msgstr "Licence Pay4All activée. Statut : %s."
+
+msgid "Pay4All registration refused: %s"
+msgstr "Enregistrement Pay4All refusé : %s"
+
+msgid "Pay4All — toutes les 48 heures"
+msgstr "Pay4All — toutes les 48 heures"
+
+msgid "Payment"
+msgstr "Paiement"
+
+msgid "Payment cancelled"
+msgstr "Paiement annulé"
+
+msgid "Payment error. Please try again or use a different payment method."
+msgstr ""
+"Erreur de paiement. Veuillez réessayer ou utiliser un autre mode de paiement."
+
+msgid "Payment failed"
+msgstr "Paiement échoué"
+
+msgid ""
+"Payment failed because it was only partially approved. Please contact the "
+"shop administrator."
+msgstr ""
+"Le paiement a échoué car il n’a été que partiellement approuvé. Veuillez "
+"contacter l’administrateur de la boutique."
+
+msgid "Payment gateway for online payments by TWINT"
+msgstr "Passerelle de paiement pour les paiements en ligne via TWINT"
+
+msgid "Payment gateway for payments with TWINT."
+msgstr "Passerelle de paiement pour les paiements TWINT."
+
+msgid "Payment method could not be added"
+msgstr "Impossible d'ajouter le moyen de paiement"
+
+msgid ""
+"Payment not successful. Please try again or choose a different payment "
+"method."
+msgstr ""
+"Le paiement a échoué. Veuillez réessayer ou utiliser un autre moyen de "
+"paiement."
+
+msgid "Payment timeout (s)"
+msgstr "Délai de paiement (s)"
+
+msgid "Pending"
+msgstr "En attente"
+
+msgid "Pending payment"
+msgstr "En attente de paiement"
+
+msgid "Permission denied."
+msgstr "Permission refusée."
+
+msgid ""
+"Plateforme e-commerce pour WordPress permettant de vendre des produits et "
+"d'accepter des paiements en ligne."
+msgstr ""
+"Plateforme e-commerce pour WordPress permettant de vendre des produits et "
+"d'accepter des paiements en ligne."
+
+msgid ""
+"Please add %1$sWordPress security keys%2$s to the file wp-config.php of your "
+"WordPress installation."
+msgstr ""
+"Please add %1$sWordPress security keys%2$s to the file wp-config.php of your "
+"WordPress installation."
+
+msgid ""
+"Please also check the logs in the WP backend on the page <strong>WooCommerce "
+"> Settings > TWINT > Logs</strong>"
+msgstr ""
+"Consultez également les journaux dans l'administration WP sur la page "
+"<strong>WooCommerce > Réglages > TWINT > Logs</strong>"
+
+msgid ""
+"Please check if the payment gateway works on the WooCommerce checkout page. "
+"You can check the connection to TWINT in the WooCommerce TWINT plugin "
+"settings (WooCommerce > Settings > TWINT) by clicking the \"Enroll\" button."
+msgstr ""
+"Vérifiez que la passerelle de paiement fonctionne sur la page de checkout "
+"WooCommerce. Vous pouvez tester la connexion à TWINT dans les réglages du "
+"plugin WooCommerce TWINT (WooCommerce > Réglages > TWINT) en cliquant sur le "
+"bouton « Enroll »."
+
+msgid ""
+"Please contact your webhosting company to activate OpenSSL for your hosting"
+msgstr ""
+"Veuillez contacter votre hébergeur pour activer OpenSSL sur votre hébergement"
+
+msgid ""
+"Please contact your webhosting company to activate OpenSSL for your hosting."
+msgstr ""
+"Veuillez contacter votre hébergeur pour activer OpenSSL sur votre "
+"hébergement."
+
+msgid "Please enter and save password first before uploading the certificate"
+msgstr ""
+"Veuillez d'abord saisir et enregistrer le mot de passe avant de téléverser "
+"le certificat"
+
+msgid "Please enter the API token."
+msgstr "Veuillez saisir le jeton API."
+
+msgid ""
+"Please enter the plugin license key you received by email. You can always "
+"find your license keys in your account at %1$spay4all.net%2$s."
+msgstr ""
+"Saisissez la clé de licence du plugin reçue par e-mail. Vous retrouvez vos "
+"clés de licence dans votre compte sur %1$spay4all.net%2$s."
+
+msgid "Please provide a Store UUID."
+msgstr "Veuillez fournir un UUID de magasin."
+
+msgid "Please provide a cash register ID."
+msgstr "Veuillez fournir un identifiant de caisse."
+
+msgid "Please provide a certificate password."
+msgstr "Veuillez fournir un mot de passe de certificat."
+
+msgid "Please provide an API token."
+msgstr "Veuillez fournir un jeton API."
+
+msgid "Please provide an API webhook key."
+msgstr "Please provide an API webhook key."
+
+msgid "Please select a store."
+msgstr "Veuillez sélectionner une boutique."
+
+msgid ""
+"Please try manually renewing the certificate from either the TWINT settings "
+"in the WordPress backend or from the TWINT portal. Please make sure that all "
+"other websites/shops using the same TWINT account are updated accordingly."
+msgstr ""
+"Essayez de renouveler manuellement le certificat depuis les réglages TWINT "
+"dans l'administration WordPress ou depuis le portail TWINT. Assurez-vous que "
+"tous les autres sites / boutiques utilisant le même compte TWINT sont mis à "
+"jour en conséquence."
+
+msgid "Please update the database of the TWINT plugin."
+msgstr "Veuillez mettre à jour la base de données du plugin TWINT."
+
+msgid "Plugin status"
+msgstr "État du plugin"
+
+msgid "Plugin version"
+msgstr "Version du plugin"
+
+msgid "Plugins compatibles"
+msgstr "Plugins compatibles"
+
+msgid "Port proxy"
+msgstr "Port proxy"
+
+msgid "Possible solutions:"
+msgstr "Solutions possibles :"
+
+msgid "Primary domain detected"
+msgstr "Domaine principal détecté"
+
+msgid "Process TWINT payments on your server (not recommended)"
+msgstr "Traiter les paiements TWINT sur votre serveur (non recommandé)"
+
+msgid "Processing"
+msgstr "En cours"
+
+msgid "Proxy host"
+msgstr "Hôte proxy"
+
+msgid "Recommended"
+msgstr "Recommandé"
+
+msgid ""
+"Recommended: \"Completed\" (nothing to ship, the customer accesses the "
+"product immediately)."
+msgstr ""
+"Recommandé : « Terminée » (rien à expédier, le client accède immédiatement "
+"au produit)."
+
+msgid "Recommended: \"Processing\" (the product needs to be shipped)."
+msgstr "Recommandé : « En cours » (le produit doit être expédié)."
+
+msgid "Recurring payment failed."
+msgstr "Le paiement récurrent a échoué."
+
+msgid "Redirecting to TWINT"
+msgstr "Redirection vers TWINT"
+
+msgid "Reference"
+msgstr "Référence"
+
+msgid "Refund completed successfully (%s)."
+msgstr "Remboursement effectué avec succès (%s)."
+
+msgid "Refund completed. The order is now fully refunded."
+msgstr ""
+"Remboursement effectué. La commande est désormais intégralement remboursée."
+
+msgid "Register ID"
+msgstr "Identifiant de caisse"
+
+msgid "Register connected to TWINT"
+msgstr "Caisse connectée chez TWINT"
+
+msgid "Registration"
+msgstr "Enregistrement"
+
+msgid "Remboursement TWINT"
+msgstr "Remboursement TWINT"
+
+msgid "Remboursement TWINT %1$s — %2$s — motif : %3$s"
+msgstr "Remboursement TWINT %1$s — %2$s — motif : %3$s"
+
+msgid "Remboursement TWINT %1$s — %2$s."
+msgstr "Remboursement TWINT %1$s — %2$s."
+
+msgid "Remboursements TWINT"
+msgstr "Remboursements TWINT"
+
+msgid "Rembourser via TWINT"
+msgstr "Rembourser via TWINT"
+
+msgid "Renew the certificate?"
+msgstr "Renouveler le certificat ?"
+
+msgid ""
+"Renewal not allowed yet. Renewals are not allowed earlier than 60 days "
+"before expiration."
+msgstr ""
+"Renouvellement pas encore autorisé. Les renouvellements ne sont possibles "
+"qu'au plus tôt 60 jours avant l'expiration."
+
+msgid "Response : "
+msgstr "Réponse : "
+
+msgid "Restart"
+msgstr "Recommencer"
+
+msgid "SOAP connection to TWINT not set up yet"
+msgstr "Connexion SOAP à TWINT pas encore configurée"
+
+msgid "SOAP extension"
+msgstr "Extension SOAP"
+
+msgid "Save and continue →"
+msgstr "Enregistrer et continuer →"
+
+msgid "Save payment information to my account for future purchases."
+msgstr ""
+"Enregistrer les informations de paiement dans mon compte pour de futurs "
+"achats."
+
+msgid "Saved TWINT store."
+msgstr "Boutique TWINT enregistrée."
+
+msgid "Security depends on your WordPress installation and the webhosting."
+msgstr "Security depends on your WordPress installation and the webhosting."
+
+msgid "Select TWINT store"
+msgstr "Choisir la boutique TWINT"
+
+msgid "Select integration"
+msgstr "Choisir l'intégration"
+
+msgid ""
+"Select the TWINT store to connect to. You can add new stores by clicking the "
+"button below or in your account at %1$spay4all.net%2$s"
+msgstr ""
+"Sélectionnez la boutique TWINT à connecter. Vous pouvez ajouter de nouvelles "
+"boutiques via le bouton ci-dessous ou dans votre compte sur "
+"%1$spay4all.net%2$s"
+
+msgid "Server environment"
+msgstr "Environnement serveur"
+
+msgid ""
+"Set the TWINT method title and description separately in FR / DE / IT / EN. "
+"Works with WPML and Polylang: the page language switches automatically."
+msgstr ""
+"Configurez le titre et la description de la méthode TWINT séparément en FR / "
+"DE / IT / EN. Compatible WPML et Polylang : la langue de la page bascule "
+"automatiquement."
+
+msgid ""
+"Sets which status the WooCommerce order moves to as soon as the TWINT "
+"payment is confirmed, based on product type and transaction outcome."
+msgstr ""
+"Définit à quel statut passe la commande WooCommerce dès que le paiement "
+"TWINT est confirmé, selon le type de produit et l'issue de la transaction."
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Settings saved."
+msgstr "Paramètres enregistrés."
+
+msgid "Setup"
+msgstr "Préparation"
+
+msgid "Setup complete"
+msgstr "Configuration terminée"
+
+msgid "Shipped"
+msgstr "Expédiée"
+
+msgid "Shop UID"
+msgstr "UID du magasin"
+
+msgid "Short line shown under the title in the list of payment methods."
+msgstr ""
+"Phrase courte affichée sous le titre dans la liste des moyens de paiement."
+
+msgid "Show / hide password"
+msgstr "Afficher / masquer le mot de passe"
+
+msgid "SoapClient not active on the server."
+msgstr "SoapClient n'est pas actif sur le serveur."
+
+msgid "Status"
+msgstr "État"
+
+msgid "Status: %1$s. Reason: %2$s."
+msgstr "Statut : %1$s. Raison : %2$s."
+
+msgid "Statut"
+msgstr "Statut"
+
+msgid "Statut Pay4All"
+msgstr "Statut Pay4All"
+
+msgid "Statuts des commandes"
+msgstr "Statuts des commandes"
+
+msgid ""
+"Still on the portal, a certificate will be generated for this shop. Set (and "
+"write down!) the password that protects it. Then download the generated .p12 "
+"file and keep it - you will need it in the next step."
+msgstr ""
+"Toujours sur le portail, un certificat sera généré pour cette boutique. "
+"Définissez (et notez !) le mot de passe qui le protège. Téléchargez ensuite "
+"le fichier .p12 généré et conservez-le, vous en aurez besoin à l'étape "
+"suivante."
+
+msgid "Store UUID"
+msgstr "UUID du magasin"
+
+msgid "Subscription ID is missing."
+msgstr "L'identifiant d'abonnement est manquant."
+
+msgid "Successfully added new payment method"
+msgstr "Nouveau moyen de paiement ajouté avec succès"
+
+msgid "Successfully cancelled transaction."
+msgstr "Transaction annulée avec succès."
+
+msgid "Successfully captured transaction."
+msgstr "Transaction capturée avec succès."
+
+msgid "Successfully connected to the API of twnt."
+msgstr "Connexion à l'API de twnt réussie."
+
+msgid "Successfully saved credentials."
+msgstr "Identifiants enregistrés avec succès."
+
+msgid "Successfully settled transaction."
+msgstr "Transaction confirmée avec succès."
+
+msgid "Successfully updated stores."
+msgstr "Magasins mis à jour avec succès."
+
+msgid "Successfully updated transaction status."
+msgstr "Statut de la transaction mis à jour avec succès."
+
+msgid ""
+"Supports <strong>subscription payments</strong> for %1$sWoo "
+"Subscriptions%2$s."
+msgstr ""
+"Prend en charge les <strong>paiements par abonnement</strong> pour %1$sWoo "
+"Subscriptions%2$s."
+
+msgid "Suspendu"
+msgstr "Suspendu"
+
+msgid "System check for website %1$s failed."
+msgstr "Le contrôle système pour le site %1$s a échoué."
+
+msgid "TWINT"
+msgstr "TWINT"
+
+msgid "TWINT (immediate payment)"
+msgstr "TWINT (paiement immédiat)"
+
+msgid ""
+"TWINT OUN and redirect callbacks are routed to WooCommerce automatically - "
+"no REST configuration required on the merchant portal side."
+msgstr ""
+"Les callbacks OUN et redirect TWINT sont routés vers WooCommerce "
+"automatiquement — pas de configuration REST à faire côté portail marchand."
+
+msgid "TWINT Payment Gateway"
+msgstr "Passerelle de paiement TWINT"
+
+msgid "TWINT Setup Assistant"
+msgstr "Assistant de configuration TWINT"
+
+msgid "TWINT cashier register enrolment failed"
+msgstr "L'enrôlement de la caisse TWINT a échoué"
+
+msgid "TWINT certificate expired"
+msgstr "Certificat TWINT expiré"
+
+msgid "TWINT certificate renewal failed"
+msgstr "Le renouvellement du certificat TWINT a échoué"
+
+msgid "TWINT certificate will expire soon."
+msgstr "Le certificat TWINT va bientôt expirer."
+
+msgid "TWINT connection"
+msgstr "Connexion à TWINT"
+
+msgid "TWINT connection is up and running."
+msgstr "La connexion à TWINT est opérationnelle."
+
+msgid ""
+"TWINT connection test failed. Check the certificate, password, and shop UID."
+msgstr ""
+"Le test de connexion à TWINT a échoué. Vérifiez le certificat, le mot de "
+"passe et l'UID du magasin."
+
+msgid "TWINT credentials"
+msgstr "Identifiants TWINT"
+
+msgid "TWINT credentials are missing (certificate, certificate password)."
+msgstr ""
+"Les identifiants TWINT sont manquants (certificat, mot de passe du "
+"certificat)."
+
+msgid "TWINT disabled at WooCommerce checkout."
+msgstr "TWINT désactivé sur le checkout WooCommerce."
+
+msgid "TWINT enabled at WooCommerce checkout."
+msgstr "TWINT activé sur le checkout WooCommerce."
+
+msgid "TWINT failed on the checkout"
+msgstr "TWINT a échoué au checkout"
+
+msgid "TWINT hidden at checkout"
+msgstr "TWINT masqué au checkout"
+
+msgid "TWINT integration on your server"
+msgstr "Intégration TWINT sur votre serveur"
+
+msgid "TWINT integration via twnt"
+msgstr "Intégration TWINT via twnt"
+
+msgid ""
+"TWINT is not available at the moment. Please try another payment method or "
+"contact the website administrator."
+msgstr ""
+"TWINT n’est pas disponible pour le moment. Veuillez choisir un autre mode de "
+"paiement ou contacter l’administrateur du site."
+
+msgid "TWINT is not available for the selected currency."
+msgstr "TWINT n’est pas disponible pour la devise sélectionnée."
+
+msgid "TWINT payment confirmed on %s."
+msgstr "Paiement TWINT confirmé le %s."
+
+msgid "TWINT payment failed (%s)."
+msgstr "Paiement TWINT échoué (%s)."
+
+msgid "TWINT payment failed."
+msgstr "Échec du paiement TWINT."
+
+msgid "TWINT payment successful."
+msgstr "Paiement TWINT réussi."
+
+msgid "TWINT payment was successful but not confirmed"
+msgstr "Le paiement TWINT a abouti mais n'a pas été confirmé"
+
+msgid "TWINT payment was successful but only partial amount was approved"
+msgstr "Le paiement TWINT a réussi mais seul un montant partiel a été approuvé"
+
+msgid "TWINT pour WooCommerce"
+msgstr "TWINT pour WooCommerce"
+
+msgid "TWINT refund failed (%s)."
+msgstr "Le remboursement TWINT a échoué (%s)."
+
+msgid "TWINT refund failed. Check the Pay4All log for details."
+msgstr ""
+"Le remboursement TWINT a échoué. Consultez le journal Pay4All pour plus de "
+"détails."
+
+msgid ""
+"TWINT refund triggered automatically after status change to \"Refunded\"."
+msgstr ""
+"Remboursement TWINT déclenché automatiquement suite au changement de statut "
+"« Remboursée »."
+
+msgid ""
+"TWINT shows up as a payment method in the classic checkout and in Checkout "
+"Blocks. HPOS-compatible (High-Performance Order Storage)."
+msgstr ""
+"TWINT apparaît comme moyen de paiement dans le checkout classique et dans "
+"Checkout Blocks. Compatible HPOS (High-Performance Order Storage)."
+
+msgid "TWINT system check failed"
+msgstr "Le contrôle système TWINT a échoué"
+
+msgid "TWINT video guide"
+msgstr "Guide vidéo TWINT"
+
+msgid "TWINT visible au checkout"
+msgstr "TWINT visible au checkout"
+
+msgid "TWINT: %1$s"
+msgstr "TWINT : %1$s"
+
+msgid ""
+"Technical settings you rarely need to change. Click a section to expand it."
+msgstr ""
+"Réglages techniques rarement à modifier. Cliquez sur une section pour la "
+"déplier."
+
+msgid "Test TWINT connection"
+msgstr "Tester la connexion à TWINT"
+
+msgid "Textes multilingues"
+msgstr "Textes multilingues"
+
+msgid "Texts displayed by WooCommerce"
+msgstr "Textes affichés par WooCommerce"
+
+msgid ""
+"The \"Refund\" button in WooCommerce automatically triggers the SOAP refund "
+"on TWINT. Mirrors the \"Refunded\" status when the admin flips the status "
+"manually."
+msgstr ""
+"Bouton « Rembourser » dans WooCommerce déclenche automatiquement le SOAP "
+"refund côté TWINT. Miroir du statut « Remboursée » si l'admin bascule le "
+"statut manuellement."
+
+msgid ""
+"The SOAP extension is not enabled on your server. The payment method TWINT "
+"will not work if SOAP is not enabled."
+msgstr ""
+"L'extension SOAP n'est pas activée sur votre serveur. Le moyen de paiement "
+"TWINT ne fonctionnera pas sans SOAP."
+
+msgid "The TWINT WooCommerce integration requires Pay4All Pro."
+msgstr "L'intégration WooCommerce de TWINT nécessite Pay4All Pro."
+
+msgid ""
+"The TWINT certificate for the website %1$s expired. Please renew the "
+"certificate from the TWINT settings in the WordPress backend or from the "
+"TWINT portal."
+msgstr ""
+"Le certificat TWINT pour le site %1$s a expiré. Veuillez renouveler le "
+"certificat depuis les réglages TWINT dans l'administration WordPress ou "
+"depuis le portail TWINT."
+
+msgid ""
+"The TWINT certificate for the website %1$s will expire in %2$s days. Please "
+"renew the certificate from the TWINT settings in the WordPress backend or "
+"from the TWINT portal."
+msgstr ""
+"Le certificat TWINT pour le site %1$s expirera dans %2$s jours. Veuillez "
+"renouveler le certificat depuis les réglages TWINT dans l'administration "
+"WordPress ou depuis le portail TWINT."
+
+msgid ""
+"The TWINT database update is in progress. The update is complete when this "
+"message disappears"
+msgstr ""
+"La mise à jour de la base de données TWINT est en cours. La mise à jour est "
+"terminée lorsque ce message disparaît"
+
+msgid ""
+"The TWINT payment for order %1$s was successful but not confirmed. Please "
+"confirm the payment in the order edit screen of the WP backend."
+msgstr ""
+"Le paiement TWINT pour la commande %1$s a abouti mais n'a pas été confirmé. "
+"Veuillez confirmer le paiement dans l'écran d'édition de la commande dans "
+"l'administration WP."
+
+msgid ""
+"The TWINT payment for order %1$s was successful but only a partial amount "
+"was approved. The WooCommerce order was not successful."
+msgstr ""
+"Le paiement TWINT pour la commande %1$s a été effectué avec succès, mais "
+"seul un montant partiel a été approuvé. La commande WooCommerce n’a pas été "
+"finalisée avec succès."
+
+msgid ""
+"The TWINT payment is still in progress. If you confirmed it in the app, your "
+"order will be updated automatically within a few minutes."
+msgstr ""
+"Le paiement TWINT est toujours en cours. Si vous l'avez confirmé dans "
+"l'application, votre commande sera mise à jour automatiquement dans quelques "
+"minutes."
+
+msgid ""
+"The TWINT service is not activated. You can activate the service in your "
+"account at %1$stwntdev.app%2$s."
+msgstr ""
+"Le service TWINT n'est pas activé. Vous pouvez activer le service dans votre "
+"compte sur %1$stwntdev.app%2$s."
+
+msgid ""
+"The UUID of your store can be found in the TWINT account by selecting your "
+"shop on the page <strong>STORES > [edit store button]</strong>. If the list "
+"of stores is empty you will first have to create a store."
+msgstr ""
+"L'UUID de votre boutique est disponible dans le compte TWINT en "
+"sélectionnant votre boutique sur la page <strong>STORES > [bouton "
+"d'édition]</strong>. Si la liste est vide, vous devez d'abord créer une "
+"boutique."
+
+msgid ""
+"The WooCommerce TWINT gateway is provided by the paid Pay4All Pro add-on."
+msgstr ""
+"La passerelle TWINT WooCommerce est fournie par le module payant Pay4All Pro."
+
+msgid ""
+"The automatic renewal of the TWINT certificate failed for the website %1$s."
+msgstr ""
+"Le renouvellement automatique du certificat TWINT a échoué pour le site %1$s."
+
+msgid "The certificate file (.p12)"
+msgstr "Le fichier du certificat (.p12)"
+
+msgid "The certificate password"
+msgstr "Le mot de passe du certificat"
+
+msgid ""
+"The connection to the API failed. Please check the API token and enter it "
+"again."
+msgstr ""
+"La connexion à l'API a échoué. Vérifiez le jeton API et saisissez-le à "
+"nouveau."
+
+msgid ""
+"The connection to the API failed. Please check the credentials and enter "
+"them again."
+msgstr ""
+"La connexion à l'API a échoué. Vérifiez les identifiants et saisissez-les à "
+"nouveau."
+
+msgid "The constant LOGGED_IN_KEY is missing."
+msgstr "La constante LOGGED_IN_KEY est manquante."
+
+msgid "The constant LOGGED_IN_SALT is missing."
+msgstr "La constante LOGGED_IN_SALT est manquante."
+
+msgid ""
+"The description of the payment method which will be visible at the checkout "
+"page."
+msgstr ""
+"La description du moyen de paiement qui sera visible sur la page de checkout."
+
+msgid "The following settings apply to the WooCommerce checkout."
+msgstr "Les réglages ci-dessous s'appliquent au checkout WooCommerce."
+
+msgid ""
+"The free Pay4All for TWINT plugin lets you accept TWINT payments inside %s. "
+"Pay4All Pro enables TWINT for WooCommerce."
+msgstr ""
+"Le plugin gratuit Pay4All TWINT permet d'accepter les paiements TWINT dans "
+"%s. Pay4All Pro active TWINT pour WooCommerce."
+
+msgid "The full amount has already been refunded."
+msgstr "Le montant total a déjà été remboursé."
+
+msgid "The full order amount has already been refunded."
+msgstr "Le montant total de la commande a déjà été remboursé."
+
+msgid "The license activation failed. Please check the logs."
+msgstr "L'activation de la licence a échoué. Consultez les journaux."
+
+msgid "The license check failed. Please check the logs."
+msgstr "La vérification de la licence a échoué. Consultez les journaux."
+
+msgid "The license deactivation failed. Please check the logs."
+msgstr "La désactivation de la licence a échoué. Consultez les journaux."
+
+msgid "The old certificates expires %1$s"
+msgstr "L'ancien certificat expire %1$s"
+
+msgid "The one you set when generating the certificate on the TWINT portal."
+msgstr ""
+"Celui que vous avez défini lors de la création du certificat sur le portail "
+"TWINT."
+
+msgid ""
+"The openssl extension is not active on your server. Either activate it or "
+"upload the converted certificate in txt format."
+msgstr ""
+"The openssl extension is not active on your server. Either activate it or "
+"upload the converted certificate in txt format."
+
+msgid ""
+"The paid %s add-on is required to enable the TWINT gateway at WooCommerce "
+"checkout."
+msgstr ""
+"Le module payant %s est requis pour activer la passerelle TWINT au checkout "
+"WooCommerce."
+
+msgid "The password does not match the certificate, or the file is corrupted."
+msgstr ""
+"Le mot de passe ne correspond pas au certificat, ou le fichier est corrompu."
+
+msgid ""
+"The password for the certificate which was set in the TWINT account when the "
+"certificate was created. This is not the password for the TWINT account. "
+"Please only use the following special characters in your password: ~!@#%^*_+-"
+"={}[]:,./<br>If you forgot the password for your certificate or if you used "
+"any special character which is not allowed, you can contact TWINT to create "
+"a new certificate: <a href=\"mailto:support@twint.ch\">support@twint.ch</a>"
+msgstr ""
+"Le mot de passe du certificat défini dans le compte TWINT lors de la "
+"création du certificat. Ce n'est pas le mot de passe du compte TWINT. "
+"Utilisez uniquement les caractères spéciaux suivants : ~!@#%^*_+-={}[]:,./"
+"<br>Si vous avez oublié le mot de passe ou utilisé un caractère non "
+"autorisé, contactez TWINT pour créer un nouveau certificat : <a "
+"href=\"mailto:support@twint.ch\">support@twint.ch</a>"
+
+msgid "The payment process takes place on your server."
+msgstr "Le processus de paiement a lieu sur votre serveur."
+
+msgid ""
+"The payment timed out. Please try again or choose a different payment method."
+msgstr ""
+"Le délai d’attente a été dépassé. Veuillez réessayer ou choisir un autre "
+"mode de paiement."
+
+msgid ""
+"The payment with TWINT was not confirmed, but may still have been "
+"successful. Please contact the website administrator if you don't receive a "
+"confirmation email for your order."
+msgstr ""
+"Le paiement avec TWINT n’a pas été confirmé, mais il se peut qu’il ait tout "
+"de même réussi. Veuillez contacter l’administrateur du site si vous ne "
+"recevez pas d’e-mail de confirmation pour votre commande."
+
+msgid ""
+"The performance of the payment process depends on the performance of your "
+"server."
+msgstr ""
+"Les performances du paiement dépendent des performances de votre serveur."
+
+msgid ""
+"The primary domain has changed: previously %1$s, currently %2$s. Click "
+"\"Check now\" or \"Add my domain\" to re-register it in Pay4All."
+msgstr ""
+"Le domaine principal a changé : précédemment %1$s, actuellement %2$s. "
+"Cliquez sur « Vérifier maintenant » ou « Ajouter mon domaine » pour le "
+"réenregistrer dans Pay4All."
+
+msgid ""
+"The refund is sent to TWINT. Leave the field empty to refund the remaining "
+"amount (%1$s %2$s), or enter a smaller amount."
+msgstr ""
+"Le remboursement est envoyé à TWINT. Laissez le champ vide pour rembourser "
+"le reste (%1$s %2$s) ou saisissez un montant plus petit."
+
+msgid ""
+"The saved API token could not be decrypted. Please save the API token again. "
+"Error message: %1$s"
+msgstr ""
+"Le jeton API enregistré n'a pas pu être déchiffré. Enregistrez à nouveau le "
+"jeton API. Message d'erreur : %1$s"
+
+msgid "The server could not read the uploaded file."
+msgstr "Le serveur n'a pas pu lire le fichier téléversé."
+
+msgid ""
+"The setup for the TWINT plugin is complete. You can now activate the payment "
+"method on the WooCommerce checkout and make a test payment."
+msgstr ""
+"La configuration du plugin TWINT est terminée. Vous pouvez maintenant "
+"activer le moyen de paiement sur le checkout WooCommerce et effectuer un "
+"paiement de test."
+
+msgid "The shop UID"
+msgstr "L'UID du magasin"
+
+msgid "The simplest way to build an order form with built-in TWINT payment."
+msgstr ""
+"Le système le plus simple pour créer un bulletin de commande avec paiement "
+"TWINT intégré."
+
+msgid "The title of the payment method shown in the fronted."
+msgstr "Le titre du moyen de paiement affiché sur le front."
+
+msgid ""
+"There was a problem in the request. Please try again or choose a different "
+"payment method."
+msgstr ""
+"Un problème est survenu dans la requête. Veuillez réessayer ou choisir un "
+"autre moyen de paiement."
+
+msgid ""
+"There was a problem with in the request. Please check the order status or "
+"contact the shop administrator."
+msgstr ""
+"Un problème est survenu dans la requête. Veuillez vérifier le statut de la "
+"commande ou contacter l'administrateur de la boutique."
+
+msgid ""
+"There was a problem with the payment. Please try again or choose a different "
+"payment method."
+msgstr ""
+"Un problème est survenu lors du paiement. Veuillez réessayer ou choisir un "
+"autre moyen de paiement."
+
+msgid ""
+"These statuses are applied to WooCommerce orders only when the paid %s add-"
+"on is active."
+msgstr ""
+"Ces statuts ne sont appliqués aux commandes WooCommerce que lorsque le "
+"module payant %s est actif."
+
+msgid "This order has been fully refunded."
+msgstr "Cette commande a été intégralement remboursée."
+
+msgid ""
+"This wizard walks you through activating TWINT on your shop step by step. To "
+"complete the setup, you first need a TWINT merchant account with a shop "
+"created in it."
+msgstr ""
+"Cet assistant vous guide pas-à-pas pour activer TWINT sur votre boutique. "
+"Pour pouvoir terminer la configuration, vous devez d'abord disposer d'un "
+"compte marchand TWINT et y avoir créé une boutique."
+
+msgid "Timeout connexion SOAP (s)"
+msgstr "Timeout connexion SOAP (s)"
+
+msgid "Title:"
+msgstr "Titre :"
+
+msgid "Titre"
+msgstr "Titre"
+
+msgid "To prepare"
+msgstr "À préparer"
+
+msgid "Total refunded"
+msgstr "Total remboursé"
+
+msgid "Toutes devises"
+msgstr "Toutes devises"
+
+msgid "Transaction ID or order ID missing"
+msgstr "ID de transaction ou ID de commande manquant"
+
+msgid "Transaction TWINT :"
+msgstr "Transaction TWINT :"
+
+msgid "Transaction cancelled by the customer."
+msgstr "Transaction annulée par le client."
+
+msgid "Transaction could not be cancelled."
+msgstr "La transaction n'a pas pu être annulée."
+
+msgid "Transaction could not be captured."
+msgstr "La transaction n'a pas pu être capturée."
+
+msgid "Transaction unsuccessful. Status: %1$s"
+msgstr "Transaction échouée. Statut : %1$s"
+
+msgid "Translations saved and TWINT enabled at checkout."
+msgstr "Traductions enregistrées et TWINT activé sur le checkout."
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Unable to access the uploaded file."
+msgstr "Impossible d'accéder au fichier téléversé."
+
+msgid "Unable to extract export certificate"
+msgstr "Impossible d'extraire le certificat d'export"
+
+msgid "Unable to extract private key."
+msgstr "Impossible d'extraire la clé privée."
+
+msgid ""
+"Unable to initialize the TWINT SOAP client. Check the certificate and "
+"password."
+msgstr ""
+"Impossible d'initialiser le client TWINT (SOAP). Vérifiez le certificat et "
+"le mot de passe."
+
+msgid ""
+"Unable to initialize the TWINT client. Check the certificate and its "
+"password."
+msgstr ""
+"Impossible d'initialiser le client TWINT. Vérifiez le certificat et son mot "
+"de passe."
+
+msgid "Unable to start the TWINT payment."
+msgstr "Impossible d'initier le paiement TWINT."
+
+msgid "Unique identifier tied to your TWINT shop."
+msgstr "Identifiant unique associé à votre boutique TWINT."
+
+msgid ""
+"Unsupported certificate format (\"%s\"). Use a .p12, .pfx, .pem or .txt file."
+msgstr ""
+"Format de certificat non supporté (« %s »). Utilisez un "
+"fichier .p12, .pfx, .pem ou .txt."
+
+msgid "Update now"
+msgstr "Mettre à jour maintenant"
+
+msgid "Update the payment method for all my subscriptions."
+msgstr "Mettre à jour le mode de paiement pour tous mes abonnements."
+
+msgid "Upload"
+msgstr "Téléverser"
+
+msgid "Upload file"
+msgstr "Téléverser un fichier"
+
+msgid ""
+"Upload the certificate you downloaded from your TWINT account in p12 format "
+"to automatically convert it.<br><br>If automatic conversion fails you will "
+"have to manually convert the certificate to PEM format and either rename it "
+"twint.txt and use the upload button or directly upload the renamed file "
+"twint.pem to the directory wp-content/uploads/t4a_twint.<br><br>Read the "
+"%1$s documentation %2$s for more information."
+msgstr ""
+"Upload the certificate you downloaded from your TWINT account in p12 format "
+"to automatically convert it.<br><br>If automatic conversion fails you will "
+"have to manually convert the certificate to PEM format and either rename it "
+"twint.txt and use the upload button or directly upload the renamed file "
+"twint.pem to the directory wp-content/uploads/t4a_twint.<br><br>Read the "
+"%1$s documentation %2$s for more information."
+
+msgid "Use existing certificate file"
+msgstr "Utiliser le fichier de certificat existant"
+
+msgid ""
+"Use the certificate you downloaded from your TWINT account. The password "
+"below will be used to unlock it."
+msgstr ""
+"Utilisez le certificat que vous avez téléchargé depuis votre compte TWINT. "
+"Le mot de passe ci-dessous sera utilisé pour le déverrouiller."
+
+msgid "Webhooks TWINT"
+msgstr "Webhooks TWINT"
+
+msgid "What you will need to provide"
+msgstr "Ce que vous allez avoir besoin de fournir"
+
+msgid ""
+"Where to send notifications when TWINT fails. Defaults to the site "
+"administrator's email."
+msgstr ""
+"Adresse à laquelle envoyer les notifications en cas d'échec côté TWINT. Par "
+"défaut, l'adresse de l'administrateur du site."
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "WooCommerce order status"
+msgstr "Statut des commandes WooCommerce"
+
+msgid "WooCommerce order status after TWINT payment"
+msgstr "Statut des commandes WooCommerce après paiement TWINT"
+
+msgid ""
+"WordPress Multisite n'est pas pris en charge pour la gestion des licences en "
+"V1. Activez le plugin par site."
+msgstr ""
+"WordPress Multisite n'est pas pris en charge pour la gestion des licences en "
+"V1. Activez le plugin par site."
+
+msgid ""
+"Wrong Store UUID format. UUID must be of the form xxxxxxxx-xxxx-4xxx-yxxx-"
+"xxxxxxxxxxxx"
+msgstr ""
+"Format UUID de magasin incorrect. UUID doit être au format xxxxxxxx-"
+"xxxx-4xxx-yxxx-xxxxxxxxxxxx"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid ""
+"You can create API tokens in your account at %1$spay4all.net%2$s on the page "
+"<strong>Settings > API settings</strong>."
+msgstr ""
+"Vous pouvez créer des jetons API dans votre compte sur %1$spay4all.net%2$s "
+"sur la page <strong>Réglages > Réglages API</strong>."
+
+msgid ""
+"You can generate the API webhook key in your account at %1$spay4all.net%2$s "
+"on the page <strong>Settings > API settings</strong>."
+msgstr ""
+"You can generate the API webhook key in your account at %1$spay4all.net%2$s "
+"on the page <strong>Settings > API settings</strong>."
+
+msgid "You do not have permission to access this page."
+msgstr "Vous n'avez pas la permission d'accéder à cette page."
+
+msgid "You do not have permission."
+msgstr "Vous n'avez pas la permission."
+
+msgid "You will be redirected to the payment page of TWINT."
+msgstr "Vous serez redirigé vers la page de paiement TWINT."
+
+msgid ""
+"Your shop logo as an 800 x 400 px PNG. It is shown to customers during TWINT "
+"payment, but you can add it later from the portal."
+msgstr ""
+"Le logo de votre boutique au format PNG en 800 × 400 px. Il sera affiché aux "
+"clients lors du paiement TWINT, mais vous pouvez l'ajouter plus tard depuis "
+"le portail."
+
+msgid "e.g. damaged item, customer cancellation..."
+msgstr "ex : article endommagé, annulation client…"
+
+msgid "erreur inconnue"
+msgstr "erreur inconnue"
+
+msgid "in %d days"
+msgstr "dans %d jours"
+
+msgid "missing"
+msgstr "manquant"
+
+msgid "reste"
+msgstr "reste"
+
+msgid "reste %1$s sur %2$s"
+msgstr "reste %1$s sur %2$s"
+
+msgid "unknown"
+msgstr "inconnu"
+
+msgid "Échec du remboursement TWINT (exception) : %s"
+msgstr "Échec du remboursement TWINT (exception) : %s"
+
+msgid "← Previous"
+msgstr "← Précédent"
+
+msgid "← Previous step"
+msgstr "← Étape précédente"

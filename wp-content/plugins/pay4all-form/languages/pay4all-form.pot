@@ -1,0 +1,4172 @@
+# Translation template for pay4all-form.
+# Copyright (C) 2026 Pay4All
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pay4All Form\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: pay4all-form/tools/build-po-mo.php\n"
+
+#: src/Admin/AddOns/Page.php:119
+msgid "This feature is part of Pay4All Shop Pro."
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:129
+#: src/Admin/Menu.php:290
+#: src/Admin/Menu.php:291
+#: templates/admin/settings.php:253
+#: templates/admin/settings.php:1898
+msgid "Upgrade to PRO"
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:133
+msgid "Pay4All Shop Pro is distributed from pay4all.net with a one-month free trial. No licence key required until the trial ends."
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:28
+#: src/Admin/AddOns/Page.php:44
+#: src/Admin/AddOns/Page.php:56
+#: src/Admin/AddOns/Page.php:69
+#: src/Admin/AddOns/Page.php:82
+msgid "Permission denied."
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:59
+msgid "Product categories"
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:60
+msgid "Group your products by category and set order rules: minimum, maximum, by multiple (case of 6), minimum + multiple, exact quantity. Each category has a multilingual label and a display order adjustable via drag-and-drop. Ideal for wine, cheese or take-away food sales."
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:72
+msgid "Product brands"
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:73
+msgid "A second \"Brands\" taxonomy (grape varieties, estates, producers…) with the same quantity rules as categories. Labels are multilingual (FR, DE, IT, EN) and display order is adjustable via drag-and-drop."
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:85
+#: templates/admin/go-pro.php:59
+msgid "Abandoned cart recovery"
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:86
+msgid "Automatic capture as soon as the customer enters their e-mail. A reminder e-mail is sent after a configurable delay with a link that pre-fills the entire form. Dedicated admin page with filters (pending / reminded / recovered / converted), totals and delete action. Automatic purge of carts older than 90 days (GDPR)."
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:98
+#: templates/admin/go-pro.php:54
+msgid "Tickets and QR codes"
+msgstr ""
+
+#: src/Admin/AddOns/Page.php:99
+msgid "A \"Ticket\" product type that generates a unique QR code per seat. Sent in the confirmation e-mail, public validation page, scan screen for event entry access control. Search by name / e-mail / city and CSV export from the Tickets page."
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:104
+msgid "Order CSV and XLS export is reserved for %s."
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:105
+#: src/Admin/Products/PortManager.php:209
+#: src/Admin/Products/PortManager.php:239
+msgid "Pay4All Pro"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:115
+msgid "Download CSV"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:117
+msgid "Download XLS"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:131
+msgid "Order CSV export is reserved for Pay4All Pro."
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:160
+msgid "Order XLS export is reserved for Pay4All Pro."
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:167
+#: src/Admin/Forms/Builder.php:943
+#: src/Admin/Settings/Page.php:126
+#: src/PostTypes.php:93
+msgid "Orders"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:44
+msgid "Order export"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:50
+msgid "Filters"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:52
+#: templates/admin/settings.php:741
+msgid "From"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:54
+msgid "To"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:56
+#: src/Admin/Orders/ListTable.php:96
+#: src/PostTypes.php:36
+#: templates/admin/settings.php:1928
+msgid "Form"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:59
+#: src/Admin/Csv/Exporter.php:68
+#: src/Admin/Csv/Exporter.php:77
+msgid "All"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:65
+#: src/Admin/Orders/Detail.php:364
+msgid "Order status"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:74
+#: src/Admin/Orders/Detail.php:223
+#: src/Admin/Orders/Detail.php:372
+#: templates/emails/admin-new-order.php:58
+#: templates/pdf/invoice.php:295
+msgid "Payment status"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:87
+#: templates/emails/customer-new-order.php:133
+msgid "Download"
+msgstr ""
+
+#: src/Admin/Csv/Exporter.php:99
+msgid "Choose the export format. Both buttons apply the filters defined above."
+msgstr ""
+
+#: src/Admin/Dashboard/Page.php:34
+#: src/Admin/Help/Page.php:14
+#: src/Admin/Settings/Page.php:27
+#: src/Admin/Settings/Page.php:68
+#: src/Admin/Settings/Page.php:117
+msgid "You do not have permission."
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:101
+msgid "Test email sending"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:107
+#: src/PostTypes.php:57
+msgid "Add a product"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:113
+msgid "Set up delivery"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:119
+msgid "Create an order form"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:151
+msgid "Edit the terms and conditions of sale"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:71
+msgid "Set the shop name"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:77
+msgid "Define languages used"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:83
+msgid "Configure VAT"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:89
+msgid "Set up order numbering"
+msgstr ""
+
+#: src/Admin/Dashboard/TodoState.php:95
+msgid "Configure delivery hours and locations"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:115
+msgid "Open the Pay4All SHOP dashboard →"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:30
+#: src/Admin/Menu.php:136
+#: src/Admin/Menu.php:137
+msgid "Pay4All SHOP"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:47
+#: templates/admin/dashboard.php:29
+msgid "Orders this month"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:53
+#: templates/admin/dashboard.php:34
+msgid "Orders this year"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:59
+#: templates/admin/dashboard.php:39
+msgid "Total orders"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:68
+#: templates/admin/dashboard.php:44
+msgid "New to process"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:70
+#: templates/admin/dashboard.php:46
+msgid "Status \"New\""
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:74
+#: src/Admin/Orders/Statuses.php:77
+#: templates/admin/dashboard.php:49
+msgid "Processing"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:76
+#: templates/admin/dashboard.php:51
+msgid "Orders in progress"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:80
+#: templates/admin/dashboard.php:54
+msgid "Active products"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:82
+#: src/Admin/Dashboard/WpDashboardWidget.php:88
+#: templates/admin/dashboard.php:56
+msgid "Published"
+msgstr ""
+
+#: src/Admin/Dashboard/WpDashboardWidget.php:86
+#: templates/admin/dashboard.php:59
+msgid "Published forms"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:108
+msgid "Description (shown under the method name)"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:116
+msgid "Pickup address"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:124
+msgid "Instructions"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:129
+msgid "Shown to the customer after ordering."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:140
+#: src/Admin/Delivery/MetaBoxes.php:657
+#: src/Admin/Forms/Builder.php:169
+msgid "Type"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:143
+msgid "Pick up at an address"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:144
+msgid "Free delivery"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:145
+msgid "Free delivery over an amount"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:146
+msgid "Flat-rate shipping"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:147
+#: src/Admin/Forms/Builder.php:352
+msgid "No delivery"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:152
+#: src/Admin/Delivery/MetaBoxes.php:658
+#: src/Admin/Products/MetaBoxes.php:334
+#: src/Admin/Products/MetaBoxes.php:778
+#: src/Admin/Products/MetaBoxes.php:1105
+msgid "Price"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:156
+msgid "Free from"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:177
+msgid "Delivery at certain hours"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:185
+msgid "Enable date / time picker"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:188
+msgid "When the customer picks this mode, they must choose a valid date and time within the schedule configured in Settings > Delivery hours."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:193
+msgid "Edit these settings from Settings > Delivery hours and locations"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:198
+msgid "Hours"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:214
+#: templates/admin/settings.php:656
+msgid "Closed"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:224
+msgid "Customer slots every %d minutes"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:229
+#: templates/admin/settings.php:735
+msgid "Holidays and vacations"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:231
+#: templates/shortcode.php:395
+msgid "None"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:24
+#: src/Admin/Delivery/MetaBoxes.php:137
+msgid "Delivery method settings"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:243
+msgid "Delivery to certain places"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:251
+msgid "Restrict this mode to certain postal codes"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:254
+msgid "This mode will only be visible on the form if the customer's postal code is in the list below. Empty list = no restriction (visible everywhere)."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:257
+msgid "To detect the customer's postal code, please use a field of type « Postal code / ZIP » in your order form."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:261
+msgid "Allowed postal codes"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:269
+msgid "Separate postal codes with commas, semicolons, spaces or line breaks. The « * » character stands for any single digit: « 20** » covers 2000-2099."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:284
+#: src/Admin/Settings/Page.php:125
+#: templates/admin/settings.php:365
+msgid "VAT"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:292
+msgid "Apply VAT on the delivery price"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:298
+#: src/Admin/Products/MetaBoxes.php:364
+#: src/Admin/Products/MetaBoxes.php:798
+#: src/Admin/Products/MetaBoxes.php:1138
+#: src/Frontend/Assets.php:477
+msgid "incl. VAT %s%%"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:303
+#: src/Admin/Products/MetaBoxes.php:369
+#: src/Admin/Products/MetaBoxes.php:803
+#: src/Admin/Products/MetaBoxes.php:1143
+msgid "Empty = default rate"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:354
+msgid "Accepted payment methods"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:356
+msgid "Check the payment methods offered to the customer when they choose this delivery method."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:379
+msgid "No payment methods available. Check your settings."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:424
+#: src/Admin/Orders/ListTable.php:182
+msgid "TWINT"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:425
+msgid "Activate your TWINT account"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:434
+msgid "Credit card"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:435
+msgid "Activate your Stripe account"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:446
+msgid "Install the free extensions from %s to enable automated payments."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:447
+#: src/Admin/Menu.php:279
+#: src/Admin/Menu.php:280
+msgid "Add-ons"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:456
+msgid "Drag each row to choose the display order at checkout."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:49
+#: src/Admin/Forms/Builder.php:137
+#: src/Admin/Forms/Builder.php:407
+#: src/Admin/Products/MetaBoxes.php:90
+#: src/Admin/Products/MetaBoxes.php:527
+msgid "French"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:50
+#: src/Admin/Forms/Builder.php:138
+#: src/Admin/Forms/Builder.php:408
+#: src/Admin/Products/MetaBoxes.php:91
+#: src/Admin/Products/MetaBoxes.php:528
+msgid "German"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:51
+#: src/Admin/Forms/Builder.php:139
+#: src/Admin/Forms/Builder.php:409
+#: src/Admin/Products/MetaBoxes.php:92
+#: src/Admin/Products/MetaBoxes.php:529
+msgid "Italian"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:52
+#: src/Admin/Forms/Builder.php:140
+#: src/Admin/Forms/Builder.php:410
+#: src/Admin/Products/MetaBoxes.php:93
+#: src/Admin/Products/MetaBoxes.php:530
+msgid "English"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:668
+#: src/Admin/Forms/Builder.php:348
+msgid "Pickup"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:669
+#: src/Admin/Forms/Builder.php:349
+msgid "Free"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:670
+msgid "Free over amount"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:671
+msgid "Flat-rate"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:672
+msgid "Unavailable"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:75
+msgid "Title & description (per language)"
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:77
+msgid "Enter the name and description shown to the customer for each enabled language. The version in the site's active language is selected automatically (WPML / Polylang compatible)."
+msgstr ""
+
+#: src/Admin/Delivery/MetaBoxes.php:98
+msgid "Delivery method name (shown to customer)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1000
+msgid "Long text"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1001
+#: src/Admin/Orders/Detail.php:346
+#: templates/admin/settings.php:1359
+msgid "Email"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1002
+#: src/Admin/Orders/Detail.php:347
+#: templates/admin/settings.php:127
+msgid "Phone"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1003
+msgid "Number"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1007
+msgid "Postal code / ZIP"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1008
+#: src/Admin/Orders/ListTable.php:100
+#: templates/pdf/invoice.php:186
+msgid "Date"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1009
+#: src/Admin/Products/MetaBoxes.php:1018
+msgid "Dropdown list"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1010
+msgid "Radio buttons"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1011
+msgid "Single checkbox"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1012
+msgid "Multiple checkboxes"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1013
+msgid "Hidden field"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1014
+msgid "HTML block"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:1015
+msgid "Divider"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:157
+msgid "Add a field"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:158
+#: templates/admin/settings.php:382
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:159
+#: templates/admin/settings.php:845
+#: templates/admin/settings.php:946
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:160
+msgid "Required"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:161
+#: templates/admin/settings.php:542
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:162
+msgid "Width (desktop) — 100% on mobile"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:163
+#: src/Admin/Products/MetaBoxes.php:185
+#: src/Admin/Products/MetaBoxes.php:276
+#: src/Admin/Products/MetaBoxes.php:978
+#: src/Admin/Products/MetaBoxes.php:1090
+msgid "Label"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:164
+msgid "Placeholder"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:165
+msgid "Help text"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:166
+msgid "Options (one per line)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:167
+msgid "HTML"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:168
+msgid "Delete this field?"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:170
+msgid "Identifier"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:171
+msgid "No fields. Drag and drop or click Add a field."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:172
+msgid "Drag the handle to reorder."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:173
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:174
+msgid "Save"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:175
+msgid "Translate to:"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:176
+msgid "Default text (untranslated):"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:177
+msgid "not translated"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:183
+#: src/Admin/Forms/Builder.php:941
+msgid "Shortcode"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:186
+msgid "Field builder (drag and drop)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:189
+msgid "Displayed products"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:192
+msgid "Delivery methods"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:195
+#: templates/admin/settings.php:1074
+msgid "Payment methods"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:200
+#: src/Admin/Forms/Builder.php:433
+msgid "Minimum order amount"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:203
+msgid "Product display"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:209
+msgid "Save the form to get the shortcode."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:214
+msgid "Copy this shortcode into a page or post:"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:219
+msgid "Click to copy"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:221
+#: src/Admin/Forms/Builder.php:957
+msgid "Copied!"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:226
+msgid "Watch the video tutorial"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:244
+msgid "JavaScript is required to use the builder."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:263
+msgid "Pick the products to display in this form. Drag to reorder and insert section titles to group products."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:292
+#: src/Admin/Forms/Builder.php:314
+msgid "Section title"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:303
+msgid "Add a product…"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:315
+msgid "+ Add section title"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:321
+msgid "Create a new product ↗"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:350
+msgid "Free over an amount"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:351
+msgid "Flat rate"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:355
+msgid "Check the methods to offer and drag-drop to change their display order."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:358
+msgid "No delivery method has been configured yet."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:367
+#: src/Admin/Forms/Builder.php:772
+msgid "Drag to reorder"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:388
+msgid "Create a new delivery method ↗"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:421
+#: src/Admin/Settings/Schema.php:498
+msgid "Minimum order: %s."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:429
+msgid "Reject any order whose product subtotal (before delivery) is below this amount. Leave at 0 to disable the check."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:440
+msgid "Expressed in the configured currency. E.g. 20 for 20 CHF."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:445
+msgid "Customer-facing message per language"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:449
+msgid "Message shown when the order does not reach the minimum amount. Use %s where the amount should appear. An empty field shows an automatic message."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:483
+#: src/Admin/Forms/Builder.php:484
+#: src/Admin/Forms/Builder.php:545
+#: src/Admin/Forms/Builder.php:603
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:483
+#: src/Admin/Forms/Builder.php:484
+#: src/Admin/Forms/Builder.php:546
+#: src/Admin/Forms/Builder.php:604
+msgid "No"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:485
+#: src/Admin/Forms/Builder.php:498
+msgid "Grid"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:485
+#: src/Admin/Forms/Builder.php:497
+msgid "List"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:487
+msgid "Display settings specific to this form. \"Default\" uses the global value (Settings › Display)."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:490
+msgid "Layout"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:495
+#: src/Admin/Forms/Builder.php:543
+#: src/Admin/Forms/Builder.php:601
+msgid "Default (%s)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:511
+msgid "Number of columns (grid)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:519
+msgid "Column count for the product grid on tablets and desktops. On smartphones a single column is always shown regardless of the pick."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:538
+msgid "Show photos"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:561
+#: src/Admin/Forms/Builder.php:572
+msgid "Default (%d px)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:562
+msgid "width in pixels"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:563
+msgid "height in pixels"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:567
+msgid "Photo size:"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:577
+msgid "Small (60 px)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:578
+msgid "Medium (120 px)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:579
+msgid "Large (200 px)"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:580
+msgid "Custom…"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:591
+msgid "Custom size in pixels"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:596
+msgid "Show descriptions"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:609
+msgid "Step bar"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:613
+msgid "Display numbered tabs (Products, Contact details, Delivery, Payment, Confirmation) at the top of the form."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:633
+msgid "Product filters"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:641
+msgid "Show, below the step bar, a filter bar letting the customer narrow products by category / subcategory, brand / sub-brand, and sort by ascending or descending price."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:647
+msgid "Show the number of products per category / brand next to each filter option."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:655
+msgid "This filter widget is part of %s."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:710
+msgid "Publish"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:711
+msgid "Update"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:738
+msgid "Payment methods offered to the customer are now defined per delivery method."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:743
+msgid "Edit each delivery method to check the accepted payments (section \"Accepted payment methods\"). %s"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:744
+msgid "Open the deliveries list →"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:752
+msgid "If no delivery method is selected, choose the payment methods."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:755
+msgid "No payment method is currently active. Activate at least one in Settings > Payments."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:942
+#: src/Admin/Menu.php:174
+#: src/Admin/Menu.php:175
+#: src/Admin/Products/PortManager.php:116
+#: src/PostTypes.php:55
+msgid "Products"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:956
+msgid "Cliquez pour copier le shortcode"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:961
+msgid "Tutorial"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php:999
+msgid "Short text"
+msgstr ""
+
+#: src/Admin/Menu.php:127
+#: src/Admin/Menu.php:164
+#: src/Admin/Menu.php:165
+#: templates/admin/settings.php:17
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Menu.php:154
+#: src/Admin/Menu.php:155
+#: templates/admin/dashboard.php:23
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/Menu.php:186
+#: src/Admin/Menu.php:187
+msgid "Categories"
+msgstr ""
+
+#: src/Admin/Menu.php:196
+#: src/Admin/Menu.php:197
+msgid "Brands"
+msgstr ""
+
+#: src/Admin/Menu.php:206
+#: src/Admin/Menu.php:207
+#: src/Admin/Orders/Detail.php:317
+#: src/Frontend/Assets.php:472
+#: src/PostTypes.php:75
+msgid "Delivery"
+msgstr ""
+
+#: src/Admin/Menu.php:215
+#: src/Admin/Menu.php:216
+#: src/PostTypes.php:35
+msgid "Order forms"
+msgstr ""
+
+#: src/Admin/Menu.php:231
+#: src/Admin/Menu.php:232
+#: src/Admin/Settings/Page.php:134
+msgid "Abandoned cart"
+msgstr ""
+
+#: src/Admin/Menu.php:242
+#: src/Admin/Menu.php:243
+msgid "Tickets"
+msgstr ""
+
+#: src/Admin/Menu.php:257
+#: src/Admin/Menu.php:258
+msgid "CSV export"
+msgstr ""
+
+#: src/Admin/Menu.php:267
+#: src/Admin/Menu.php:268
+#: templates/admin/help.php:20
+msgid "Help"
+msgstr ""
+
+#: src/Admin/Notices/ProPromotion.php:36
+msgid "Pay4All Shop is activated."
+msgstr ""
+
+#: src/Admin/Notices/ProPromotion.php:37
+msgid "Create your first order form in a few minutes."
+msgstr ""
+
+#: src/Admin/Notices/ProPromotion.php:39
+msgid "Get started"
+msgstr ""
+
+#: src/Admin/Notices/ProPromotion.php:64
+msgid "Enable automated TWINT payments."
+msgstr ""
+
+#: src/Admin/Notices/ProPromotion.php:65
+msgid "Pay4All for TWINT automatically confirms every TWINT payment and updates the order status."
+msgstr ""
+
+#: src/Admin/Notices/ProPromotion.php:66
+#: src/Admin/Notices/StripePromotion.php:47
+#: templates/admin/help.php:81
+msgid "View add-ons"
+msgstr ""
+
+#: src/Admin/Notices/StripePromotion.php:45
+msgid "Accept credit cards."
+msgstr ""
+
+#: src/Admin/Notices/StripePromotion.php:46
+msgid "Pay4All Stripe exposes a secure gateway (Visa, Mastercard, Amex, Apple Pay, Google Pay…) directly on your forms."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:112
+msgid "Renvoyer l'e-mail de commande"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:115
+msgid "Resends the same content as the email sent at creation (with download links / ticket QR codes if applicable)."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:135
+msgid "Email resent to the customer."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:137
+msgid "Sending failed - check the SMTP configuration in the server logs."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:152
+msgid "Invalid request."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:156
+msgid "Commande introuvable."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:181
+msgid "Order %s"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:186
+#: src/Admin/Orders/ListTable.php:95
+#: templates/emails/admin-new-order.php:15
+msgid "Customer"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:200
+msgid "Delivery & Payment"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:202
+#: templates/shortcode.php:825
+msgid "Delivery method"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:216
+#: src/Frontend/Assets.php:512
+#: templates/emails/admin-new-order.php:67
+#: templates/emails/customer-new-order.php:69
+#: templates/shortcode.php:879
+msgid "Delivery date"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:218
+#: src/Frontend/Assets.php:513
+#: templates/emails/admin-new-order.php:70
+#: templates/emails/customer-new-order.php:72
+#: templates/shortcode.php:918
+msgid "Delivery time"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:221
+msgid "Delivery fee"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:222
+#: templates/emails/admin-new-order.php:57
+#: templates/emails/customer-new-order.php:51
+#: templates/pdf/invoice.php:289
+#: templates/shortcode.php:941
+msgid "Payment method"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:242
+msgid "Ordered products"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:246
+#: src/PostTypes.php:56
+#: templates/emails/admin-new-order.php:29
+#: templates/emails/customer-new-order.php:18
+msgid "Product"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:247
+#: templates/emails/admin-new-order.php:30
+#: templates/emails/customer-new-order.php:19
+#: templates/pdf/invoice.php:194
+msgid "Qty"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:248
+#: templates/pdf/invoice.php:197
+msgid "Unit price"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:249
+#: src/Admin/Orders/Detail.php:319
+#: src/Admin/Orders/ListTable.php:97
+#: src/Frontend/Assets.php:473
+#: templates/emails/admin-new-order.php:32
+msgid "Total"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:315
+#: src/Frontend/Assets.php:471
+#: templates/emails/admin-new-order.php:50
+#: templates/emails/customer-new-order.php:43
+#: templates/pdf/invoice.php:257
+msgid "Subtotal"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:344
+#: src/Services/Mailer.php:338
+#: templates/admin/settings.php:1975
+msgid "First name"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:345
+#: src/Services/Mailer.php:339
+msgid "Last name"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:348
+msgid "Company"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:349
+#: templates/admin/settings.php:131
+msgid "Address"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:350
+msgid "ZIP"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:351
+#: src/Services/Mailer.php:344
+msgid "City"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:352
+msgid "Country"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:353
+msgid "Comment"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:389
+msgid "No notes."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:398
+msgid "Customer visible"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:400
+msgid "Internal note"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:419
+msgid "Add a note…"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:423
+msgid "Visible to customer (sent by email)"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:428
+msgid "Add note"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:70
+#: src/Admin/Orders/ListTable.php:99
+msgid "Status"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:73
+msgid "E-mail client"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:76
+msgid "Notes"
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:85
+msgid "Aucune adresse e-mail valide sur cette commande."
+msgstr ""
+
+#: src/Admin/Orders/Detail.php:90
+msgid "Destinataire : %s"
+msgstr ""
+
+#: src/Admin/Orders/ListTable.php:179
+#: src/Admin/Orders/ListTable.php:180
+msgid "On delivery"
+msgstr ""
+
+#: src/Admin/Orders/ListTable.php:181
+#: src/Integrations/Pro.php:67
+#: templates/admin/settings.php:1065
+msgid "Bank transfer"
+msgstr ""
+
+#: src/Admin/Orders/ListTable.php:183
+msgid "STRIPE"
+msgstr ""
+
+#: src/Admin/Orders/ListTable.php:214
+msgid "All forms"
+msgstr ""
+
+#: src/Admin/Orders/ListTable.php:76
+msgid "Export"
+msgstr ""
+
+#: src/Admin/Orders/ListTable.php:94
+msgid "Order number"
+msgstr ""
+
+#: src/Admin/Orders/ListTable.php:98
+#: templates/admin/settings.php:1972
+#: templates/shortcode.php:166
+msgid "Payment"
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:105
+msgid "Document inconnu."
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:108
+msgid "Download link expired."
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:114
+msgid "Invoice generation is not enabled."
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:117
+msgid "Delivery note generation is not enabled."
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:126
+msgid "Unable to generate the PDF."
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:34
+#: templates/admin/settings.php:1506
+msgid "PDF documents"
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:56
+#: templates/admin/settings.php:1499
+msgid "Upgrade to Pay4All Shop Pro"
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:70
+msgid "Download invoice"
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:76
+msgid "Download delivery note"
+msgstr ""
+
+#: src/Admin/Orders/PdfDownload.php:99
+msgid "Unauthorized access."
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:130
+msgid "Unpaid"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:131
+#: src/Services/Mailer.php:356
+msgid "Pending"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:132
+msgid "Paid"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:133
+msgid "Partially refunded"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:134
+msgid "Failed"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:135
+msgid "Refunded"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:49
+msgid "New <span class=\"count\">(%s)</span>"
+msgid_plural "New <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Orders/Statuses.php:51
+msgid "Processing <span class=\"count\">(%s)</span>"
+msgid_plural "Processing <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Orders/Statuses.php:53
+msgid "Awaiting pickup <span class=\"count\">(%s)</span>"
+msgid_plural "Awaiting pickup <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Orders/Statuses.php:55
+msgid "Shipped <span class=\"count\">(%s)</span>"
+msgid_plural "Shipped <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Orders/Statuses.php:57
+msgid "Completed <span class=\"count\">(%s)</span>"
+msgid_plural "Completed <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Orders/Statuses.php:59
+msgid "Cancelled <span class=\"count\">(%s)</span>"
+msgid_plural "Cancelled <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Orders/Statuses.php:76
+msgid "New"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:78
+msgid "Awaiting pickup"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:79
+msgid "Shipped"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:80
+msgid "Completed"
+msgstr ""
+
+#: src/Admin/Orders/Statuses.php:81
+#: src/Admin/Orders/Statuses.php:136
+msgid "Cancelled"
+msgstr ""
+
+#: src/Admin/PostStates.php:29
+#: templates/admin/settings.php:194
+msgid "Page \"Terms and Conditions of Sale\""
+msgstr ""
+
+#: src/Admin/Products/LinkPicker.php:146
+msgid "Media"
+msgstr ""
+
+#: src/Admin/Products/LinkPicker.php:45
+msgid "Search a page, post, product or media…"
+msgstr ""
+
+#: src/Admin/Products/LinkPicker.php:46
+msgid "Searching…"
+msgstr ""
+
+#: src/Admin/Products/LinkPicker.php:47
+msgid "No results."
+msgstr ""
+
+#: src/Admin/Products/LinkPicker.php:48
+#: src/Admin/Products/MetaBoxes.php:624
+msgid "Search for a link"
+msgstr ""
+
+#: src/Admin/Products/LinkPicker.php:49
+#: src/Admin/ShortcodeVideoTutorial.php:68
+msgid "Close"
+msgstr ""
+
+#: src/Admin/Products/LinkPicker.php:50
+msgid "Error, please try again."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:100
+msgid "Group your options (e.g. « Gift wrapping », « Gift card »). For each group, decide whether the customer can pick several options or a single one. For each option, an optional « message » field can be offered to the customer (useful for gift cards)."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:1003
+msgid "Manage stock at group level (combinations)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:1007
+msgid "Display"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:1012
+#: templates/admin/settings.php:1948
+msgid "Buttons"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:105
+#: src/Admin/Products/MetaBoxes.php:880
+msgid "Delete this group and all its options?"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:106
+#: src/Admin/Products/MetaBoxes.php:881
+msgid "Delete this option?"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:114
+#: src/Admin/Products/MetaBoxes.php:889
+msgid "Add a group"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:157
+#: src/Admin/Products/MetaBoxes.php:950
+msgid "New group"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:159
+#: src/Admin/Products/MetaBoxes.php:952
+msgid "Delete group"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:175
+#: src/Admin/Products/MetaBoxes.php:968
+msgid "Group title"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:1789
+msgid "Photo"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:179
+msgid "Choose the packaging options"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:182
+#: src/Admin/Products/MetaBoxes.php:975
+msgid "The group title is shown on the order form."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:189
+msgid "Packaging"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:192
+#: src/Admin/Products/MetaBoxes.php:985
+msgid "The label is shown in the order (admin screen and emails)."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:198
+msgid "Customer can pick"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:203
+msgid "several options"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:209
+msgid "a single option"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:222
+#: src/Admin/Products/MetaBoxes.php:1032
+msgid "Add an option"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:257
+#: src/Admin/Products/MetaBoxes.php:1072
+msgid "New option"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:259
+#: src/Admin/Products/MetaBoxes.php:1074
+msgid "Delete option"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:282
+#: src/Admin/Products/MetaBoxes.php:1096
+#: templates/pdf/invoice.php:195
+msgid "Description"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:301
+msgid "Allow the customer to type a message"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:313
+msgid "Required field"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:323
+msgid "Help text shown inside the message field"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:327
+msgid "e.g. Your message (max 200 characters)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:34
+msgid "Title & Description (per language)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:393
+msgid "Multiply by ordered quantity"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:421
+#: src/Admin/Products/MetaBoxes.php:469
+#: src/Admin/Products/MetaBoxes.php:1148
+#: src/Admin/Products/MetaBoxes.php:1788
+msgid "Stock"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:425
+msgid "Hide this product"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:427
+msgid "The product no longer appears in the form at all (useful for archiving a seasonal product without deleting it)."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:43
+msgid "Product data"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:431
+#: src/Admin/Products/MetaBoxes.php:465
+#: src/Admin/Products/MetaBoxes.php:1158
+#: src/Admin/Products/MetaBoxes.php:1839
+#: templates/shortcode.php:318
+msgid "Out of stock"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:433
+msgid "The product stays visible in the form but the quantity field is grayed out and disabled."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:437
+msgid "Manage stock"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:441
+msgid "Quantity available"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:445
+msgid "Decremented on every order, restored if the order is deleted. At 0, the product is automatically flagged as out of stock."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:464
+msgid "Stock (empty = unlimited)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:466
+#: src/Admin/Products/MetaBoxes.php:1152
+msgid "unlimited"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:472
+msgid "One row per combination of groups you have flagged « Manage stock at group level ». Leave empty or use 0 for unlimited stock."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:479
+msgid "No group is configured for group-level stock management."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:496
+msgid "Minimum quantity"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:500
+msgid "Maximum quantity"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:503
+msgid "0 = no limit."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:507
+msgid "Quantity step"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:52
+msgid "Product options"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:563
+msgid "Product name (shown in the form)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:574
+msgid "Short description (shown in the form)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:61
+msgid "Stock management"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:613
+msgid "« Learn more » link (URL)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:625
+msgid "Search"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:629
+msgid "Optional. Shown under the description in the form. Leave blank to hide the link. The « Search » button lets you pick a page, post, product or media file from the site."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:635
+msgid "Link label"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:676
+msgid "Product type"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:690
+msgid "Physical product"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:691
+msgid "Virtual product (downloadable file)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:692
+msgid "Variable (per-variation price and stock)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:70
+msgid "Quantity"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:711
+msgid "The Ticket type generates one QR code per seat sold, sends it in the confirmation email and provides a validation screen at the event entrance."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:733
+#: src/Admin/Settings/Page.php:133
+#: templates/admin/dashboard.php:112
+#: templates/admin/settings.php:51
+#: templates/admin/settings.php:93
+msgid "Age verification"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:737
+msgid "This product requires age verification (ID document + selfie)"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:745
+msgid "Install the free %s extension to enable cross-device age verification on products with a minimum-age requirement."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:759
+msgid "File to deliver"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:766
+msgid "Remove this file"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:771
+msgid "Stored in a private folder. The customer receives a one-time link (60 days)."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:811
+msgid "Sale price"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:815
+msgid "Optional - leave empty to hide the sale."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:816
+msgid "The Collect donations type lets you propose preset amounts (and optionally a custom amount) to the donor."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:872
+msgid "Variations"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:875
+msgid "Group your variations (e.g. « Choose your bottle », « Vintage »). Each group can be marked required or left optional. The price shown to the customer is the sum of the picked options."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:972
+msgid "e.g. Choose the vintage"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:982
+msgid "e.g. vintage"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php:995
+msgid "Required group (customer must pick an option)"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:109
+msgid "Product XLS export is reserved for Pay4All Pro."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:200
+msgid "Export products"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:203
+msgid "Download the complete list of products (categories and brands included)."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:208
+msgid "Product CSV and XLS export is reserved for %s."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:216
+msgid "Export CSV"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:220
+msgid "Export XLS"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:228
+msgid "Choose a CSV file"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:233
+msgid "Expected file: UTF-8 encoded CSV, comma or semicolon separator, with the following header (identical to the one produced by « Export CSV »)."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:238
+msgid "Product CSV import is reserved for %s."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:246
+msgid "One row = one product. Empty id column → new product created. Numeric id → existing product updated."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:247
+msgid "status : publish, draft, pending ou private. type : physical ou virtual."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:270
+msgid "Click to choose a CSV file"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:271
+msgid "or drag and drop your file here"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:273
+msgid "Change file"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:279
+msgid "Delete products missing from the file (dangerous! Do not tick if the file contains only a subset of the catalog.)"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:283
+msgid "Start import"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:285
+msgid "Back to list"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:358
+msgid "Product CSV import is reserved for Pay4All Pro."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:368
+msgid "No file received."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:376
+msgid "The file seems empty or is not a valid CSV."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:399
+msgid "Row %d skipped: empty title."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:424
+msgid "Row %d: creation failed."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:46
+#: src/Admin/Products/PortManager.php:47
+#: src/Admin/Products/PortManager.php:171
+msgid "Export / Import products"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:486
+msgid "Import complete: %1$d created, %2$d updated, %3$d skipped, %4$d deleted."
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:68
+msgid "Export / Import"
+msgstr ""
+
+#: src/Admin/Products/PortManager.php:88
+msgid "Product CSV export is reserved for Pay4All Pro."
+msgstr ""
+
+#: src/Admin/Settings/Page.php:123
+msgid "General"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:124
+msgid "Language"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:127
+msgid "Delivery hours and locations"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:128
+msgid "Payments"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:129
+#: templates/admin/settings.php:1152
+msgid "Currency"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:130
+#: templates/admin/settings.php:1510
+#: templates/pdf/invoice.php:44
+msgid "Invoice"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:131
+msgid "Emails"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:132
+msgid "Colors"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:135
+#: templates/admin/settings.php:2149
+msgid "Data"
+msgstr ""
+
+#: src/Admin/Settings/Page.php:40
+msgid "Taux TVA invalide (0-100 attendu)."
+msgstr ""
+
+#: src/Admin/Settings/Page.php:42
+msgid "The replacement rate must be different from the current rate."
+msgstr ""
+
+#: src/Admin/Settings/Page.php:78
+msgid "Invalid recipient email address."
+msgstr ""
+
+#: src/Admin/Settings/Page.php:80
+msgid "Unknown email type."
+msgstr ""
+
+#: src/Admin/Settings/Page.php:84
+msgid "The server could not send the email. Check your SMTP / mail server configuration."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:220
+msgid "Monday"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:221
+msgid "Tuesday"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:222
+msgid "Wednesday"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:223
+msgid "Thursday"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:224
+msgid "Friday"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:225
+msgid "Saturday"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:226
+msgid "Sunday"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:302
+msgid "Swiss franc"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:303
+msgid "Euro"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:304
+msgid "US dollar"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:307
+msgid "UAE dirham"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:308
+msgid "Australian dollar"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:309
+msgid "Bulgarian lev"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:310
+msgid "Brazilian real"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:311
+msgid "Canadian dollar"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:312
+msgid "Chinese yuan"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:313
+msgid "Czech koruna"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:314
+msgid "Danish krone"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:315
+msgid "Pound sterling"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:316
+msgid "Hong Kong dollar"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:317
+msgid "Hungarian forint"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:318
+msgid "Indonesian rupiah"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:319
+msgid "Israeli shekel"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:320
+msgid "Indian rupee"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:321
+msgid "Japanese yen"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:322
+msgid "South Korean won"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:323
+msgid "Moroccan dirham"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:324
+msgid "Mexican peso"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:325
+msgid "Malaysian ringgit"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:326
+msgid "Norwegian krone"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:327
+msgid "New Zealand dollar"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:328
+msgid "Philippine peso"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:329
+msgid "Polish zloty"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:330
+msgid "Romanian leu"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:331
+msgid "Saudi riyal"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:332
+msgid "Swedish krona"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:333
+msgid "Singapore dollar"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:334
+msgid "Thai baht"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:335
+msgid "Turkish lira"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:336
+msgid "Taiwan dollar"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php:337
+msgid "South African rand"
+msgstr ""
+
+#: src/Admin/ShortcodeVideoTutorial.php:41
+msgid "Watch help tutorial"
+msgstr ""
+
+#: src/Admin/ShortcodeVideoTutorial.php:65
+msgid "Video tutorial — Shortcode"
+msgstr ""
+
+#: src/Admin/ShortcodeVideoTutorial.php:71
+msgid "Your browser does not support video playback."
+msgstr ""
+
+#: src/Domain/Product.php:416
+msgid "Learn more…"
+msgstr ""
+
+#: src/Frontend/Assets.php:464
+msgid "Choose at least one product."
+msgstr ""
+
+#: src/Frontend/Assets.php:465
+msgid "Choose a delivery method."
+msgstr ""
+
+#: src/Frontend/Assets.php:466
+#: src/Frontend/Submission.php:113
+msgid "Correct the errors before continuing."
+msgstr ""
+
+#: src/Frontend/Assets.php:467
+msgid "Sending…"
+msgstr ""
+
+#: src/Frontend/Assets.php:468
+#: templates/shortcode.php:972
+msgid "Confirm order"
+msgstr ""
+
+#: src/Frontend/Assets.php:469
+#: templates/admin/settings.php:1984
+#: templates/shortcode.php:656
+#: templates/shortcode.php:779
+#: templates/shortcode.php:801
+msgid "Next"
+msgstr ""
+
+#: src/Frontend/Assets.php:470
+#: templates/admin/settings.php:1983
+#: templates/shortcode.php:778
+#: templates/shortcode.php:800
+#: templates/shortcode.php:932
+msgid "Previous"
+msgstr ""
+
+#: src/Frontend/Assets.php:478
+msgid "*"
+msgstr ""
+
+#: src/Frontend/Assets.php:479
+msgid "Network error, please try again."
+msgstr ""
+
+#: src/Frontend/Assets.php:483
+msgid "Remove this product"
+msgstr ""
+
+#: src/Frontend/Assets.php:488
+#: templates/shortcode.php:625
+msgid "Last one in stock"
+msgstr ""
+
+#: src/Frontend/Assets.php:490
+#: templates/shortcode.php:629
+msgid "Only %d left in stock"
+msgstr ""
+
+#: src/Frontend/Assets.php:494
+msgid "Please fill in the required message."
+msgstr ""
+
+#: src/Frontend/Assets.php:497
+#: templates/shortcode.php:920
+msgid "— Choose a date —"
+msgstr ""
+
+#: src/Frontend/Assets.php:498
+msgid "— Choose a slot —"
+msgstr ""
+
+#: src/Frontend/Assets.php:499
+#: src/Services/Validator.php:310
+msgid "Please choose a delivery date."
+msgstr ""
+
+#: src/Frontend/Assets.php:500
+#: src/Services/Validator.php:324
+msgid "Please choose a time slot."
+msgstr ""
+
+#: src/Frontend/Assets.php:501
+msgid "This day is a public holiday / vacation."
+msgstr ""
+
+#: src/Frontend/Assets.php:502
+msgid "No time slot available for this day."
+msgstr ""
+
+#: src/Frontend/Assets.php:505
+msgid "No slot available for this date (please respect the order lead time)."
+msgstr ""
+
+#: src/Frontend/Assets.php:506
+#: src/Services/Validator.php:291
+msgid "Your postal code is not served by this delivery mode."
+msgstr ""
+
+#: src/Frontend/Assets.php:509
+msgid "We do not deliver to this address."
+msgstr ""
+
+#: src/Frontend/Assets.php:517
+msgid "Previous month"
+msgstr ""
+
+#: src/Frontend/Assets.php:518
+msgid "Next month"
+msgstr ""
+
+#: src/Frontend/Assets.php:520
+msgid "January"
+msgstr ""
+
+#: src/Frontend/Assets.php:521
+msgid "February"
+msgstr ""
+
+#: src/Frontend/Assets.php:522
+msgid "March"
+msgstr ""
+
+#: src/Frontend/Assets.php:523
+msgid "April"
+msgstr ""
+
+#: src/Frontend/Assets.php:524
+msgid "May"
+msgstr ""
+
+#: src/Frontend/Assets.php:525
+msgid "June"
+msgstr ""
+
+#: src/Frontend/Assets.php:526
+msgid "July"
+msgstr ""
+
+#: src/Frontend/Assets.php:527
+msgid "August"
+msgstr ""
+
+#: src/Frontend/Assets.php:528
+msgid "September"
+msgstr ""
+
+#: src/Frontend/Assets.php:529
+msgid "October"
+msgstr ""
+
+#: src/Frontend/Assets.php:530
+msgid "November"
+msgstr ""
+
+#: src/Frontend/Assets.php:531
+msgid "December"
+msgstr ""
+
+#: src/Frontend/Assets.php:534
+msgid "Mo"
+msgstr ""
+
+#: src/Frontend/Assets.php:535
+msgid "Tu"
+msgstr ""
+
+#: src/Frontend/Assets.php:536
+msgid "We"
+msgstr ""
+
+#: src/Frontend/Assets.php:537
+msgid "Th"
+msgstr ""
+
+#: src/Frontend/Assets.php:538
+msgid "Fr"
+msgstr ""
+
+#: src/Frontend/Assets.php:539
+msgid "Sa"
+msgstr ""
+
+#: src/Frontend/Assets.php:540
+msgid "Su"
+msgstr ""
+
+#: src/Frontend/Endpoints.php:27
+msgid "Download not found or expired."
+msgstr ""
+
+#: src/Frontend/Endpoints.php:34
+msgid "This download link has expired."
+msgstr ""
+
+#: src/Frontend/Endpoints.php:40
+msgid "Download not found."
+msgstr ""
+
+#: src/Frontend/Shortcode.php:123
+msgid "Missing form identifier."
+msgstr ""
+
+#: src/Frontend/Shortcode.php:127
+#: src/Frontend/Submission.php:81
+msgid "Form unavailable."
+msgstr ""
+
+#: src/Frontend/Shortcode.php:288
+msgid "Place a new order"
+msgstr ""
+
+#: src/Frontend/Submission.php:129
+msgid "A product in your cart is no longer available. Remove it to continue."
+msgstr ""
+
+#: src/Frontend/Submission.php:132
+msgid "A product in your cart is out of stock. Remove it to continue."
+msgstr ""
+
+#: src/Frontend/Submission.php:140
+#: src/Frontend/Submission.php:162
+#: src/Frontend/Submission.php:183
+msgid "\"%1$s\": only %2$d item(s) left. Adjust the quantity to continue."
+msgstr ""
+
+#: src/Frontend/Submission.php:243
+msgid "Please choose a payment method."
+msgstr ""
+
+#: src/Frontend/Submission.php:288
+msgid "Error while creating the order."
+msgstr ""
+
+#: src/Frontend/Submission.php:40
+msgid "Session expired. Please reload the page."
+msgstr ""
+
+#: src/Frontend/Submission.php:443
+msgid "The payment could not be initiated. Please try again or choose another method."
+msgstr ""
+
+#: src/Frontend/Submission.php:469
+msgid "[Pay4All Shop] Low stock: %1$s — %2$d piece(s) left"
+msgstr ""
+
+#: src/Frontend/Submission.php:477
+msgid "Product \"%1$s\" only has %2$d item(s) left (alert threshold: %3$d)."
+msgstr ""
+
+#: src/Frontend/Submission.php:484
+msgid "The product is now out of stock and hidden from ordering."
+msgstr ""
+
+#: src/Frontend/Submission.php:488
+msgid "Restock:"
+msgstr ""
+
+#: src/Frontend/Submission.php:55
+msgid "Too many attempts - please wait a minute before trying again."
+msgstr ""
+
+#: src/Frontend/Submission.php:65
+msgid "Submission rejected."
+msgstr ""
+
+#: src/Frontend/Submission.php:75
+msgid "Please wait a few seconds before submitting."
+msgstr ""
+
+#: src/Integrations/Pro.php:59
+#: src/Services/Mailer.php:355
+#: templates/admin/help.php:76
+#: templates/admin/settings.php:1063
+msgid "Pay at pickup"
+msgstr ""
+
+#: src/Integrations/Pro.php:63
+#: templates/admin/help.php:77
+#: templates/admin/settings.php:1064
+msgid "Pay on delivery"
+msgstr ""
+
+#: src/PostTypes.php:37
+msgid "Add a form"
+msgstr ""
+
+#: src/PostTypes.php:38
+msgid "Edit form"
+msgstr ""
+
+#: src/PostTypes.php:39
+msgid "New form"
+msgstr ""
+
+#: src/PostTypes.php:40
+msgid "Search for a form"
+msgstr ""
+
+#: src/PostTypes.php:41
+msgid "No forms"
+msgstr ""
+
+#: src/PostTypes.php:58
+msgid "Edit product"
+msgstr ""
+
+#: src/PostTypes.php:59
+msgid "New product"
+msgstr ""
+
+#: src/PostTypes.php:60
+msgid "Search for a product"
+msgstr ""
+
+#: src/PostTypes.php:61
+msgid "No products"
+msgstr ""
+
+#: src/PostTypes.php:74
+msgid "Deliveries"
+msgstr ""
+
+#: src/PostTypes.php:76
+msgid "Add a delivery method"
+msgstr ""
+
+#: src/PostTypes.php:77
+msgid "Edit delivery method"
+msgstr ""
+
+#: src/PostTypes.php:78
+msgid "New delivery method"
+msgstr ""
+
+#: src/PostTypes.php:79
+msgid "Search for a delivery method"
+msgstr ""
+
+#: src/PostTypes.php:80
+msgid "No delivery method"
+msgstr ""
+
+#: src/PostTypes.php:94
+#: templates/emails/admin-new-order.php:26
+msgid "Order"
+msgstr ""
+
+#: src/PostTypes.php:95
+msgid "Order details"
+msgstr ""
+
+#: src/PostTypes.php:96
+msgid "Search for an order"
+msgstr ""
+
+#: src/PostTypes.php:97
+msgid "No orders"
+msgstr ""
+
+#: src/Services/Mailer.php:135
+msgid "Admin notification — new order"
+msgstr ""
+
+#: src/Services/Mailer.php:136
+msgid "Customer confirmation — new order"
+msgstr ""
+
+#: src/Services/Mailer.php:152
+msgid "TEST"
+msgstr ""
+
+#: src/Services/Mailer.php:313
+msgid "Demo product A"
+msgstr ""
+
+#: src/Services/Mailer.php:314
+msgid "Demo product B"
+msgstr ""
+
+#: src/Services/Mailer.php:342
+msgid "Example Street 1"
+msgstr ""
+
+#: src/Services/Mailer.php:345
+msgid "Switzerland"
+msgstr ""
+
+#: src/Services/Mailer.php:346
+msgid "This is a test email sent from Settings › Emails."
+msgstr ""
+
+#: src/Services/Mailer.php:351
+msgid "Pickup at shop"
+msgstr ""
+
+#: src/Services/Mailer.php:353
+msgid "Monday to Friday, 9 a.m.–6 p.m."
+msgstr ""
+
+#: src/Services/Mailer.php:357
+msgid "Pay at pickup."
+msgstr ""
+
+#: src/Services/PdfGenerator.php:72
+msgid "Generating invoice and delivery note PDFs requires Pay4All Shop Pro."
+msgstr ""
+
+#: src/Services/PdfGenerator.php:81
+msgid "PDF generation requires the Dompdf library. Install it via `composer require dompdf/dompdf` from the plugin directory, or copy Dompdf's `vendor/` folder into `plugins/pay4all-form/vendor/`."
+msgstr ""
+
+#: src/Services/Privacy.php:24
+#: src/Services/Privacy.php:32
+#: src/Services/Privacy.php:52
+msgid "Pay4All Shop orders"
+msgstr ""
+
+#: src/Services/Privacy.php:65
+msgid "— deleted —"
+msgstr ""
+
+#: src/Services/Validator.php:104
+msgid "« %s »: this product has no configured variations."
+msgstr ""
+
+#: src/Services/Validator.php:117
+msgid "« %1$s »: choose an option for « %2$s »."
+msgstr ""
+
+#: src/Services/Validator.php:119
+#: src/Services/Validator.php:134
+msgid "Group"
+msgstr ""
+
+#: src/Services/Validator.php:132
+msgid "« %1$s »: invalid option for « %2$s »."
+msgstr ""
+
+#: src/Services/Validator.php:142
+msgid "« %1$s »: « %2$s » is out of stock."
+msgstr ""
+
+#: src/Services/Validator.php:165
+msgid "« %s »: this combination is out of stock."
+msgstr ""
+
+#: src/Services/Validator.php:174
+msgid "\"%1$s\": quantity in steps of %2$d."
+msgstr ""
+
+#: src/Services/Validator.php:179
+msgid "\"%1$s\": minimum %2$d."
+msgstr ""
+
+#: src/Services/Validator.php:184
+msgid "\"%1$s\": maximum %2$d."
+msgstr ""
+
+#: src/Services/Validator.php:233
+msgid "Please fill in the required message for the « %s » option."
+msgstr ""
+
+#: src/Services/Validator.php:234
+msgid "Option"
+msgstr ""
+
+#: src/Services/Validator.php:250
+msgid "Please choose at least one product."
+msgstr ""
+
+#: src/Services/Validator.php:270
+msgid "Please choose a delivery method."
+msgstr ""
+
+#: src/Services/Validator.php:314
+msgid "The delivery date cannot be in the past."
+msgstr ""
+
+#: src/Services/Validator.php:318
+msgid "This day is a public holiday or vacation."
+msgstr ""
+
+#: src/Services/Validator.php:341
+msgid "The chosen time slot is outside the ranges configured for this day."
+msgstr ""
+
+#: src/Services/Validator.php:356
+msgid "This slot does not respect the minimum order lead time."
+msgstr ""
+
+#: src/Services/Validator.php:44
+msgid "The \"%s\" field is required."
+msgstr ""
+
+#: src/Services/Validator.php:50
+msgid "\"%s\" must be a valid email address."
+msgstr ""
+
+#: src/Services/Validator.php:61
+msgid "« %s » must be a valid postal code."
+msgstr ""
+
+#: templates/admin/addons.php:25
+msgid "Pay4All add-ons"
+msgstr ""
+
+#: templates/admin/addons.php:28
+msgid "These three free extensions add features to Pay4All Shop. Each add-on is independent: install only the ones you need."
+msgstr ""
+
+#: templates/admin/addons.php:34
+msgid "Pay4All for TWINT"
+msgstr ""
+
+#: templates/admin/addons.php:35
+msgid "Automated TWINT payment on your forms."
+msgstr ""
+
+#: templates/admin/addons.php:37
+msgid "TWINT payment launched directly from the form."
+msgstr ""
+
+#: templates/admin/addons.php:38
+msgid "Automatic payment confirmation, status updated with no manual action."
+msgstr ""
+
+#: templates/admin/addons.php:39
+msgid "Email notification only after the payment is actually received."
+msgstr ""
+
+#: templates/admin/addons.php:40
+msgid "WooCommerce-compatible: one extension covers both platforms."
+msgstr ""
+
+#: templates/admin/addons.php:44
+#: templates/admin/addons.php:68
+#: templates/admin/addons.php:92
+msgid "Active on this site."
+msgstr ""
+
+#: templates/admin/addons.php:48
+#: templates/admin/addons.php:72
+#: templates/admin/addons.php:96
+msgid "Install from WordPress"
+msgstr ""
+
+#: templates/admin/addons.php:51
+#: templates/admin/addons.php:75
+#: templates/admin/addons.php:99
+msgid "Learn more"
+msgstr ""
+
+#: templates/admin/addons.php:58
+msgid "Pay4All Stripe"
+msgstr ""
+
+#: templates/admin/addons.php:59
+msgid "Card payment via Stripe Checkout."
+msgstr ""
+
+#: templates/admin/addons.php:61
+msgid "Visa, Mastercard, American Express, Apple Pay, Google Pay, Link."
+msgstr ""
+
+#: templates/admin/addons.php:62
+msgid "Payment page hosted by Stripe (no card data ever transits your site)."
+msgstr ""
+
+#: templates/admin/addons.php:63
+msgid "Automatic confirmation and e-mail notifications after the payment is received."
+msgstr ""
+
+#: templates/admin/addons.php:64
+msgid "One-click Stripe connection (OAuth) — no API keys to copy and paste."
+msgstr ""
+
+#: templates/admin/addons.php:82
+msgid "Pay4All Age Verification"
+msgstr ""
+
+#: templates/admin/addons.php:83
+msgid "Age verification via ID document and selfie."
+msgstr ""
+
+#: templates/admin/addons.php:85
+msgid "Protection of minors for products with a minimum-age requirement (alcohol, tobacco, gambling)."
+msgstr ""
+
+#: templates/admin/addons.php:86
+msgid "Cross-device QR flow: the customer scans the QR and captures documents from their smartphone."
+msgstr ""
+
+#: templates/admin/addons.php:87
+msgid "Photos encrypted at rest with AES-256-GCM, master key stored outside the database backup."
+msgstr ""
+
+#: templates/admin/addons.php:88
+msgid "Automatic purge when the order is deleted."
+msgstr ""
+
+#: templates/admin/dashboard.php:102
+#: templates/admin/settings.php:1067
+msgid "Credit card payment"
+msgstr ""
+
+#: templates/admin/dashboard.php:104
+msgid "Pay4All Stripe is active. Credit card payments are processed automatically via Stripe Checkout."
+msgstr ""
+
+#: templates/admin/dashboard.php:106
+msgid "Add credit card payment (Visa, Mastercard, Amex, Apple Pay, Google Pay...) to your forms via Stripe Checkout."
+msgstr ""
+
+#: templates/admin/dashboard.php:107
+#: templates/admin/settings.php:1135
+msgid "Discover Pay4All Stripe"
+msgstr ""
+
+#: templates/admin/dashboard.php:114
+msgid "Pay4All Age is active. Identity verification (ID front/back + selfie) is available on age-restricted products."
+msgstr ""
+
+#: templates/admin/dashboard.php:116
+msgid "Protect minors on age-restricted products (alcohol, tobacco, gambling). Pay4All Age handles ID photo + selfie via a cross-device QR flow encrypted with AES-256."
+msgstr ""
+
+#: templates/admin/dashboard.php:117
+msgid "Discover Pay4All Age"
+msgstr ""
+
+#: templates/admin/dashboard.php:61
+msgid "Ready to embed"
+msgstr ""
+
+#: templates/admin/dashboard.php:67
+msgid "Getting started"
+msgstr ""
+
+#: templates/admin/dashboard.php:71
+msgid "%1$d / %2$d steps completed"
+msgstr ""
+
+#: templates/admin/dashboard.php:92
+msgid "Automated TWINT"
+msgstr ""
+
+#: templates/admin/dashboard.php:94
+msgid "Pay4All Twint is active. The automated TWINT payment method is available."
+msgstr ""
+
+#: templates/admin/dashboard.php:96
+msgid "Pay4All Shop works fully with manual payments. To automatically confirm TWINT payments, install Pay4All Twint."
+msgstr ""
+
+#: templates/admin/dashboard.php:97
+#: templates/admin/settings.php:1124
+msgid "Discover Pay4All Twint"
+msgstr ""
+
+#: templates/admin/go-pro.php:104
+msgid "Learn more about Pay4All Pro"
+msgstr ""
+
+msgid "Download Pay4All Pro"
+msgstr ""
+
+#: templates/admin/go-pro.php:108
+msgid "Pay4All Shop works fully without Pay4All Pro. All core features (forms, products, orders, emails) remain free and available."
+msgstr ""
+
+#: templates/admin/go-pro.php:19
+msgid "Upgrade to Pay4All Pro"
+msgstr ""
+
+#: templates/admin/go-pro.php:23
+msgid "Pay4All Pro is active."
+msgstr ""
+
+#: templates/admin/go-pro.php:24
+msgid "Premium features are unlocked."
+msgstr ""
+
+#: templates/admin/go-pro.php:30
+msgid "Multilingual (FR / DE / IT / EN)"
+msgstr ""
+
+#: templates/admin/go-pro.php:32
+msgid "Forms, products, categories, brands and emails translated into French, German, Italian and English."
+msgstr ""
+
+#: templates/admin/go-pro.php:33
+msgid "Compatible with WPML and Polylang: the language of the WordPress page automatically determines the form language."
+msgstr ""
+
+#: templates/admin/go-pro.php:34
+msgid "Free choice of enabled languages from Settings › Language."
+msgstr ""
+
+#: templates/admin/go-pro.php:39
+msgid "Categories and quantity rules"
+msgstr ""
+
+#: templates/admin/go-pro.php:40
+msgid "Group your products by category and set order rules: minimum, maximum, by multiple (case of 6), minimum + multiple, exact quantity. Ideal for wine, cheese or take-away food sales."
+msgstr ""
+
+#: templates/admin/go-pro.php:44
+msgid "Brands and sub-categories"
+msgstr ""
+
+#: templates/admin/go-pro.php:45
+msgid "A second \"Brands\" taxonomy (grape varieties, estates, producers…) with the same quantity rules. Labels are multilingual (FR, DE, IT, EN) and display order is adjustable via drag-and-drop."
+msgstr ""
+
+#: templates/admin/go-pro.php:49
+msgid "Product filters on the form"
+msgstr ""
+
+#: templates/admin/go-pro.php:50
+msgid "Client-side filter bar: lists of categories with their sub-categories, brands and sort by price. Live counter display. 100% in-browser, no page reload."
+msgstr ""
+
+#: templates/admin/go-pro.php:55
+msgid "A \"Ticket\" product type that generates a QR code per seat. Sent in the confirmation e-mail, public validation page, scan screen for entry access control."
+msgstr ""
+
+#: templates/admin/go-pro.php:60
+msgid "Automatic capture as soon as the customer enters their e-mail. Reminder e-mail sent after a configurable delay with a link that pre-fills the entire form. Dedicated admin page with filters and export."
+msgstr ""
+
+#: templates/admin/go-pro.php:64
+msgid "Import and export your products"
+msgstr ""
+
+#: templates/admin/go-pro.php:66
+msgid "Full catalogue export (CSV and XLS): prices, stock, categories, brands."
+msgstr ""
+
+#: templates/admin/go-pro.php:67
+msgid "CSV import to create or update your products in bulk from Excel."
+msgstr ""
+
+#: templates/admin/go-pro.php:68
+msgid "Ideal for a first catalogue import or to refresh prices at the end of a season."
+msgstr ""
+
+#: templates/admin/go-pro.php:73
+msgid "Export your orders"
+msgstr ""
+
+#: templates/admin/go-pro.php:75
+msgid "Export your orders to CSV and XLS in one click from Pay4All Shop › Export."
+msgstr ""
+
+#: templates/admin/go-pro.php:76
+msgid "Filters by period, form, order status and payment status."
+msgstr ""
+
+#: templates/admin/go-pro.php:77
+msgid "Files ready for accounting (Excel, Numbers, LibreOffice)."
+msgstr ""
+
+#: templates/admin/go-pro.php:82
+msgid "Customise colours"
+msgstr ""
+
+#: templates/admin/go-pro.php:84
+msgid "Free colour choice for the order form (background, text, buttons, alert)."
+msgstr ""
+
+#: templates/admin/go-pro.php:85
+msgid "Customisation of the abandoned cart and its reminder email."
+msgstr ""
+
+#: templates/admin/go-pro.php:86
+msgid "Live preview: changes are visible on your shop immediately."
+msgstr ""
+
+#: templates/admin/go-pro.php:91
+msgid "Invoice and delivery note PDFs"
+msgstr ""
+
+#: templates/admin/go-pro.php:93
+msgid "Automatic PDF invoice generation for every order, attached to the confirmation e-mails (customer and administrator)."
+msgstr ""
+
+#: templates/admin/go-pro.php:94
+msgid "PDF delivery note (no prices) downloadable from the order detail page - handy for shipment preparation."
+msgstr ""
+
+#: templates/admin/go-pro.php:95
+msgid "Logo, merchant address and address window position configurable from Settings › Invoice."
+msgstr ""
+
+#: templates/admin/go-pro.php:96
+msgid "Layout ready for C5/C6 window envelopes - the customer address lines up exactly with the window."
+msgstr ""
+
+#: templates/admin/help.php:23
+msgid "1. Video tutorials"
+msgstr ""
+
+#: templates/admin/help.php:24
+msgid "Find step-by-step video tutorials (installation, first form, ticketing, TWINT payment, etc.) directly on Pay4All.net."
+msgstr ""
+
+#: templates/admin/help.php:29
+msgid "See the video tutorials on Pay4All.net"
+msgstr ""
+
+#: templates/admin/help.php:35
+msgid "2. Create an order form"
+msgstr ""
+
+#: templates/admin/help.php:40
+msgid "Add your %s (title, photo, price, description)."
+msgstr ""
+
+#: templates/admin/help.php:41
+msgid "produits"
+msgstr ""
+
+#: templates/admin/help.php:46
+msgid "Configure your %s (pickup, free above a threshold, flat rate)."
+msgstr ""
+
+#: templates/admin/help.php:47
+msgid "delivery methods"
+msgstr ""
+
+#: templates/admin/help.php:52
+msgid "Create a %s, choose the products and deliveries to offer, and customize the customer fields."
+msgstr ""
+
+#: templates/admin/help.php:53
+msgid "form"
+msgstr ""
+
+#: templates/admin/help.php:56
+msgid "Copy the generated shortcode and paste it into a WordPress page."
+msgstr ""
+
+#: templates/admin/help.php:61
+msgid "(Watch help tutorial)"
+msgstr ""
+
+#: templates/admin/help.php:73
+msgid "3. Payments"
+msgstr ""
+
+#: templates/admin/help.php:74
+msgid "The free version handles manual payments:"
+msgstr ""
+
+#: templates/admin/help.php:80
+msgid "To set up TWINT payments, install Pay4All Twint."
+msgstr ""
+
+#: templates/admin/help.php:83
+msgid "Pay4All Twint is active: automated TWINT enabled."
+msgstr ""
+
+#: templates/admin/settings.php:1042
+msgid "Delete this time slot?"
+msgstr ""
+
+#: templates/admin/settings.php:1066
+msgid "TWINT payment"
+msgstr ""
+
+#: templates/admin/settings.php:1076
+msgid "All methods are available globally. The selection of methods to offer is made per form, in its edit screen. The description shown to the customer follows the site language (WPML / Polylang compatible)."
+msgstr ""
+
+#: templates/admin/settings.php:1121
+msgid "Pay4All Twint is active. TWINT payments will be confirmed automatically."
+msgstr ""
+
+#: templates/admin/settings.php:1123
+msgid "Automated TWINT payments require Pay4All Twint."
+msgstr ""
+
+#: templates/admin/settings.php:1132
+msgid "Pay4All Stripe is active. Credit card payments will be processed automatically via Stripe Checkout."
+msgstr ""
+
+#: templates/admin/settings.php:1134
+msgid "Credit card payment requires Pay4All Stripe."
+msgstr ""
+
+#: templates/admin/settings.php:1155
+msgid "Pay4All Twint is enabled: the currency is locked to CHF (TWINT settles in Swiss francs only). You can still configure the display format (position, decimals, separators)."
+msgstr ""
+
+#: templates/admin/settings.php:1159
+msgid "Choose the currency used for price display and billing. All the listed currencies are accepted by Stripe Checkout. If you enable Pay4All Twint later, the currency will be automatically re-locked to CHF."
+msgstr ""
+
+#: templates/admin/settings.php:116
+msgid "Merchant"
+msgstr ""
+
+#: templates/admin/settings.php:1164
+#: templates/admin/settings.php:1170
+msgid "Currency code"
+msgstr ""
+
+#: templates/admin/settings.php:1166
+#: templates/admin/settings.php:1191
+msgid "Symbol"
+msgstr ""
+
+#: templates/admin/settings.php:119
+msgid "Merchant name"
+msgstr ""
+
+#: templates/admin/settings.php:1196
+msgid "Automatically pre-filled when you change the currency. You can customize it."
+msgstr ""
+
+#: templates/admin/settings.php:1200
+msgid "Position"
+msgstr ""
+
+#: templates/admin/settings.php:1205
+msgid "Before: %s 12.00"
+msgstr ""
+
+#: templates/admin/settings.php:1207
+msgid "After: 12.00 %s"
+msgstr ""
+
+#: templates/admin/settings.php:1218
+msgid "Decimals"
+msgstr ""
+
+#: templates/admin/settings.php:1220
+msgid "Decimal separator (cents)"
+msgstr ""
+
+#: templates/admin/settings.php:1226
+msgid "Default: . (12.50)"
+msgstr ""
+
+#: templates/admin/settings.php:1228
+msgid "Thousands separator"
+msgstr ""
+
+#: templates/admin/settings.php:123
+msgid "Notification email"
+msgstr ""
+
+#: templates/admin/settings.php:1232
+msgid "space"
+msgstr ""
+
+#: templates/admin/settings.php:1235
+msgid "none"
+msgstr ""
+
+#: templates/admin/settings.php:1237
+msgid "Default: ' (1'200.50)"
+msgstr ""
+
+#: templates/admin/settings.php:1308
+msgid "Test sending"
+msgstr ""
+
+#: templates/admin/settings.php:1310
+msgid "Emails are sent from the WordPress account. For better deliverability, use an SMTP service."
+msgstr ""
+
+#: templates/admin/settings.php:1313
+msgid "A dummy email is generated with a demo order (\"TEST\" prefix). No real order is created and the customer recipient is not notified."
+msgstr ""
+
+#: templates/admin/settings.php:1322
+msgid "Test email \"%1$s\" sent to %2$s."
+msgstr ""
+
+#: templates/admin/settings.php:1329
+msgid "Failed to send the test email."
+msgstr ""
+
+#: templates/admin/settings.php:1345
+msgid "Recipient"
+msgstr ""
+
+#: templates/admin/settings.php:1351
+msgid "Address to which each test email is sent."
+msgstr ""
+
+#: templates/admin/settings.php:1370
+msgid "Send a test"
+msgstr ""
+
+#: templates/admin/settings.php:138
+msgid "Alertes & abandon de panier"
+msgstr ""
+
+#: templates/admin/settings.php:1381
+msgid "Email content"
+msgstr ""
+
+#: templates/admin/settings.php:1383
+msgid "Customize the subject, title and intro / closing paragraphs for each template, in each enabled language. Dynamic parts (product table, totals) are handled automatically."
+msgstr ""
+
+#: templates/admin/settings.php:1385
+msgid "Available variables:"
+msgstr ""
+
+#: templates/admin/settings.php:1404
+msgid "Subject"
+msgstr ""
+
+#: templates/admin/settings.php:1405
+msgid "Title (H1)"
+msgstr ""
+
+#: templates/admin/settings.php:1406
+msgid "Intro text"
+msgstr ""
+
+#: templates/admin/settings.php:1407
+msgid "Closing text"
+msgstr ""
+
+#: templates/admin/settings.php:141
+msgid "Notify me when stock reaches"
+msgstr ""
+
+#: templates/admin/settings.php:148
+msgid "Global threshold applied to all products with stock management enabled. When a product reaches this number or below after an order, an alert e-mail is sent to the notification address. Leave 0 to disable."
+msgstr ""
+
+#: templates/admin/settings.php:1492
+msgid "Pay4All Shop Pro feature"
+msgstr ""
+
+#: templates/admin/settings.php:1507
+msgid "Enable automatic PDF generation for the invoice and/or the delivery note. The invoice is attached to the confirmation e-mails ; the delivery note stays admin-only for order preparation."
+msgstr ""
+
+#: templates/admin/settings.php:1514
+msgid "Generate an invoice PDF and attach it to the confirmation e-mails (customer + admin)."
+msgstr ""
+
+#: templates/admin/settings.php:1519
+#: templates/pdf/invoice.php:45
+msgid "Delivery note"
+msgstr ""
+
+#: templates/admin/settings.php:1523
+msgid "Generate a delivery-note PDF (no prices), downloadable from the order detail screen."
+msgstr ""
+
+#: templates/admin/settings.php:1531
+msgid "Logo & layout"
+msgstr ""
+
+#: templates/admin/settings.php:1532
+msgid "The logo appears at the top of both the invoice and the delivery note. Width is in centimeters ; height auto-adjusts to preserve the aspect ratio."
+msgstr ""
+
+#: templates/admin/settings.php:1535
+msgid "Logo"
+msgstr ""
+
+#: templates/admin/settings.php:1543
+#: templates/admin/settings.php:1658
+msgid "Pick a logo"
+msgstr ""
+
+#: templates/admin/settings.php:1544
+msgid "Remove"
+msgstr ""
+
+#: templates/admin/settings.php:1548
+msgid "Logo height (cm)"
+msgstr ""
+
+#: templates/admin/settings.php:1551
+msgid "Between 1 and 4 cm - width auto-adjusts"
+msgstr ""
+
+#: templates/admin/settings.php:1555
+msgid "C5 envelope window"
+msgstr ""
+
+#: templates/admin/settings.php:1556
+msgid "Position and size (in millimetres) of your C5/6 window envelope's transparent window. These values determine where the customer's address is printed on the folded document."
+msgstr ""
+
+#: templates/admin/settings.php:1559
+msgid "Window side"
+msgstr ""
+
+#: templates/admin/settings.php:156
+#: templates/admin/settings.php:159
+msgid "Time zone"
+msgstr ""
+
+#: templates/admin/settings.php:1562
+msgid "Right"
+msgstr ""
+
+#: templates/admin/settings.php:1563
+msgid "Left"
+msgstr ""
+
+#: templates/admin/settings.php:1565
+msgid "Customer address on the right, logo and contact details on the left."
+msgstr ""
+
+#: templates/admin/settings.php:1566
+msgid "Customer address on the left, logo and contact details on the right."
+msgstr ""
+
+#: templates/admin/settings.php:1576
+msgid "Distance from the left edge (mm)"
+msgstr ""
+
+#: templates/admin/settings.php:1583
+msgid "Distance from the top (mm)"
+msgstr ""
+
+#: templates/admin/settings.php:1590
+msgid "Window width (mm)"
+msgstr ""
+
+#: templates/admin/settings.php:1597
+msgid "Window height (mm)"
+msgstr ""
+
+#: templates/admin/settings.php:1630
+msgid "Preview of the window position on the C5/6 envelope"
+msgstr ""
+
+#: templates/admin/settings.php:1661
+msgid "Use this image"
+msgstr ""
+
+#: templates/admin/settings.php:173
+msgid "Settings › General › Timezone"
+msgstr ""
+
+#: templates/admin/settings.php:178
+msgid "Controls when emails are sent and how dates display in the admin. Changes the WordPress global setting (%s)."
+msgstr ""
+
+#: templates/admin/settings.php:1870
+msgid "Background"
+msgstr ""
+
+#: templates/admin/settings.php:1891
+#: templates/admin/settings.php:2189
+msgid "Colour customisation requires Pay4All Shop Pro."
+msgstr ""
+
+#: templates/admin/settings.php:1894
+msgid "You can explore the palettes below, but saving the colours is reserved for the Pro version."
+msgstr ""
+
+#: templates/admin/settings.php:1907
+msgid "Theme"
+msgstr ""
+
+#: templates/admin/settings.php:1908
+msgid "Pick a preset theme to fill in every color below with one click. You can then tweak each color individually."
+msgstr ""
+
+#: templates/admin/settings.php:191
+msgid "Legal pages"
+msgstr ""
+
+#: templates/admin/settings.php:1913
+msgid "Custom (current colors)"
+msgstr ""
+
+#: templates/admin/settings.php:1914
+msgid "Light (default)"
+msgstr ""
+
+#: templates/admin/settings.php:1915
+msgid "Dark"
+msgstr ""
+
+#: templates/admin/settings.php:1916
+msgid "Red"
+msgstr ""
+
+#: templates/admin/settings.php:1917
+msgid "Orange"
+msgstr ""
+
+#: templates/admin/settings.php:1918
+msgid "Yellow"
+msgstr ""
+
+#: templates/admin/settings.php:1919
+msgid "Green"
+msgstr ""
+
+#: templates/admin/settings.php:1920
+msgid "Blue"
+msgstr ""
+
+#: templates/admin/settings.php:1921
+msgid "Purple"
+msgstr ""
+
+#: templates/admin/settings.php:1922
+msgid "Brown"
+msgstr ""
+
+#: templates/admin/settings.php:1929
+msgid "Background color of the frame surrounding the form and text color (including labels)."
+msgstr ""
+
+#: templates/admin/settings.php:1931
+msgid "Form frame"
+msgstr ""
+
+#: templates/admin/settings.php:1932
+msgid "Form color"
+msgstr ""
+
+#: templates/admin/settings.php:1934
+msgid "\"Form color\" applies to fields (text, email, dropdowns, textareas, placeholders), delivery and payment methods, product display and cart summary."
+msgstr ""
+
+#: templates/admin/settings.php:1938
+msgid "Steps"
+msgstr ""
+
+#: templates/admin/settings.php:1939
+msgid "Pills at the top of the form (Products, Contact details, Delivery, Payment, Confirmation)."
+msgstr ""
+
+#: templates/admin/settings.php:1941
+msgid "Upcoming step"
+msgstr ""
+
+#: templates/admin/settings.php:1942
+msgid "Current step"
+msgstr ""
+
+#: templates/admin/settings.php:1943
+msgid "Completed step"
+msgstr ""
+
+#: templates/admin/settings.php:1950
+msgid "\"Previous\" button"
+msgstr ""
+
+#: templates/admin/settings.php:1951
+msgid "\"Continue\" / \"Confirm\" button"
+msgstr ""
+
+#: templates/admin/settings.php:1956
+#: templates/admin/settings.php:1959
+msgid "Error message"
+msgstr ""
+
+#: templates/admin/settings.php:1957
+msgid "Banner shown when category quantity rules aren't met (e.g. \"wine by multiples of 6\") or when a delivery/payment method is missing."
+msgstr ""
+
+#: templates/admin/settings.php:1965
+msgid "Live preview"
+msgstr ""
+
+#: templates/admin/settings.php:197
+msgid "— None —"
+msgstr ""
+
+#: templates/admin/settings.php:1970
+#: templates/shortcode.php:164
+msgid "Contact details"
+msgstr ""
+
+#: templates/admin/settings.php:1973
+#: templates/shortcode.php:167
+msgid "Confirmation"
+msgstr ""
+
+#: templates/admin/settings.php:1977
+msgid "Email address"
+msgstr ""
+
+#: templates/admin/settings.php:1980
+msgid "Wine must be ordered in multiples of 6."
+msgstr ""
+
+#: templates/admin/settings.php:201
+msgid "A template page was created automatically when the plugin was activated, in the language of the site. You can edit it or choose another one."
+msgstr ""
+
+#: templates/admin/settings.php:2018
+msgid "Restores the plugin default colors (save afterwards)."
+msgstr ""
+
+#: templates/admin/settings.php:2056
+msgid "1 jour"
+msgstr ""
+
+#: templates/admin/settings.php:2056
+msgid "5 jours"
+msgstr ""
+
+#: templates/admin/settings.php:2056
+msgid "10 jours"
+msgstr ""
+
+#: templates/admin/settings.php:2056
+msgid "Jamais"
+msgstr ""
+
+#: templates/admin/settings.php:2067
+msgid "E-mail subject"
+msgstr ""
+
+#: templates/admin/settings.php:2068
+msgid "E-mail body"
+msgstr ""
+
+#: templates/admin/settings.php:2069
+msgid "Button label"
+msgstr ""
+
+#: templates/admin/settings.php:2075
+msgid "Automatic sending"
+msgstr ""
+
+#: templates/admin/settings.php:2079
+msgid "Choose the delay between cart abandonment and the recovery e-mail. \"Never\" disables automatic sending — you can still send reminders manually from the \"Abandoned carts\" page."
+msgstr ""
+
+#: templates/admin/settings.php:2083
+msgid "Send the reminder e-mail"
+msgstr ""
+
+#: templates/admin/settings.php:2092
+msgid "after cart abandonment"
+msgstr ""
+
+#: templates/admin/settings.php:2100
+msgid "Recovery e-mail content"
+msgstr ""
+
+#: templates/admin/settings.php:2104
+msgid "One accordion per activated language. Empty fields fall back to the default translation shipped with the plugin. Available placeholders: {site_name}, {customer_firstname}, {customer_lastname}, {customer_email}, {recover_url}, {merchant_name}."
+msgstr ""
+
+#: templates/admin/settings.php:2147
+msgid "Uninstallation"
+msgstr ""
+
+#: templates/admin/settings.php:2151
+msgid "Delete data (forms, products, orders…) during uninstallation."
+msgstr ""
+
+#: templates/admin/settings.php:2152
+msgid "Unchecked by default: uninstallation preserves your data."
+msgstr ""
+
+#: templates/admin/settings.php:2157
+msgid "Anti-spam"
+msgstr ""
+
+#: templates/admin/settings.php:2159
+msgid "Honeypot"
+msgstr ""
+
+#: templates/admin/settings.php:2161
+msgid "Enable the honeypot and minimum submission delay."
+msgstr ""
+
+#: templates/admin/settings.php:2162
+msgid "Minimum delay (seconds)"
+msgstr ""
+
+#: templates/admin/settings.php:2183
+msgid "Reset to original colors"
+msgstr ""
+
+#: templates/admin/settings.php:2190
+#: templates/admin/settings.php:2208
+#: templates/admin/settings.php:2223
+msgid "Save Changes"
+msgstr ""
+
+#: templates/admin/settings.php:2222
+msgid "Abandoned cart recovery requires Pay4All Pro."
+msgstr ""
+
+#: templates/admin/settings.php:240
+#: templates/admin/settings.php:2207
+msgid "Multilingual support (FR/DE/IT/EN) requires Pay4All Shop Pro."
+msgstr ""
+
+#: templates/admin/settings.php:246
+msgid "The free version uses only your site's language: %s."
+msgstr ""
+
+#: templates/admin/settings.php:261
+msgid "Active languages"
+msgstr ""
+
+#: templates/admin/settings.php:264
+msgid "Select the languages in which your forms and emails will be offered. At least one language must remain active."
+msgstr ""
+
+#: templates/admin/settings.php:266
+msgid "The free version uses only the site language. Upgrade to Pay4All Shop Pro to activate more languages."
+msgstr ""
+
+#: templates/admin/settings.php:271
+msgid "Languages"
+msgstr ""
+
+#: templates/admin/settings.php:302
+msgid "At least one language must be enabled."
+msgstr ""
+
+#: templates/admin/settings.php:350
+msgid "Rate %1$s%% replaced with %2$s%% - %3$d item(s) updated."
+msgstr ""
+
+#: templates/admin/settings.php:359
+msgid "No item to update for this rate."
+msgstr ""
+
+#: templates/admin/settings.php:366
+msgid "When VAT is enabled, all prices shown in the order form are treated as VAT-inclusive. The customer summary, the invoice and the e-mails display a « incl. VAT X% » breakdown per rate. Each product and each delivery mode can set its own rate ; otherwise the default rate below applies."
+msgstr ""
+
+#: templates/admin/settings.php:369
+msgid "Enable VAT"
+msgstr ""
+
+#: templates/admin/settings.php:373
+msgid "Show the VAT breakdown in the summary, invoice and e-mails."
+msgstr ""
+
+#: templates/admin/settings.php:378
+msgid "Default VAT rate (%)"
+msgstr ""
+
+#: templates/admin/settings.php:389
+msgid "Custom rates"
+msgstr ""
+
+#: templates/admin/settings.php:390
+msgid "List of every custom VAT rate defined on your products, variations, options and delivery modes."
+msgstr ""
+
+#: templates/admin/settings.php:393
+msgid "No custom rate defined. Every item uses the default rate above."
+msgstr ""
+
+#: templates/admin/settings.php:399
+msgid "Taux"
+msgstr ""
+
+#: templates/admin/settings.php:400
+msgid "Used by"
+msgstr ""
+
+#: templates/admin/settings.php:401
+msgid "New rate"
+msgstr ""
+
+#: templates/admin/settings.php:402
+#: templates/admin/settings.php:1360
+msgid "Action"
+msgstr ""
+
+#: templates/admin/settings.php:418
+msgid "1 product"
+msgstr ""
+
+#: templates/admin/settings.php:420
+msgid "%d products"
+msgstr ""
+
+#: templates/admin/settings.php:425
+msgid "1 variation"
+msgstr ""
+
+#: templates/admin/settings.php:427
+msgid "%d variations"
+msgstr ""
+
+#: templates/admin/settings.php:432
+msgid "1 option"
+msgstr ""
+
+#: templates/admin/settings.php:434
+msgid "%d options"
+msgstr ""
+
+#: templates/admin/settings.php:439
+msgid "1 delivery"
+msgstr ""
+
+#: templates/admin/settings.php:441
+msgid "%d deliveries"
+msgstr ""
+
+#: templates/admin/settings.php:462
+msgid "Replace"
+msgstr ""
+
+#: templates/admin/settings.php:483
+msgid "Replace every occurrence of rate {from}% with {to}% ?"
+msgstr ""
+
+#: templates/admin/settings.php:484
+msgid "Enter a valid rate (0-100) different from the current one."
+msgstr ""
+
+#: templates/admin/settings.php:520
+msgid "Confirmation — Order registered"
+msgstr ""
+
+#: templates/admin/settings.php:521
+msgid "Cancellation — Order cancelled"
+msgstr ""
+
+#: templates/admin/settings.php:524
+msgid "Title"
+msgstr ""
+
+#: templates/admin/settings.php:525
+#: templates/admin/settings.php:1879
+msgid "Text"
+msgstr ""
+
+#: templates/admin/settings.php:53
+msgid "Age verification is now handled by the dedicated « Pay4All Age » plugin. It handles ID front/back photos, selfies, the cross-device QR flow, AES-256-GCM encryption and the decrypted-photo view from the WooCommerce order screen."
+msgstr ""
+
+#: templates/admin/settings.php:533
+msgid "Numbering & status"
+msgstr ""
+
+#: templates/admin/settings.php:536
+msgid "Prefix"
+msgstr ""
+
+#: templates/admin/settings.php:538
+msgid "Example: P4ALL-2026-000001"
+msgstr ""
+
+#: templates/admin/settings.php:541
+msgid "Include year"
+msgstr ""
+
+#: templates/admin/settings.php:545
+msgid "Starting number"
+msgstr ""
+
+#: templates/admin/settings.php:549
+msgid "Default status"
+msgstr ""
+
+#: templates/admin/settings.php:559
+msgid "Allow deletion"
+msgstr ""
+
+#: templates/admin/settings.php:560
+msgid "Allow manual deletion of orders"
+msgstr ""
+
+#: templates/admin/settings.php:566
+msgid "Post-order messages"
+msgstr ""
+
+#: templates/admin/settings.php:568
+msgid "Customize the title and text displayed on the form page after a confirmed or cancelled order, in each enabled language."
+msgstr ""
+
+#: templates/admin/settings.php:57
+msgid "Discover Pay4All Age on pay4all.net"
+msgstr ""
+
+#: templates/admin/settings.php:570
+msgid "Available variable:"
+msgstr ""
+
+#: templates/admin/settings.php:571
+msgid "replaced by the order number in bold."
+msgstr ""
+
+#: templates/admin/settings.php:61
+msgid "A single active Pay4All licence on your domain unlocks every Pay4All plugin (Shop, Age, Stripe, TWINT)."
+msgstr ""
+
+#: templates/admin/settings.php:634
+msgid "Daily opening hours"
+msgstr ""
+
+#: templates/admin/settings.php:636
+msgid "For each day of the week, tick « Closed » or add one or more time slots (e.g. 07:00 - 10:00, 14:00 - 17:00). Empty slots or slots whose end time is ≤ start time are ignored on save."
+msgstr ""
+
+#: templates/admin/settings.php:674
+#: templates/admin/settings.php:675
+#: templates/admin/settings.php:778
+#: templates/admin/settings.php:779
+msgid "Supprimer la tranche"
+msgstr ""
+
+#: templates/admin/settings.php:683
+msgid "Add a time slot"
+msgstr ""
+
+#: templates/admin/settings.php:692
+msgid "Slots and lead time"
+msgstr ""
+
+#: templates/admin/settings.php:696
+msgid "Deliverable every"
+msgstr ""
+
+#: templates/admin/settings.php:704
+msgid "%d minutes"
+msgstr ""
+
+#: templates/admin/settings.php:71
+msgid "These settings are shared with the dedicated « Pay4All Age » plugin — you can also edit them from %s."
+msgstr ""
+
+#: templates/admin/settings.php:710
+msgid "Interval offered to the customer in the slot list, within each configured time range."
+msgstr ""
+
+#: templates/admin/settings.php:716
+msgid "Order lead time"
+msgstr ""
+
+#: templates/admin/settings.php:725
+msgid "hours"
+msgstr ""
+
+#: templates/admin/settings.php:727
+msgid "Minimum number of hours between the order and the picked slot. Prevents the customer from ordering for a slot too close."
+msgstr ""
+
+#: templates/admin/settings.php:73
+msgid "Pay4All AGE › Settings"
+msgstr ""
+
+#: templates/admin/settings.php:737
+msgid "Choose a single date or a date range, then click Add. Each entry appears below as a tag with a delete button."
+msgstr ""
+
+#: templates/admin/settings.php:745
+msgid "To (optional)"
+msgstr ""
+
+#: templates/admin/settings.php:749
+msgid "Add"
+msgstr ""
+
+#: templates/admin/settings.php:844
+msgid "Aucune date. Utilisez le formulaire ci-dessus pour en ajouter."
+msgstr ""
+
+#: templates/admin/settings.php:945
+msgid "No postal code. Delivery everywhere."
+msgstr ""
+
+#: templates/admin/settings.php:95
+msgid "The « Pay4All Age » plugin seems installed but inactive. Activate it from the Plugins page to configure age verification."
+msgstr ""
+
+#: templates/admin/settings.php:99
+msgid "Open the Plugins page"
+msgstr ""
+
+#: templates/emails/admin-new-order.php:101
+#: templates/emails/customer-new-order.php:151
+msgid "The Swiss solution to sell online, simply."
+msgstr ""
+
+#: templates/emails/admin-new-order.php:81
+msgid "Age verification:"
+msgstr ""
+
+#: templates/emails/admin-new-order.php:82
+msgid "Please review the photos attached to the order."
+msgstr ""
+
+#: templates/emails/admin-new-order.php:90
+msgid "View the order"
+msgstr ""
+
+#: templates/emails/customer-new-order.php:124
+msgid "Downloads"
+msgstr ""
+
+#: templates/emails/customer-new-order.php:126
+msgid "Links valid for 60 days after your order."
+msgstr ""
+
+#: templates/emails/customer-new-order.php:67
+msgid "Scheduled delivery"
+msgstr ""
+
+#: templates/emails/customer-new-order.php:86
+msgid "Your tickets"
+msgstr ""
+
+#: templates/emails/customer-new-order.php:88
+msgid "Show the QR code at the entrance. One QR code = one seat."
+msgstr ""
+
+#: templates/pdf/invoice.php:179
+msgid "Invoice #"
+msgstr ""
+
+#: templates/pdf/invoice.php:180
+msgid "Delivery note #"
+msgstr ""
+
+#: templates/shortcode.php:188
+msgid "No products are associated with this form."
+msgstr ""
+
+#: templates/shortcode.php:290
+msgid "Enlarge photo"
+msgstr ""
+
+#: templates/shortcode.php:381
+msgid "optional"
+msgstr ""
+
+#: templates/shortcode.php:389
+#: templates/shortcode.php:439
+msgid "Choose an option"
+msgstr ""
+
+#: templates/shortcode.php:425
+#: templates/shortcode.php:476
+msgid "out of stock"
+msgstr ""
+
+#: templates/shortcode.php:661
+msgid "Your contact details"
+msgstr ""
+
+#: templates/shortcode.php:697
+msgid "— Choose —"
+msgstr ""
+
+#: templates/shortcode.php:716
+msgid "read"
+msgstr ""
+
+#: templates/shortcode.php:773
+msgid "Remember my information for my next order"
+msgstr ""
+
+#: templates/shortcode.php:896
+msgid "Choisir une date"
+msgstr ""
+
+#: templates/shortcode.php:967
+msgid "Summary"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "You pay at pickup."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "You pay on delivery."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Pay by bank transfer to the account below. Please include your order number in the reference.\nBeneficiary: Your company Ltd.\nIBAN: CH00 0000 0000 0000 0000 0\nBIC / SWIFT: XXXXXXXX"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Pay your order right away with the TWINT app."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Pay securely with your credit card. You will be redirected to a secure payment page."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Thank you for your order!"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Your order {order_number} has been registered. You will receive a confirmation email shortly."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Order cancelled"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Your order {order_number} has been cancelled. You can start over by filling in the form again."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "[{site_name}] New order {order_number}"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "New order {order_number}"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "A new order has just been placed on your site."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "[{site_name}] Confirmation of your order {order_number}"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Thank you for your order {order_number}"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Hello {customer_firstname},\nWe have received your order. Here is your summary:"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Thank you for your trust."
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "[{site_name}] Did you forget something?"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Hello {customer_firstname},\nYou started an order on {site_name} a few days ago but didn't complete it.\nYour cart is still here:"
+msgstr ""
+
+#: src/Admin/Settings/Schema.php (B1 default)
+msgid "Recover my cart"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Languages and countries"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Countries enabled"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Tick the countries in which you commercialize. The country picker on your forms will only show ticked countries. Leave everything unticked to offer all 249 countries."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Select all"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Clear"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Country list unavailable - please redeploy the plugin."
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php
+msgid "Delivery to certain countries"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php
+msgid "Restrict this mode to certain countries"
+msgstr ""
+
+#: src/Admin/Products/MetaBoxes.php
+msgid "This mode will only be visible on the form when the customer picks one of the ticked countries. Nothing ticked = no restriction (visible everywhere). Useful to run one delivery for France and another for Switzerland, for example."
+msgstr ""
+
+#: src/Frontend/Form.php
+msgid "Country picker"
+msgstr ""
+
+#: src/Frontend/Form.php
+msgid "Default field, cannot be deleted."
+msgstr ""
+
+#: src/Frontend/Form.php
+msgid "Your country is not served by this delivery mode."
+msgstr ""
+
+#: src/Services/Validator.php
+msgid "\"%s\" must be a country from the allowed list."
+msgstr ""
+
+#: src/Services/Mailer.php
+msgid "Your information"
+msgstr ""
+
+#: src/Services/Mailer.php
+msgid "Postal code"
+msgstr ""
+
+#: src/Services/Mailer.php
+msgid "Reminder:"
+msgstr ""
+
+#: src/Services/Mailer.php
+msgid "Remember to enable this delivery mode in your form (Forms > edit form > Deliveries block)."
+msgstr ""
+
+#: src/Admin/Forms/Builder.php
+#: src/Frontend/FormPreview.php
+msgid "Preview"
+msgstr ""
+
+#: src/Frontend/FormPreview.php
+msgid "Preview - %s"
+msgstr ""
+
+#: src/Frontend/FormPreview.php
+msgid "Private view - not visible to visitors."
+msgstr ""
+
+#: src/Frontend/FormPreview.php
+msgid "You do not have permission to preview this form."
+msgstr ""
+
+#: src/Frontend/FormPreview.php
+msgid "Invalid or expired preview link."
+msgstr ""
+
+#: src/Frontend/FormPreview.php
+msgid "Form not found."
+msgstr ""
+
+#: src/Admin/Forms/ListTable.php
+msgid "New orders"
+msgstr ""
+
+#: src/Admin/Forms/ListTable.php
+msgid "Completed orders"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Customers"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Search (email, name, phone)"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "No customers to display."
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Delete selection"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Opt-out promo"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Source"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Created"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Select %s"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Opt-out of promotions"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Delete this customer?"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Delete the selected customers permanently?"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Import customers"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "One line per customer. Format: email, first name, last name, phone, language (fr / de / it / en, optional). Separate with commas. The header row is ignored automatically. Existing emails are updated."
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Import"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "I certify that these people are already customers of %s."
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Import refused: you must tick the attestation before importing."
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Import complete: %1$d new, %2$d updated, %3$d skipped."
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "%d customer stored."
+msgid_plural "%d customers stored."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Customers/Page.php
+msgid "%d customer deleted."
+msgid_plural "%d customers deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Forms/Builder.php
+msgid "Contact-details field types"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php
+msgid "Standard field types"
+msgstr ""
+
+#: src/Admin/Forms/Builder.php
+msgid "This field cannot be deleted."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Save mailing settings"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Estimated 24h throughput"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "%s e-mails / 24h"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "This volume exceeds 500 e-mails per 24h. Most shared hosts and free SMTP relays cap outgoing mail at 500/day."
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "ID"
+msgstr ""
+
+#: src/Admin/Customers/Page.php
+msgid "Mailing opt-out"
+msgstr ""
+
+#: src/Frontend/Assets.php
+msgid "We do not deliver to this address. Change your postal code or country to see available delivery methods."
+msgstr ""

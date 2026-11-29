@@ -1,0 +1,190 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+
+.partial-capture-display {
+	display: block !important;
+}
+
+#progress {
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+	z-index: 9999;
+	background-color: #00000138;
+	opacity: 1;
+	display: none;
+  }
+  #loader-inner {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+  }
+  #loader {
+	display: inline-block;
+	border: 16px solid var(--whiteSmoke);
+	border-radius: 50%;
+	border-top: 16px solid var(--cyanBlue);
+	width: 120px;
+	height: 120px;
+	-webkit-animation: spin 2s linear infinite;
+	animation: spin 2s linear infinite;
+  }
+
+a.button.wc-action-button.wc-action-button-complete.complete, a.button.wc-action-button.wc-action-button-processing.processing
+{
+	display:none;
+}
+ 
+.visa-acceptance-solutions-wc-payment-gateway-renewal-status-inactive {
+	font-size:1.4em;
+	display:block;
+	text-indent:-9999px;
+	position:relative;
+	height:1em;
+	width:1em;
+	cursor:pointer
+}
+
+.visa-acceptance-solutions-wc-payment-gateway-renewal-status-inactive:before {
+	line-height:1;
+	margin:0;
+	position:absolute;
+	width:100%;
+	height:100%;
+	content:"\e016";
+	color:#ffba00;
+	font-family:WooCommerce;
+	font-weight:400;
+	font-variant:normal;
+	text-transform:none;
+	-webkit-font-smoothing:antialiased;
+	text-indent:0;
+	top:0;
+	left:0;
+	text-align:center
+}
+/* Partial Capture - Minimal overrides */
+#partial-capture-button {
+	margin-left: 5px;
+}
+
+.capture-qty {
+	width: 70px;
+	text-align: center;
+}
+
+/* Disabled capture button styling */
+.do-api-capture:disabled,
+.do-api-capture.disabled {
+	opacity: 0.5;
+	cursor: not-allowed !important;
+	background-color: #cccccc !important;
+	border-color: #cccccc !important;
+	color: #666666 !important;
+}
+/* Webhook Management Table */
+
+@keyframes spin {
+	from { transform: rotate(0deg); }
+	to { transform: rotate(360deg); }
+}
+
+.dashicons.spin {
+	animation: spin 1s linear infinite;
+}
+
+.vas-webhooks-table {
+	width: 100%;
+	max-width: 900px;
+	margin-top: 10px;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.vas-webhooks-table thead {
+	background: #f9f9f9;
+}
+
+.vas-webhooks-table th {
+	padding: 12px 15px;
+	font-weight: 600;
+	text-align: left;
+	border-bottom: 2px solid #ccd0d4;
+	color: #1d2327;
+}
+
+.vas-webhooks-table td {
+	padding: 12px 15px;
+	border-bottom: 1px solid #f0f0f1;
+	vertical-align: top;
+}
+
+.vas-webhooks-table tbody tr:last-child td {
+	border-bottom: none;
+}
+
+.vas-webhooks-table tbody tr:hover {
+	background-color: #f9f9f9;
+}
+
+.vas-webhook-product {
+	width: 25%;
+	font-weight: 500;
+	color: #2271b1;
+}
+
+.vas-webhook-events {
+	width: 55%;
+	line-height: 1.6;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.vas-webhook-action {
+	width: 20%;
+	text-align: center;
+}
+
+.vas-delete-webhook {
+	background: #dc3232;
+	border-color: #ba2121;
+	color: #fff;
+	padding: 6px 16px;
+	font-size: 13px;
+	border-radius: 3px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.vas-delete-webhook:hover {
+	background: #ba2121;
+	border-color: #a01919;
+	color: #fff;
+}
+
+.vas-delete-webhook:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+	background: #dc3232;
+}
+
+.vas-no-webhooks {
+	padding: 15px 20px;
+	background: #f9f9f9;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	color: #646970;
+	margin: 10px 0;
+	font-style: italic;
+}
+
+.notice.vas-webhook-notice {
+	margin: 15px 0 2px;
+}

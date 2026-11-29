@@ -1,0 +1,14 @@
+/** Checkout */
+#payment .payment_method_twnt_twint > label {
+  display: inline !important;
+}
+
+.wc_payment_method.payment_method_twnt_twint img {
+  width: auto;
+  height: 100%;
+  max-height: 30px;
+}
+
+.twnt_tw_hidden {
+  display: none;
+}

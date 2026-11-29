@@ -1,0 +1,31 @@
+﻿services:
+  wordpress:
+    image: wordpress:7.1.3-php8.3-apache
+    container_name: spicyhof-local
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wpuser
+      WORDPRESS_DB_PASSWORD: local_dev_password
+      WORDPRESS_DB_NAME: spicyhof_local
+    volumes:
+      - /home/mohammed/spicyhof-local/wp-content:/var/www/html/wp-content
+    depends_on:
+      - db
+
+  db:
+    image: mariadb:10.11
+    container_name: spicyhof-db
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: spicyhof_local
+      MARIADB_USER: wpuser
+      MARIADB_PASSWORD: local_dev_password
+      MARIADB_ROOT_PASSWORD: local_root_password
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:
