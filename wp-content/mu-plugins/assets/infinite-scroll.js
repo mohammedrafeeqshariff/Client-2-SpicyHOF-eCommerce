@@ -26,10 +26,18 @@
         document.body.classList.add('spicyhof-infinite-active');
         pagination.classList.add('spicyhof-hidden');
 
-        // Build status wrapper
+        // Build status wrapper with explicit single-state control
         const statusWrap = document.createElement('div');
         statusWrap.className = 'spicyhof-infinite-status';
         statusWrap.id = 'spicyhof-infinite-status';
+        statusWrap.setAttribute('data-state', 'idle');
+
+        function setStatusState(state) {
+            statusWrap.setAttribute('data-state', state);
+            loadingEl.style.display = state === 'loading' ? 'inline-flex' : 'none';
+            retryBtn.style.display = state === 'error' ? 'inline-flex' : 'none';
+            endEl.style.display = state === 'done' ? 'inline-flex' : 'none';
+        }
 
         const loadingEl = document.createElement('div');
         loadingEl.className = 'spicyhof-infinite-loading';
@@ -75,12 +83,7 @@
             if (sentinel && sentinel.parentNode) {
                 sentinel.remove();
             }
-            if (loadingEl && loadingEl.parentNode) {
-                loadingEl.remove();
-            }
-            if (retryBtn && retryBtn.parentNode) {
-                retryBtn.remove();
-            }
+            setStatusState('done');
         }
 
         function updateResultCount() {
@@ -118,8 +121,8 @@
             }
 
             isLoading = true;
-            loadingEl.style.display = 'inline-flex';
-            retryBtn.style.display = 'none';
+            let hasError = false;
+            setStatusState('loading');
 
             fetch(nextPageUrl)
                 .then(res => {
@@ -181,14 +184,15 @@
                 })
                 .catch(err => {
                     if (isDone) return;
+                    hasError = true;
                     console.error('SpicyHOF infinite scroll fetch error:', err);
-                    retryBtn.style.display = 'inline-flex';
+                    setStatusState('error');
                 })
                 .finally(() => {
-                    if (loadingEl && loadingEl.parentNode && !isDone) {
-                        loadingEl.style.display = 'none';
-                    }
                     isLoading = false;
+                    if (!isDone && !hasError) {
+                        setStatusState('idle');
+                    }
                 });
         }
 

@@ -1,0 +1,504 @@
+/* ==========================================================================
+   SpicyHOF Custom Redesign Footer Styles
+   ========================================================================== */
+
+#colophon.spicyhof-footer {
+    position: relative !important;
+    overflow: hidden !important;
+    background: linear-gradient(180deg, #ffccd6 0%, #ffd8e0 100%) !important;
+    background-image: linear-gradient(180deg, #ffccd6 0%, #ffd8e0 100%) !important;
+    border-top: 1px solid rgba(214, 20, 39, 0.08) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #2b2b2b !important;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+/* Decorative Botanical Leaves */
+.spicyhof-footer-leaf {
+    position: absolute !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    z-index: 2 !important;
+    height: auto !important;
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.14)) !important;
+}
+
+.spicyhof-footer-leaf-tr {
+    top: -12px !important;
+    right: -18px !important;
+    width: 195px !important;
+    transform: rotate(-14deg) !important;
+}
+
+.spicyhof-footer-leaf-bl {
+    bottom: 62px !important;
+    left: 22px !important;
+    width: 138px !important;
+    transform: rotate(14deg) !important;
+    z-index: 2 !important;
+}
+
+.spicyhof-footer-leaf-accent {
+    bottom: 54px !important;
+    left: -38px !important;
+    width: 156px !important;
+    transform: rotate(30deg) !important;
+    z-index: 2 !important;
+}
+
+/* Faint Pink Shopping Cart Watermark */
+.spicyhof-footer-cart {
+    position: absolute !important;
+    right: 24px !important;
+    bottom: 132px !important;
+    width: 66px !important;
+    height: 58px !important;
+    color: rgba(218, 60, 82, 0.34) !important;
+    transform: rotate(-8deg) !important;
+    pointer-events: none !important;
+    z-index: 2 !important;
+}
+
+.spicyhof-footer-cart svg {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+}
+
+/* Main Footer Content Area */
+.spicyhof-footer-main {
+    position: relative !important;
+    z-index: 4 !important;
+    padding: 46px 0 18px 0 !important;
+}
+
+.spicyhof-footer-container {
+    max-width: min(92vw, 1440px) !important;
+    margin: 0 auto !important;
+    padding: 0 24px !important;
+}
+
+.spicyhof-footer-grid {
+    display: grid !important;
+    grid-template-columns: 1.45fr 0.9fr 1.05fr 1.15fr !important;
+    gap: 0 !important;
+    align-items: start !important;
+}
+
+.spicyhof-footer-col {
+    position: relative !important;
+    padding: 4px 28px !important;
+}
+
+.spicyhof-footer-col:first-child {
+    padding-left: 0 !important;
+}
+
+.spicyhof-footer-col:last-child {
+    padding-right: 0 !important;
+}
+
+.spicyhof-footer-col:not(:last-child)::after {
+    content: "" !important;
+    position: absolute !important;
+    right: 0 !important;
+    top: 6px !important;
+    bottom: 8px !important;
+    width: 1px !important;
+    background: linear-gradient(180deg, rgba(205, 115, 130, 0.25) 0%, rgba(205, 115, 130, 0.14) 100%) !important;
+}
+
+/* Column 1: Brand, About & Social Circles */
+.spicyhof-footer-brand-head {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+    margin-bottom: 14px !important;
+}
+
+.spicyhof-footer-logo-link {
+    display: inline-block !important;
+    flex-shrink: 0 !important;
+    line-height: 1 !important;
+}
+
+.spicyhof-footer-logo {
+    width: 108px !important;
+    max-width: 108px !important;
+    height: auto !important;
+    display: block !important;
+    object-fit: contain !important;
+}
+
+.spicyhof-footer-brand-titles {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.spicyhof-footer-brand-name {
+    margin: 0 0 4px 0 !important;
+    padding: 0 !important;
+    font-family: Inter, sans-serif !important;
+    font-size: 27px !important;
+    font-weight: 800 !important;
+    color: #9f0c1b !important;
+    letter-spacing: -0.3px !important;
+    line-height: 1.15 !important;
+}
+
+.spicyhof-footer-brand-sub {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-style: italic !important;
+    font-size: 15px !important;
+    color: #c81e31 !important;
+}
+
+.spicyhof-footer-brand-sub::before,
+.spicyhof-footer-brand-sub::after {
+    content: "" !important;
+    flex: 1 1 32px !important;
+    height: 1px !important;
+    background: rgba(200, 30, 49, 0.35) !important;
+    max-width: 46px !important;
+}
+
+.spicyhof-footer-about {
+    margin: 0 0 18px 0 !important;
+    font-size: 13.8px !important;
+    line-height: 1.6 !important;
+    color: #2b2b2b !important;
+    max-width: 410px !important;
+}
+
+.spicyhof-footer-socials {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.spicyhof-footer-socials a {
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 50% !important;
+    background: linear-gradient(180deg, #df1f33 0%, #b30d1e 100%) !important;
+    color: #ffffff !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 15px !important;
+    text-decoration: none !important;
+    box-shadow: 0 3px 8px rgba(179, 13, 30, 0.25) !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+.spicyhof-footer-socials a:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 5px 12px rgba(179, 13, 30, 0.35) !important;
+    color: #ffffff !important;
+}
+
+/* Red Capsule Section Headings */
+.spicyhof-footer-pill-head {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: linear-gradient(180deg, #df1e32 0%, #b30c1d 100%) !important;
+    color: #ffffff !important;
+    border-radius: 999px !important;
+    padding: 7px 20px 7px 14px !important;
+    margin-bottom: 18px !important;
+    box-shadow: 0 3px 10px rgba(179, 12, 29, 0.22) !important;
+}
+
+.spicyhof-pill-icon {
+    width: 22px !important;
+    height: 22px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 14px !important;
+    color: #ffffff !important;
+}
+
+.spicyhof-footer-pill-head h3 {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: Inter, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+}
+
+/* WordPress Widget Menus Inside Columns 2 & 3 */
+.spicyhof-footer-menu-wrap .widget {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+}
+
+.spicyhof-footer-menu-wrap .widget-title,
+.spicyhof-footer-menu-wrap h2.widget-title {
+    display: none !important;
+}
+
+.spicyhof-footer-menu-wrap ul.menu {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 13px !important;
+}
+
+.spicyhof-footer-menu-wrap ul.menu li {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+}
+
+.spicyhof-footer-menu-wrap ul.menu li a {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 11px !important;
+    font-size: 14.5px !important;
+    font-weight: 500 !important;
+    color: #242424 !important;
+    text-decoration: none !important;
+    line-height: 1.35 !important;
+    transition: color 0.15s ease, transform 0.15s ease !important;
+}
+
+.spicyhof-footer-menu-wrap ul.menu li a::before {
+    content: "\203A" !important;
+    width: 22px !important;
+    height: 22px !important;
+    border-radius: 50% !important;
+    background: rgba(223, 30, 50, 0.12) !important;
+    color: #c81428 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    padding-bottom: 2px !important;
+    flex-shrink: 0 !important;
+    transition: background-color 0.15s ease, color 0.15s ease !important;
+}
+
+.spicyhof-footer-menu-wrap ul.menu li a:hover {
+    color: #c81428 !important;
+    transform: translateX(3px) !important;
+}
+
+.spicyhof-footer-menu-wrap ul.menu li a:hover::before {
+    background: #c81428 !important;
+    color: #ffffff !important;
+}
+
+/* Column 4: Store Address & Photo Card */
+.spicyhof-footer-address {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+    margin-bottom: 14px !important;
+}
+
+.spicyhof-pin-icon {
+    color: #cc1426 !important;
+    font-size: 18px !important;
+    line-height: 1.3 !important;
+    flex-shrink: 0 !important;
+    margin-top: 1px !important;
+}
+
+.spicyhof-footer-address p {
+    margin: 0 !important;
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+    color: #262626 !important;
+    font-weight: 500 !important;
+}
+
+.spicyhof-footer-store-card {
+    display: block !important;
+    width: 100% !important;
+    max-width: 280px !important;
+    border: 4px solid #ffffff !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16) !important;
+    background: #ffffff !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.spicyhof-footer-store-card:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22) !important;
+}
+
+.spicyhof-footer-store-card img {
+    width: 100% !important;
+    height: 132px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+/* Layered Wave Transition */
+.spicyhof-footer-wave {
+    position: relative !important;
+    z-index: 3 !important;
+    width: 100% !important;
+    height: 76px !important;
+    margin-top: -12px !important;
+    line-height: 0 !important;
+    pointer-events: none !important;
+}
+
+.spicyhof-footer-wave svg {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+}
+
+/* Solid Deep Crimson Bottom Bar */
+.spicyhof-footer-bottom {
+    position: relative !important;
+    z-index: 4 !important;
+    background: linear-gradient(90deg, #b80c1c 0%, #cf1426 50%, #a80918 100%) !important;
+    margin-top: -2px !important;
+    padding: 8px 0 18px 0 !important;
+    color: #ffffff !important;
+}
+
+.spicyhof-footer-bottom-inner {
+    max-width: min(92vw, 1440px) !important;
+    margin: 0 auto !important;
+    padding: 0 74px 0 24px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 20px !important;
+}
+
+.spicyhof-footer-copy {
+    font-size: 13.5px !important;
+    font-weight: 400 !important;
+    color: rgba(255, 255, 255, 0.94) !important;
+    white-space: nowrap !important;
+}
+
+.spicyhof-footer-tagline {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 14px !important;
+    flex: 1 1 auto !important;
+}
+
+.spicyhof-footer-tagline::before,
+.spicyhof-footer-tagline::after {
+    content: "" !important;
+    width: 68px !important;
+    height: 1px !important;
+    background: rgba(255, 255, 255, 0.4) !important;
+}
+
+.spicyhof-footer-tagline span {
+    font-family: "Dancing Script", Georgia, cursive !important;
+    font-size: 22px !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    letter-spacing: 0.3px !important;
+    white-space: nowrap !important;
+}
+
+.spicyhof-footer-payments {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding-left: 18px !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.28) !important;
+    flex-shrink: 0 !important;
+}
+
+.spicyhof-pay-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 28px !important;
+    width: 48px !important;
+    background: #ffffff !important;
+    border-radius: 5px !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16) !important;
+    overflow: hidden !important;
+}
+
+.spicyhof-pay-badge.spicyhof-pay-twint,
+.spicyhof-pay-badge.spicyhof-pay-paypal {
+    width: 64px !important;
+}
+
+.spicyhof-pay-badge svg {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+}
+
+/* Responsive Tablet & Mobile */
+@media (max-width: 1100px) {
+    .spicyhof-footer-grid {
+        grid-template-columns: 1.2fr 1fr !important;
+        row-gap: 32px !important;
+    }
+
+    .spicyhof-footer-col:nth-child(2)::after {
+        display: none !important;
+    }
+
+    .spicyhof-footer-bottom-inner {
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+    .spicyhof-footer-payments {
+        border-left: none !important;
+        padding-left: 0 !important;
+    }
+}
+
+@media (max-width: 680px) {
+    .spicyhof-footer-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .spicyhof-footer-col {
+        padding: 0 !important;
+    }
+
+    .spicyhof-footer-col::after {
+        display: none !important;
+    }
+
+    .spicyhof-footer-leaf-tr {
+        width: 130px !important;
+    }
+
+    .spicyhof-footer-leaf-bl,
+    .spicyhof-footer-leaf-accent,
+    .spicyhof-footer-cart {
+        display: none !important;
+    }
+
+    .spicyhof-footer-tagline::before,
+    .spicyhof-footer-tagline::after {
+        width: 28px !important;
+    }
+}

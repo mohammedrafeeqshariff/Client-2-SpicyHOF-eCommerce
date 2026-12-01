@@ -23,9 +23,27 @@ nav.woocommerce-pagination.spicyhof-hidden,
     clear: both !important;
 }
 
+/* Hide all status indicators unless their explicit state is active */
+.spicyhof-infinite-loading,
+.spicyhof-infinite-end,
+.spicyhof-infinite-retry {
+    display: none !important;
+}
+
+.spicyhof-infinite-status[data-state="loading"] .spicyhof-infinite-loading {
+    display: inline-flex !important;
+}
+
+.spicyhof-infinite-status[data-state="error"] .spicyhof-infinite-retry {
+    display: inline-flex !important;
+}
+
+.spicyhof-infinite-status[data-state="done"] .spicyhof-infinite-end {
+    display: inline-flex !important;
+}
+
 /* Loading badge */
 .spicyhof-infinite-loading {
-    display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
     gap: 12px !important;
@@ -63,7 +81,6 @@ nav.woocommerce-pagination.spicyhof-hidden,
 
 /* End of Catalog Badge */
 .spicyhof-infinite-end {
-    display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
     gap: 8px !important;
@@ -80,7 +97,6 @@ nav.woocommerce-pagination.spicyhof-hidden,
 
 /* Retry Button */
 .spicyhof-infinite-retry {
-    display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
     padding: 10px 22px !important;

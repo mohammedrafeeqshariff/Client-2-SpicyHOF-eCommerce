@@ -23,6 +23,21 @@ function spicyhof_optimize_products_per_page( $cols ) {
 }
 
 /**
+ * 1b. Display 5 columns across WooCommerce shop, category, taxonomy, and product search archives.
+ */
+add_filter( 'loop_shop_columns', 'spicyhof_archive_loop_columns', 99 );
+function spicyhof_archive_loop_columns( $cols ) {
+    if ( is_admin() ) {
+        return $cols;
+    }
+    $is_listing = ( function_exists( 'is_shop' ) && is_shop() )
+        || ( function_exists( 'is_product_taxonomy' ) && is_product_taxonomy() )
+        || ( is_search() && ( 'product' === get_query_var( 'post_type' ) || ( function_exists( 'is_woocommerce' ) && is_woocommerce() ) ) );
+
+    return $is_listing ? 5 : $cols;
+}
+
+/**
  * 2. Enqueue Infinite Scroll script and styles on WooCommerce product archives.
  */
 add_action( 'wp_enqueue_scripts', 'spicyhof_enqueue_infinite_scroll_assets', 30 );

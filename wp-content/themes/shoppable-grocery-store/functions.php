@@ -29,8 +29,17 @@ if ( ! function_exists( 'shoppable_grocery_store_enqueue_styles' ) ) :
 //review check
 	    wp_enqueue_style(
             'shoppable-grocery-store-google-fonts',
-            wptt_get_webfont_url( "https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" ),
+            wptt_get_webfont_url( "https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" ),
             false
+        );
+
+        $footer_css_path = get_stylesheet_directory() . '/assets/css/spicyhof-footer.css';
+        $footer_css_ver  = file_exists( $footer_css_path ) ? filemtime( $footer_css_path ) : '1.0.0';
+        wp_enqueue_style(
+            'spicyhof-footer-style',
+            get_stylesheet_directory_uri() . '/assets/css/spicyhof-footer.css',
+            array( 'shoppable-grocery-store-style-parent' ),
+            $footer_css_ver
         );
 
 

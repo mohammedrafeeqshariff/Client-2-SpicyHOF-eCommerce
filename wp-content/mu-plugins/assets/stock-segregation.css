@@ -706,39 +706,173 @@ li.wc-block-grid__product:hover,
    8. MODERN HEADER & STICKY NAVBAR REDESIGN (PINK, VIBRANT RED, CREAM & GOLD PALETTE)
    ========================================================================== */
 
-/* 0. Top Announcement Bar: Warm Cream/Peach Gradient, Red Text, Scrolls Away Naturally */
-.notification-bar,
-.notification-bar.sticky,
-.notification-bar.mobile-sticky {
-    position: static !important;
+/* 0. Top Announcement Bar: Warm Cream/Peach Parchment, Leaves, Megaphone, 20% OFF Badge & CTA */
+.notification-bar.spicyhof-promo-bar,
+.notification-bar.spicyhof-promo-bar.sticky,
+.notification-bar.spicyhof-promo-bar.mobile-sticky {
+    position: relative !important;
+    overflow: hidden !important;
     top: auto !important;
     transform: none !important;
-    z-index: 1 !important;
-    background: linear-gradient(90deg, #fef5e7 0%, #fffbf0 50%, #fef5e7 100%) !important;
-    background-color: #fef5e7 !important;
-    border-bottom: 1px solid rgba(214, 20, 39, 0.1) !important;
-    padding: 8px 0 !important;
-    min-height: 40px !important;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03) !important;
+    z-index: 10 !important;
+    background: linear-gradient(90deg, #ffefd4 0%, #fffaf0 30%, #fff7e6 72%, #ffeed1 100%) !important;
+    background-color: #fff6e5 !important;
+    border-bottom: 1px solid rgba(214, 120, 45, 0.16) !important;
+    padding: 7px 0 !important;
+    min-height: 46px !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04) !important;
+    display: flex !important;
+    align-items: center !important;
 }
 
-.notification-bar .container {
+.notification-bar.spicyhof-promo-bar .container {
     max-width: 98% !important;
     width: 98% !important;
-    padding: 0 15px !important;
+    padding: 0 135px 0 65px !important;
+    position: relative !important;
+    z-index: 2 !important;
 }
 
-.notification-bar .notification-content {
-    color: #c61f31 !important;
+.spicyhof-promo-wrap {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.25 !important;
+}
+
+.spicyhof-promo-megaphone {
+    display: inline-flex !important;
+    align-items: center !important;
+    width: 28px !important;
+    height: 24px !important;
+    flex-shrink: 0 !important;
+    transform: rotate(-8deg) !important;
+}
+
+.spicyhof-promo-megaphone svg {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+}
+
+.spicyhof-promo-dear {
+    color: #c8321b !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    letter-spacing: -0.1px !important;
+}
+
+.spicyhof-promo-sparkle {
+    color: #849257 !important;
+    font-size: 13px !important;
+    letter-spacing: 1px !important;
+    user-select: none !important;
+}
+
+.spicyhof-promo-offer {
+    color: #1f2937 !important;
+    font-weight: 500 !important;
+    font-size: 15.5px !important;
+}
+
+.spicyhof-promo-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: linear-gradient(180deg, #e21a2e 0%, #bf0d1f 100%) !important;
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    font-size: 14.5px !important;
+    padding: 4px 12px !important;
+    border-radius: 999px !important;
+    box-shadow: 0 2px 6px rgba(191, 13, 31, 0.28) !important;
+    letter-spacing: 0.2px !important;
+    line-height: 1.15 !important;
+}
+
+.spicyhof-promo-cta {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    background: linear-gradient(180deg, #e11d31 0%, #bd0e20 100%) !important;
+    color: #ffffff !important;
     font-weight: 600 !important;
     font-size: 13.5px !important;
-    letter-spacing: 0.2px !important;
-    overflow: visible !important;
+    padding: 6px 15px !important;
+    border-radius: 999px !important;
+    text-decoration: none !important;
+    box-shadow: 0 2px 8px rgba(189, 14, 32, 0.26) !important;
+    margin-left: 4px !important;
+    line-height: 1.15 !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease !important;
 }
 
-.notification-bar .notification-content span,
-.notification-bar .notification-content marquee {
-    color: #c61f31 !important;
+.spicyhof-promo-cta:hover,
+.spicyhof-promo-cta:focus {
+    color: #ffffff !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 10px rgba(189, 14, 32, 0.34) !important;
+}
+
+.spicyhof-promo-leaf {
+    position: absolute !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    z-index: 1 !important;
+    height: auto !important;
+}
+
+.spicyhof-promo-leaf-left {
+    left: -10px !important;
+    bottom: -4px !important;
+    width: 112px !important;
+    transform: rotate(36deg) !important;
+}
+
+.spicyhof-promo-leaf-right {
+    right: 14% !important;
+    bottom: -4px !important;
+    width: 72px !important;
+    transform: rotate(-14deg) !important;
+}
+
+.spicyhof-promo-close {
+    position: absolute !important;
+    right: 118px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: transparent !important;
+    border: none !important;
+    color: #475569 !important;
+    font-size: 20px !important;
+    line-height: 1 !important;
+    padding: 4px 6px !important;
+    cursor: pointer !important;
+    z-index: 3 !important;
+}
+
+.spicyhof-promo-close:hover {
+    color: #111827 !important;
+}
+
+@media (max-width: 767px) {
+    .notification-bar.spicyhof-promo-bar .container {
+        padding: 0 36px 0 12px !important;
+    }
+    .spicyhof-promo-leaf {
+        display: none !important;
+    }
+    .spicyhof-promo-close {
+        right: 8px !important;
+    }
+    .spicyhof-promo-dear,
+    .spicyhof-promo-offer {
+        font-size: 13px !important;
+    }
 }
 
 /* Float Language Switcher wrapper alignment in announcement bar */
@@ -760,6 +894,7 @@ li.wc-block-grid__product:hover,
     width: 100% !important;
     z-index: 9999 !important;
     background: transparent !important;
+    box-shadow: 0 8px 18px -4px rgba(0, 0, 0, 0.18), 0 3px 8px -2px rgba(0, 0, 0, 0.10) !important;
     transition: top 0.2s ease !important;
 }
 
@@ -790,11 +925,26 @@ body.admin-bar #masthead.site-header {
     border-bottom: none !important;
 }
 
+/* Decorative green leaf peeking from right edge of main header (no overflow so dropdowns remain visible) */
+#masthead .mid-header::after {
+    content: "" !important;
+    position: absolute !important;
+    right: 0 !important;
+    bottom: -2px !important;
+    width: 64px !important;
+    height: 48px !important;
+    background: url('/wp-content/themes/shoppable-grocery-store/assets/images/spicyhof-leaf-3.png') no-repeat right bottom / contain !important;
+    pointer-events: none !important;
+    z-index: 1 !important;
+}
+
 #masthead .mid-header .container {
     max-width: 98% !important;
     width: 98% !important;
     padding-left: 15px !important;
     padding-right: 15px !important;
+    position: relative !important;
+    z-index: 2 !important;
 }
 
 #masthead .bottom-header .container {
@@ -1133,7 +1283,7 @@ body.admin-bar #masthead.site-header {
 #masthead .bottom-header {
     background: linear-gradient(180deg, #ffccd6 0%, #ffd8e0 100%) !important;
     background-color: #ffd2dc !important;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+    box-shadow: none !important;
     border: none !important;
     padding: 0 0 14px 0 !important;
     margin: 0 !important;
@@ -1252,7 +1402,12 @@ body.admin-bar #masthead.site-header {
 /* Dynamic Active Menu Highlighting (Cream Capsule Pill) */
 .bottom-header #primary-menu > li.current-menu-item > a,
 .bottom-header #primary-menu > li.current_page_item > a,
-.bottom-header #primary-menu > li.current-menu-ancestor > a {
+.bottom-header #primary-menu > li.current-menu-ancestor > a,
+.bottom-header #primary-menu > li.current-menu-parent > a,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-item > a,
+.bottom-header #primary-menu > li#menu-item-220.current_page_item > a,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-ancestor > a,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-parent > a {
     background: #fff6e8 !important;
     color: #d61427 !important;
     font-weight: 700 !important;
@@ -1263,7 +1418,12 @@ body.admin-bar #masthead.site-header {
 
 .bottom-header #primary-menu > li.current-menu-item > a:hover,
 .bottom-header #primary-menu > li.current_page_item > a:hover,
-.bottom-header #primary-menu > li.current-menu-ancestor > a:hover {
+.bottom-header #primary-menu > li.current-menu-ancestor > a:hover,
+.bottom-header #primary-menu > li.current-menu-parent > a:hover,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-item > a:hover,
+.bottom-header #primary-menu > li#menu-item-220.current_page_item > a:hover,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-ancestor > a:hover,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-parent > a:hover {
     background: #fff0d6 !important;
     color: #d61427 !important;
 }
@@ -1344,10 +1504,18 @@ body.admin-bar #masthead.site-header {
     opacity: 0.92 !important;
 }
 
-/* When any item is active, make its icon red */
+/* When any item is active, make its icon/text red (must beat #menu-item-220 specificity) */
 .bottom-header #primary-menu > li.current-menu-item > a::before,
 .bottom-header #primary-menu > li.current_page_item > a::before,
-.bottom-header #primary-menu > li.current-menu-ancestor > a::before {
+.bottom-header #primary-menu > li.current-menu-ancestor > a::before,
+.bottom-header #primary-menu > li.current-menu-parent > a::before,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-item > a::before,
+.bottom-header #primary-menu > li#menu-item-220.current_page_item > a::before,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-ancestor > a::before,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-parent > a::before,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-item > a:hover::before,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-ancestor > a:hover::before,
+.bottom-header #primary-menu > li#menu-item-220.current-menu-parent > a:hover::before {
     color: #d61427 !important;
 }
 
@@ -1632,4 +1800,26 @@ ul.site-header-cart .woocommerce-mini-cart__buttons a.checkout:hover {
 /* Ensure no obsolete more-items indicator is shown */
 .spicy-mini-cart-more-notice {
     display: none !important;
+}
+
+/* ==========================================================================
+   HOMEPAGE & PRODUCT LISTING CONTAINER WIDTH EXPANSION
+   ========================================================================== */
+@media (min-width: 1025px) {
+    .elementor-100 .e-con {
+        --container-max-width: min(94vw, 1520px);
+    }
+    .elementor-100 .elementor-section.elementor-section-boxed > .elementor-container {
+        max-width: min(94vw, 1520px);
+    }
+    /* Widen Shop, Category, Taxonomy & Product Search listing pages to match Homepage 5-column cards */
+    body.woocommerce.archive #content.site-content > .container,
+    body.woocommerce.search #content.site-content > .container {
+        max-width: min(94vw, 1520px) !important;
+        width: 100% !important;
+    }
+    /* Ensure promo banner images stretch cleanly to fill widened containers */
+    .elementor-100 .elementor-widget-image img {
+        width: 100%;
+    }
 }
