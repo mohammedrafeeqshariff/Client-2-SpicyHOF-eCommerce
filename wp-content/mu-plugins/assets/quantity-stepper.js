@@ -58,11 +58,36 @@
                             }
                         }
 
-                        // Trigger WooCommerce fragments refresh
+                        // Direct DOM replacement of refreshed fragments (mini-cart dropdown, cart-icon badge, etc.)
+                        if (resData.fragments) {
+                            for (const [selector, html] of Object.entries(resData.fragments)) {
+                                const elements = document.querySelectorAll(selector);
+                                elements.forEach(el => {
+                                    const temp = document.createElement('div');
+                                    temp.innerHTML = html.trim();
+                                    if (temp.firstElementChild) {
+                                        el.replaceWith(temp.firstElementChild);
+                                    }
+                                });
+                            }
+                        }
+
+                        // Trigger WooCommerce fragments refresh & storage sync
                         if (window.jQuery && resData.fragments) {
                             window.jQuery(document.body).trigger('wc_fragments_refreshed', [resData.fragments]);
                             window.jQuery(document.body).trigger('added_to_cart', [resData.fragments, resData.cart_hash]);
+                            window.jQuery(document.body).trigger('wc_fragments_loaded');
                         }
+
+                        try {
+                            if (typeof wc_cart_fragments_params !== 'undefined' && window.sessionStorage && resData.fragments) {
+                                sessionStorage.setItem(wc_cart_fragments_params.fragment_name, JSON.stringify(resData.fragments));
+                                if (resData.cart_hash) {
+                                    sessionStorage.setItem(wc_cart_fragments_params.cart_hash_key, resData.cart_hash);
+                                    localStorage.setItem(wc_cart_fragments_params.cart_hash_key, resData.cart_hash);
+                                }
+                            }
+                        } catch (e) {}
 
                         // Direct update of header count badges
                         if (typeof resData.cart_count !== 'undefined') {
@@ -269,4 +294,60 @@
         childList: true,
         subtree: true
     });
+
+    function syncCardSteppersFromCartState(newCartMap) {
+        if (!newCartMap) return;
+        for (const k of Object.keys(cartState)) {
+            if (!(k in newCartMap)) {
+                delete cartState[k];
+            }
+        }
+        for (const [pid, qty] of Object.entries(newCartMap)) {
+            cartState[pid] = parseInt(qty, 10) || 0;
+        }
+
+        const containers = document.querySelectorAll('.button-cart_button_two, .wc-block-grid__product-add-to-cart');
+        containers.forEach(container => {
+            const pid = container.dataset.productId;
+            if (!pid) return;
+            const currentQty = cartState[pid] || 0;
+            const stepper = container.querySelector('.spicy-qty-stepper');
+            const addBtn = container.querySelector('a.button.add_to_cart_button, a.button, a.wp-block-button__link');
+
+            if (currentQty > 0) {
+                container.classList.add('spicy-has-stepper');
+                if (addBtn) addBtn.style.setProperty('display', 'none', 'important');
+                if (stepper) {
+                    const valSpan = stepper.querySelector('.spicy-qty-val');
+                    if (valSpan) valSpan.textContent = currentQty;
+                } else {
+                    const newStepper = createStepperElement(pid, currentQty);
+                    container.appendChild(newStepper);
+                }
+            } else {
+                container.classList.remove('spicy-has-stepper');
+                if (stepper) stepper.remove();
+                if (addBtn) {
+                    addBtn.classList.remove('added');
+                    addBtn.style.removeProperty('display');
+                }
+            }
+        });
+    }
+
+    function readAndSyncGlobalCartData() {
+        const dataEl = document.getElementById('spicy-cart-data');
+        if (dataEl && dataEl.textContent) {
+            try {
+                const map = JSON.parse(dataEl.textContent);
+                syncCardSteppersFromCartState(map);
+            } catch (e) {}
+        }
+    }
+
+    if (window.jQuery) {
+        window.jQuery(document.body).on('wc_fragments_loaded wc_fragments_refreshed removed_from_cart', function () {
+            readAndSyncGlobalCartData();
+        });
+    }
 })();

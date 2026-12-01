@@ -81,8 +81,20 @@ function spicyhof_ajax_set_cart_qty() {
 
     $cart->calculate_totals();
 
-    // Collect fragments for header cart update
-    $fragments  = apply_filters( 'woocommerce_add_to_cart_fragments', array() );
+    // Generate refreshed mini-cart HTML exactly like WooCommerce core get_refreshed_fragments()
+    ob_start();
+    woocommerce_mini_cart();
+    $mini_cart_html = ob_get_clean();
+
+    // Build standard WooCommerce fragments including the mini-cart content
+    $fragments = apply_filters(
+        'woocommerce_add_to_cart_fragments',
+        array(
+            'div.widget_shopping_cart_content' => '<div class="widget_shopping_cart_content">' . $mini_cart_html . '</div>',
+        )
+    );
+
+    $cart_hash  = $cart->get_cart_hash();
     $cart_count = $cart->get_cart_contents_count();
     $cart_total = $cart->get_cart_total();
 
@@ -91,9 +103,78 @@ function spicyhof_ajax_set_cart_qty() {
         'quantity'   => $new_qty,
         'cart_count' => $cart_count,
         'cart_total' => $cart_total,
+        'cart_hash'  => $cart_hash,
         'fragments'  => $fragments,
         'cart_items' => spicyhof_get_cart_quantities_map(),
     ) );
+}
+
+/**
+ * Override theme's hello_shoppable_header_cart to pre-render mini-cart contents
+ * on server side, eliminating initial empty state and loading lag.
+ */
+if ( ! function_exists( 'hello_shoppable_header_cart' ) ) {
+    function hello_shoppable_header_cart() {
+        wp_enqueue_script( 'wc-cart-fragments' );
+        ?>
+            <div class="header-cart">
+                <div class="header-cart-block">
+                    <div class="header-cart-inner">
+                        <?php if ( function_exists( 'hello_shoppable_cart_link' ) ) { hello_shoppable_cart_link(); } ?>
+                        <?php if ( ! ( function_exists( 'is_cart' ) && is_cart() ) && ! ( function_exists( 'is_checkout' ) && is_checkout() ) ) { ?>
+                            <ul class="site-header-cart menu list-unstyled m-0">
+                                <li>
+                                    <div class="widget woocommerce widget_shopping_cart">
+                                        <div class="widget_shopping_cart_content">
+                                            <?php if ( function_exists( 'woocommerce_mini_cart' ) ) { woocommerce_mini_cart(); } ?>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        <?php } ?>
+                    </div>
+                </div>
+            </div>
+        <?php
+    }
+}
+
+/**
+ * Prevent broken tracking scripts (Reddit, Snapchat, Facebook) from crashing button click handlers.
+ */
+add_action( 'wp_head', 'spicyhof_tracking_fallback_stubs', 1 );
+function spicyhof_tracking_fallback_stubs() {
+    echo '<script>window.rdt=window.rdt||function(){};window.snaptr=window.snaptr||function(){};window.fbq=window.fbq||function(){};</script>' . "\n";
+}
+
+/**
+ * Append cart quantities map fragment to WooCommerce refreshed fragments.
+ */
+add_filter( 'woocommerce_add_to_cart_fragments', 'spicyhof_add_cart_data_to_fragments', 99 );
+function spicyhof_add_cart_data_to_fragments( $fragments ) {
+    $cart_map = spicyhof_get_cart_quantities_map();
+    $fragments['#spicy-cart-data'] = '<script id="spicy-cart-data" type="application/json">' . wp_json_encode( $cart_map ) . '</script>';
+
+    // Fix theme fragment selector mismatch (theme registers a.cart-icon but markup uses a.icon-cart)
+    ob_start();
+    if ( function_exists( 'hello_shoppable_cart_link' ) ) {
+        hello_shoppable_cart_link();
+    }
+    $cart_link = ob_get_clean();
+    if ( $cart_link ) {
+        $fragments['a.icon-cart'] = $cart_link;
+    }
+
+    return $fragments;
+}
+
+/**
+ * Output initial cart quantities data in footer.
+ */
+add_action( 'wp_footer', 'spicyhof_output_initial_cart_data', 20 );
+function spicyhof_output_initial_cart_data() {
+    $cart_map = spicyhof_get_cart_quantities_map();
+    echo '<script id="spicy-cart-data" type="application/json">' . wp_json_encode( $cart_map ) . '</script>';
 }
 
 /**

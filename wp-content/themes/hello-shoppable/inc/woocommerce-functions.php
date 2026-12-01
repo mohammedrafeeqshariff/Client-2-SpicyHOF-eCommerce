@@ -217,7 +217,7 @@ if ( !function_exists( 'hello_shoppable_my_account' ) ) {
         ?>
         <div class="header-my-account">
             <div class="header-login"> 
-               <a id="<?php echo esc_attr($login_id); ?>" href="<?php echo esc_url($login_link); ?>" data-tooltip="<?php esc_attr_e('My Account', 'hello-shoppable'); ?>" title="<?php esc_attr_e('My Account', 'hello-shoppable'); ?>">
+               <a id="<?php echo esc_attr($login_id); ?>" href="<?php echo esc_url($login_link); ?>" data-tooltip="<?php esc_attr_e('Profile', 'hello-shoppable'); ?>" title="<?php esc_attr_e('Profile', 'hello-shoppable'); ?>">
                     <span class="header-svg-icon">
                         <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
                              width="25px" height="25px" viewBox="0 0 25 25" enable-background="new 0 0 25 25" xml:space="preserve">
@@ -229,7 +229,7 @@ if ( !function_exists( 'hello_shoppable_my_account' ) ) {
                         </svg>
                     </span>
                     <span class="info-tooltip">
-                        <?php esc_html_e( 'My Account', 'hello-shoppable' ); ?>
+                        <?php esc_html_e( 'Profile', 'hello-shoppable' ); ?>
                     </span>
                 </a>
             </div>

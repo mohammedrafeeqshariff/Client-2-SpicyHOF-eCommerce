@@ -701,3 +701,935 @@ li.wc-block-grid__product:hover,
         gap: 12px !important;
     }
 }
+
+/* ==========================================================================
+   8. MODERN HEADER & STICKY NAVBAR REDESIGN (PINK, VIBRANT RED, CREAM & GOLD PALETTE)
+   ========================================================================== */
+
+/* 0. Top Announcement Bar: Warm Cream/Peach Gradient, Red Text, Scrolls Away Naturally */
+.notification-bar,
+.notification-bar.sticky,
+.notification-bar.mobile-sticky {
+    position: static !important;
+    top: auto !important;
+    transform: none !important;
+    z-index: 1 !important;
+    background: linear-gradient(90deg, #fef5e7 0%, #fffbf0 50%, #fef5e7 100%) !important;
+    background-color: #fef5e7 !important;
+    border-bottom: 1px solid rgba(214, 20, 39, 0.1) !important;
+    padding: 8px 0 !important;
+    min-height: 40px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03) !important;
+}
+
+.notification-bar .container {
+    max-width: 98% !important;
+    width: 98% !important;
+    padding: 0 15px !important;
+}
+
+.notification-bar .notification-content {
+    color: #c61f31 !important;
+    font-weight: 600 !important;
+    font-size: 13.5px !important;
+    letter-spacing: 0.2px !important;
+    overflow: visible !important;
+}
+
+.notification-bar .notification-content span,
+.notification-bar .notification-content marquee {
+    color: #c61f31 !important;
+}
+
+/* Float Language Switcher wrapper alignment in announcement bar */
+.notification-bar #gt_float_wrapper,
+.notification-bar .gtranslate_wrapper {
+    display: inline-flex !important;
+    align-items: center !important;
+    float: right !important;
+    margin-top: 1px !important;
+}
+
+/* 1. Header Container: Sticky (pins Mid-Header & Bottom-Header together) */
+#masthead.site-header {
+    position: -webkit-sticky !important;
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 9999 !important;
+    background: transparent !important;
+    transition: top 0.2s ease !important;
+}
+
+body.admin-bar #masthead.site-header {
+    top: 32px !important;
+}
+
+@media screen and (max-width: 782px) {
+    body.admin-bar #masthead.site-header {
+        top: 46px !important;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body.admin-bar #masthead.site-header {
+        top: 0 !important;
+    }
+}
+
+/* 2. Main Header (.mid-header): Rich Peachy Baby-Pink */
+#masthead .mid-header,
+.mid-header.header-image-wrap.d-flex.align-items-center {
+    background: linear-gradient(180deg, #ffeef1 0%, #ffccd6 100%) !important;
+    background-color: #ffd2dc !important;
+    padding: 10px 0 !important;
+    min-height: 96px !important;
+    position: relative !important;
+    border-bottom: none !important;
+}
+
+#masthead .mid-header .container {
+    max-width: 98% !important;
+    width: 98% !important;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+}
+
+#masthead .bottom-header .container {
+    max-width: 98% !important;
+    width: 98% !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+/* Adjust row spacing so sections don't have excessive empty space */
+#masthead .mid-header .row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+}
+
+#masthead .mid-header .col-5.col-md-3.col-lg-2 {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: none !important;
+    padding-right: 25px !important;
+}
+
+#masthead .mid-header .col-7.col-md-9.col-lg-10 {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    max-width: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    padding-left: 0 !important;
+}
+
+#masthead .mid-header .col-7.col-md-9.col-lg-10 > div.d-flex,
+#masthead .mid-header .justify-content-end {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+}
+
+/* 3. Site Branding & Logo (Significantly enlarged, prominent) */
+#masthead .site-branding {
+    display: flex !important;
+    align-items: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+#masthead .site-branding a {
+    display: inline-block !important;
+    line-height: 1 !important;
+}
+
+#masthead #headerLogo {
+    max-height: 150px !important;
+    height: 150px !important;
+    width: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+    transition: transform 0.2s ease !important;
+}
+
+#masthead #headerLogo:hover {
+    transform: scale(1.02) !important;
+}
+
+/* 4. Search Bar Container & Alignment (Expanded width, fills middle area) */
+#masthead .header-cat-search-form {
+    flex: 1 1 auto !important;
+    min-width: 320px !important;
+    max-width: 880px !important;
+    width: 100% !important;
+    margin: 0 28px 0 0 !important;
+}
+
+#masthead .header-cat-search-form form {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    position: relative !important;
+}
+
+/* 5. Phone Contact Block (Desktop Only - Stacked Phone Below "CALL US NOW") */
+@media (min-width: 992px) {
+    #masthead .bottom-contact {
+        display: flex !important;
+        align-items: center !important;
+        margin: 0 20px 0 0 !important;
+        padding-right: 20px !important;
+        border-right: 1px solid rgba(210, 130, 150, 0.45) !important;
+        flex-shrink: 0 !important;
+    }
+
+    #masthead .bottom-contact a {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: flex-start !important;
+        position: relative !important;
+        padding-left: 36px !important;
+        text-decoration: none !important;
+        min-height: 38px !important;
+    }
+
+    #masthead .bottom-contact .icon {
+        position: absolute !important;
+        left: 0 !important;
+        top: 50% !important;
+        transform: translateY(-50%) !important;
+        width: 28px !important;
+        height: 28px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    #masthead .bottom-contact .icon svg,
+    #masthead .bottom-contact .icon svg path {
+        width: 26px !important;
+        height: 26px !important;
+        fill: #16a34a !important; /* Vibrant green headset */
+    }
+
+    #masthead .bottom-contact .label {
+        display: block !important;
+        font-size: 11px !important;
+        font-weight: 700 !important;
+        color: #64748b !important;
+        letter-spacing: 0.5px !important;
+        line-height: 1.2 !important;
+        text-transform: uppercase !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    #masthead .bottom-contact .mid-contact-phone {
+        display: block !important;
+        font-size: 14.5px !important;
+        font-weight: 800 !important;
+        color: #1e293b !important;
+        line-height: 1.2 !important;
+        margin: 2px 0 0 0 !important;
+        padding: 0 !important;
+        white-space: nowrap !important;
+    }
+}
+
+@media (max-width: 991px) {
+    #masthead .bottom-contact {
+        display: none !important;
+    }
+}
+
+/* 6. Right Action Icons (Profile, Compare, Cart - Centered & Aligned) */
+#masthead .header-icon.header-right {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex !important;
+    gap: 0 !important;
+    margin-left: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+/* Order matching reference: Profile first, Compare second, Cart third */
+#masthead .header-my-account {
+    order: 1 !important;
+    border-right: 1px solid rgba(210, 130, 150, 0.45) !important;
+}
+
+#masthead .header-compare {
+    order: 2 !important;
+    border-right: 1px solid rgba(210, 130, 150, 0.45) !important;
+}
+
+#masthead .header-cart {
+    order: 3 !important;
+    border-right: none !important;
+}
+
+#masthead .header-compare,
+#masthead .header-my-account,
+#masthead .header-cart {
+    display: inline-flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 68px !important;
+    padding: 0 16px !important;
+    margin: 0 !important;
+    position: relative !important;
+}
+
+#masthead .header-my-account .header-login,
+#masthead .header-cart-block,
+#masthead .header-cart-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#masthead .header-compare a,
+#masthead .header-my-account a,
+#masthead .header-cart a.icon-cart {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #1e293b !important;
+    text-decoration: none !important;
+    position: relative !important;
+    padding: 0 !important;
+    width: 100% !important;
+    text-align: center !important;
+    transition: transform 0.15s ease, opacity 0.15s ease !important;
+}
+
+#masthead .header-compare a:hover,
+#masthead .header-my-account a:hover,
+#masthead .header-cart a.icon-cart:hover {
+    transform: scale(1.05) !important;
+    opacity: 0.9 !important;
+}
+
+#masthead .header-svg-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 26px !important;
+    height: 26px !important;
+    margin: 0 auto !important;
+    position: relative !important;
+}
+
+#masthead .header-svg-icon svg {
+    width: 26px !important;
+    height: 26px !important;
+    fill: #1e293b !important;
+    stroke: none !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+#masthead .header-svg-icon svg path,
+#masthead .header-svg-icon svg g {
+    fill: #1e293b !important;
+}
+
+/* Action Labels Underneath Icons - Precisely Centered & Clean */
+#masthead .header-icon.header-right .info-tooltip,
+#masthead .header-my-account a .info-tooltip,
+#masthead .header-compare a .info-tooltip {
+    display: block !important;
+    position: static !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+    -moz-transform: none !important;
+    -ms-transform: none !important;
+    -o-transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    background: transparent !important;
+    color: #1e293b !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    margin: 4px auto 0 auto !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    letter-spacing: 0.2px !important;
+    width: 100% !important;
+    white-space: nowrap !important;
+}
+
+#masthead .header-my-account a .info-tooltip::before {
+    content: none !important;
+    display: none !important;
+}
+
+#masthead .header-cart a.icon-cart::after {
+    content: "Cart";
+    display: block !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    margin-top: 4px !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    letter-spacing: 0.2px !important;
+    width: 100% !important;
+}
+
+/* Red Circular Notification Badges (Count - Positioned above-right without obscuring bag) */
+#masthead .header-cart a.icon-cart .count,
+#masthead .header-compare a.compare .count {
+    position: absolute !important;
+    top: -5px !important;
+    right: 2px !important;
+    background-color: #e60023 !important;
+    color: #ffffff !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    font-family: Inter, sans-serif !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    line-height: 18px !important;
+    text-align: center !important;
+    border-radius: 999px !important;
+    box-shadow: 0 1px 3px rgba(230, 0, 35, 0.4) !important;
+    margin: 0 !important;
+    padding: 0 4px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 3 !important;
+}
+
+/* Hide cart amount text */
+#masthead .header-cart a.icon-cart .amount-cart {
+    display: none !important;
+}
+
+/* 7. NAVBAR (.bottom-header): Vibrant Red Full-Width Capsule Bar on Pink Canvas */
+#masthead .bottom-header {
+    background: linear-gradient(180deg, #ffccd6 0%, #ffd8e0 100%) !important;
+    background-color: #ffd2dc !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+    border: none !important;
+    padding: 0 0 14px 0 !important;
+    margin: 0 !important;
+    position: relative !important;
+    width: 100% !important;
+    z-index: 2 !important;
+}
+
+.bottom-header .bottom-header-inner {
+    background: linear-gradient(90deg, #d31027 0%, #db182c 100%) !important;
+    border-radius: 30px !important;
+    box-shadow: 0 4px 14px rgba(214, 20, 39, 0.25) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    min-height: 54px !important;
+    height: 54px !important;
+    padding: 4px 10px 4px 18px !important;
+    width: 100% !important;
+}
+
+.bottom-header .site-navigation-container {
+    display: flex !important;
+    align-items: center !important;
+    flex: 1 1 auto !important;
+    overflow: visible !important;
+}
+
+.bottom-header #site-navigation {
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+
+.bottom-header #primary-menu {
+    display: flex !important;
+    align-items: center !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 12px !important;
+    flex-wrap: nowrap !important;
+    width: 100% !important;
+}
+
+.bottom-header #primary-menu > li {
+    display: inline-flex !important;
+    align-items: center !important;
+    position: relative !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+/* All Categories Item on Left (order: -1) */
+.bottom-header #primary-menu > li#menu-item-220 {
+    order: -1 !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.3) !important;
+    padding-right: 18px !important;
+    margin-right: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+/* Center all the middle items by using auto margins on the first and last middle items */
+.bottom-header #primary-menu > li#menu-item-112 {
+    order: 0 !important;
+    margin-left: auto !important; /* Pushes middle group away from All Categories towards the center */
+}
+
+.bottom-header #primary-menu > li#menu-item-115 {
+    margin-right: auto !important; /* Balances middle group away from Shop Now */
+}
+
+.bottom-header #primary-menu > li > a {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    font-size: 15px !important; /* Enlarged navbar button size */
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    padding: 8px 16px !important; /* Enlarged padding */
+    display: inline-flex !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    line-height: 22px !important;
+    border-radius: 22px !important;
+    transition: all 0.15s ease !important;
+    white-space: nowrap !important;
+}
+
+.bottom-header #primary-menu > li > a:hover,
+.bottom-header #primary-menu > li:hover > a {
+    background-color: rgba(255, 255, 255, 0.18) !important;
+    color: #ffffff !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-220 > a {
+    font-size: 0 !important; /* Hide original "Categories" */
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-220 > a::before {
+    content: "☰  All Categories  ▾" !important;
+    font-size: 15.5px !important; /* Enlarged All Categories text */
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    display: inline-block !important;
+    line-height: 1 !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-220 > a::after {
+    content: none !important;
+}
+
+/* Dynamic Active Menu Highlighting (Cream Capsule Pill) */
+.bottom-header #primary-menu > li.current-menu-item > a,
+.bottom-header #primary-menu > li.current_page_item > a,
+.bottom-header #primary-menu > li.current-menu-ancestor > a {
+    background: #fff6e8 !important;
+    color: #d61427 !important;
+    font-weight: 700 !important;
+    border-radius: 24px !important;
+    padding: 8px 18px !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.bottom-header #primary-menu > li.current-menu-item > a:hover,
+.bottom-header #primary-menu > li.current_page_item > a:hover,
+.bottom-header #primary-menu > li.current-menu-ancestor > a:hover {
+    background: #fff0d6 !important;
+    color: #d61427 !important;
+}
+
+/* Home Menu Item Icon */
+.bottom-header #primary-menu > li#menu-item-112 > a::before {
+    content: "\f015" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 900 !important;
+    font-size: 14px !important;
+    margin-right: 7px !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-112.current-menu-item > a::before,
+.bottom-header #primary-menu > li#menu-item-112.current_page_item > a::before {
+    color: #d61427 !important;
+}
+
+/* Navigation Icons for Other Menu Items */
+.bottom-header #primary-menu > li#menu-item-113 > a::before {
+    content: "\f0c0" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 900 !important;
+    font-size: 14px !important;
+    margin-right: 7px !important;
+    opacity: 0.92 !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-221 > a::before {
+    content: "\f02c" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 900 !important;
+    font-size: 14px !important;
+    margin-right: 7px !important;
+    opacity: 0.92 !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-221 > a::after {
+    content: "▾" !important;
+    font-size: 12px !important;
+    margin-left: 6px !important;
+    display: inline-block !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-1853 > a::before {
+    content: "\f005" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    margin-right: 7px !important;
+    opacity: 0.92 !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-1858 > a::before {
+    content: "\f0e7" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 900 !important;
+    font-size: 14px !important;
+    margin-right: 7px !important;
+    opacity: 0.92 !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-1978 > a::before {
+    content: "\f2e7" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 900 !important;
+    font-size: 14px !important;
+    margin-right: 7px !important;
+    opacity: 0.92 !important;
+}
+
+.bottom-header #primary-menu > li#menu-item-115 > a::before {
+    content: "\f0e0" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    margin-right: 7px !important;
+    opacity: 0.92 !important;
+}
+
+/* When any item is active, make its icon red */
+.bottom-header #primary-menu > li.current-menu-item > a::before,
+.bottom-header #primary-menu > li.current_page_item > a::before,
+.bottom-header #primary-menu > li.current-menu-ancestor > a::before {
+    color: #d61427 !important;
+}
+
+/* Submenu dropdown container (Categories & Brands retention) */
+.bottom-header #primary-menu .sub-menu {
+    display: none;
+    position: absolute !important;
+    top: calc(100% + 6px) !important;
+    left: 0 !important;
+    background-color: #ffffff !important;
+    min-width: 250px !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.08) !important;
+    border: 1px solid #fee2e2 !important;
+    border-radius: 8px !important;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
+    z-index: 10000 !important;
+}
+
+.bottom-header #primary-menu > li:hover > .sub-menu,
+.bottom-header #primary-menu > li:focus-within > .sub-menu {
+    display: block !important;
+}
+
+.bottom-header #primary-menu .sub-menu li {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+}
+
+.bottom-header #primary-menu .sub-menu li a {
+    font-family: Inter, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    color: #374151 !important;
+    padding: 8px 18px !important;
+    display: block !important;
+    text-transform: none !important;
+    text-decoration: none !important;
+    transition: background-color 0.15s ease, color 0.15s ease !important;
+    white-space: normal !important;
+    line-height: 1.4 !important;
+    border: none !important;
+    border-radius: 0 !important;
+}
+
+.bottom-header #primary-menu .sub-menu li a::before {
+    content: none !important;
+}
+
+.bottom-header #primary-menu .sub-menu li a:hover {
+    background-color: #fef2f2 !important;
+    color: #d61427 !important;
+}
+
+/* Shop Now Button on Far Right (Golden Yellow Capsule Pill - Enlarged) */
+.bottom-header .header-btn {
+    flex-shrink: 0 !important;
+    margin-left: 14px !important;
+}
+
+.bottom-header .header-btn a.button-primary {
+    background: linear-gradient(180deg, #ffc425 0%, #ffb800 100%) !important;
+    background-color: #ffb800 !important;
+    color: #171717 !important;
+    border: none !important;
+    border-radius: 999px !important;
+    font-family: Inter, sans-serif !important;
+    font-size: 15px !important; /* Enlarged Shop Now text */
+    font-weight: 700 !important;
+    letter-spacing: 0.2px !important;
+    text-transform: uppercase !important;
+    padding: 9px 24px !important; /* Enlarged padding */
+    line-height: 1.3 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+    transition: background-color 0.2s ease, transform 0.15s ease !important;
+    white-space: nowrap !important;
+}
+
+.bottom-header .header-btn a.button-primary::before {
+    content: "\f291" !important;
+    font-family: "Font Awesome 5 Free" !important;
+    font-weight: 900 !important;
+    font-size: 14px !important;
+    margin-right: 8px !important;
+    color: #171717 !important;
+}
+
+.bottom-header .header-btn a.button-primary::after {
+    content: " →" !important;
+    font-weight: 700 !important;
+    margin-left: 6px !important;
+}
+
+.bottom-header .header-btn a.button-primary:hover {
+    background: #f0ac00 !important;
+    color: #171717 !important;
+    transform: scale(1.02) !important;
+}
+
+/* 8. Mobile & Tablet Responsiveness */
+@media (max-width: 991px) {
+    #masthead .mid-header {
+        padding: 8px 0 !important;
+    }
+
+    #masthead #headerLogo {
+        max-height: 52px !important;
+    }
+
+    #masthead .header-cat-search-form {
+        margin: 0 8px !important;
+        min-width: 170px !important;
+    }
+
+    #masthead .header-compare,
+    #masthead .header-my-account,
+    #masthead .header-cart {
+        min-width: 48px !important;
+        padding: 0 4px !important;
+    }
+
+    .bottom-header-inner {
+        padding: 4px 10px !important;
+        border-radius: 20px !important;
+    }
+
+    .bottom-header #primary-menu {
+        overflow-x: auto !important;
+        white-space: nowrap !important;
+        scrollbar-width: none !important;
+        -ms-overflow-style: none !important;
+    }
+
+    .bottom-header #primary-menu::-webkit-scrollbar {
+        display: none !important;
+    }
+}
+
+/* ==========================================================================
+   9. MINI-CART DROPDOWN SCROLLABLE CONTAINER (DISPLAY 5 PRODUCTS INITIALLY)
+   ========================================================================== */
+
+/* Product list container inside mini-cart preview: max 5 products height + scroll */
+.header-cart .widget_shopping_cart ul.cart_list,
+.header-cart ul.woocommerce-mini-cart,
+.widget_shopping_cart ul.woocommerce-mini-cart,
+ul.site-header-cart .woocommerce-mini-cart,
+ul.site-header-cart ul.cart_list,
+.woocommerce-mini-cart.cart_list {
+    max-height: 355px !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    padding-right: 8px !important;
+    margin-bottom: 12px !important;
+    list-style: none !important;
+    scrollbar-width: thin !important;
+    scrollbar-color: #cbd5e1 #f8fafc !important;
+    -webkit-overflow-scrolling: touch !important;
+    scroll-behavior: smooth !important;
+}
+
+/* Custom sleek scrollbar for mini-cart */
+.header-cart .widget_shopping_cart ul.cart_list::-webkit-scrollbar,
+.header-cart ul.woocommerce-mini-cart::-webkit-scrollbar,
+.widget_shopping_cart ul.woocommerce-mini-cart::-webkit-scrollbar,
+ul.site-header-cart .woocommerce-mini-cart::-webkit-scrollbar,
+ul.site-header-cart ul.cart_list::-webkit-scrollbar,
+.woocommerce-mini-cart.cart_list::-webkit-scrollbar {
+    width: 6px !important;
+}
+
+.header-cart .widget_shopping_cart ul.cart_list::-webkit-scrollbar-track,
+.header-cart ul.woocommerce-mini-cart::-webkit-scrollbar-track,
+.widget_shopping_cart ul.woocommerce-mini-cart::-webkit-scrollbar-track,
+ul.site-header-cart .woocommerce-mini-cart::-webkit-scrollbar-track,
+ul.site-header-cart ul.cart_list::-webkit-scrollbar-track,
+.woocommerce-mini-cart.cart_list::-webkit-scrollbar-track {
+    background: #f1f5f9 !important;
+    border-radius: 4px !important;
+}
+
+.header-cart .widget_shopping_cart ul.cart_list::-webkit-scrollbar-thumb,
+.header-cart ul.woocommerce-mini-cart::-webkit-scrollbar-thumb,
+.widget_shopping_cart ul.woocommerce-mini-cart::-webkit-scrollbar-thumb,
+ul.site-header-cart .woocommerce-mini-cart::-webkit-scrollbar-thumb,
+ul.site-header-cart ul.cart_list::-webkit-scrollbar-thumb,
+.woocommerce-mini-cart.cart_list::-webkit-scrollbar-thumb {
+    background: #cbd5e1 !important;
+    border-radius: 4px !important;
+}
+
+.header-cart .widget_shopping_cart ul.cart_list::-webkit-scrollbar-thumb:hover,
+.header-cart ul.woocommerce-mini-cart::-webkit-scrollbar-thumb:hover,
+.widget_shopping_cart ul.woocommerce-mini-cart::-webkit-scrollbar-thumb:hover,
+ul.site-header-cart .woocommerce-mini-cart::-webkit-scrollbar-thumb:hover,
+ul.site-header-cart ul.cart_list::-webkit-scrollbar-thumb:hover,
+.woocommerce-mini-cart.cart_list::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8 !important;
+}
+
+/* Ensure dropdown preview has opaque white background, clean shadow, and high z-index */
+.header-cart-block ul.site-header-cart,
+.header-cart ul.site-header-cart,
+ul.site-header-cart {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.08) !important;
+    padding: 16px 18px !important;
+    min-width: 320px !important;
+    max-width: 360px !important;
+    z-index: 100000 !important;
+}
+
+/* Subtotal & Buttons layout inside mini-cart */
+.header-cart .widget_shopping_cart .total,
+ul.site-header-cart .woocommerce-mini-cart__total {
+    border-top: 1px solid #e2e8f0 !important;
+    padding-top: 12px !important;
+    margin-top: 8px !important;
+    margin-bottom: 12px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+}
+
+.header-cart .widget_shopping_cart .buttons,
+ul.site-header-cart .woocommerce-mini-cart__buttons {
+    display: flex !important;
+    gap: 10px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.header-cart .widget_shopping_cart .buttons a,
+ul.site-header-cart .woocommerce-mini-cart__buttons a {
+    flex: 1 1 50% !important;
+    text-align: center !important;
+    border-radius: 4px !important;
+    padding: 10px 14px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.3px !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.header-cart .widget_shopping_cart .buttons a.checkout,
+ul.site-header-cart .woocommerce-mini-cart__buttons a.checkout {
+    background-color: #c61f31 !important;
+    color: #ffffff !important;
+}
+
+.header-cart .widget_shopping_cart .buttons a.checkout:hover,
+ul.site-header-cart .woocommerce-mini-cart__buttons a.checkout:hover {
+    background-color: #a81525 !important;
+}
+
+/* Empty cart message in mini-cart dropdown */
+.header-cart-block ul.site-header-cart .woocommerce-mini-cart__empty-message,
+.header-cart .woocommerce-mini-cart__empty-message {
+    padding: 16px 8px !important;
+    text-align: center !important;
+    font-size: 14px !important;
+    color: #64748b !important;
+    margin: 0 !important;
+    line-height: 1.5 !important;
+}
+
+/* Ensure no obsolete more-items indicator is shown */
+.spicy-mini-cart-more-notice {
+    display: none !important;
+}

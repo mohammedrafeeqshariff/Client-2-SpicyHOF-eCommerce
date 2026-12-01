@@ -245,7 +245,7 @@
             barInner.appendChild(submitBtn);
         }
 
-        input.placeholder = 'Search groceries, brands, spices...';
+        input.placeholder = 'Search for products...';
         input.setAttribute('autocomplete', 'off');
 
         const clearBtn = barInner.querySelector('.spicy-search-clear');
