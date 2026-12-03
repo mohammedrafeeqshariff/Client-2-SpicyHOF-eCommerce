@@ -12,6 +12,7 @@
     const config = {
         restUrl: spicyhof_search_params.rest_url,
         catalogUrl: spicyhof_search_params.catalog_url,
+        staticCatalogUrl: spicyhof_search_params.static_catalog_url || '',
         ajaxUrl: spicyhof_search_params.ajax_url,
         ajaxCatalogUrl: spicyhof_search_params.ajax_catalog_url,
         minChars: parseInt(spicyhof_search_params.min_chars, 10) || 2,
@@ -42,7 +43,8 @@
         if (isCatalogLoaded || isCatalogLoading) return;
         isCatalogLoading = true;
 
-        const targetUrl = config.catalogUrl || (config.restUrl + '?catalog=1');
+        const targetUrl = config.staticCatalogUrl || config.catalogUrl || (config.restUrl + '?catalog=1');
+        const restFallbackUrl = config.catalogUrl || (config.restUrl + '?catalog=1');
 
         fetch(targetUrl)
             .then(res => {
@@ -60,16 +62,21 @@
                             items: items
                         }));
                     } catch (err) {}
+                    isCatalogLoading = false;
+                    return;
                 }
-                isCatalogLoading = false;
+                throw new Error('Empty catalog');
             })
             .catch(() => {
-                const ajaxFallback = config.ajaxCatalogUrl || (config.ajaxUrl + '?action=spicyhof_search&catalog=1');
-                fetch(ajaxFallback)
+                const fallbackTarget = (config.staticCatalogUrl && targetUrl === config.staticCatalogUrl)
+                    ? restFallbackUrl
+                    : (config.ajaxCatalogUrl || (config.ajaxUrl + '?action=spicyhof_search&catalog=1'));
+                fetch(fallbackTarget)
                     .then(r => r.json())
                     .then(res => {
-                        if (res.success && res.data && Array.isArray(res.data.catalog)) {
-                            fullCatalog = res.data.catalog;
+                        const catalogList = res.catalog || (res.data && res.data.catalog);
+                        if (Array.isArray(catalogList)) {
+                            fullCatalog = catalogList;
                             isCatalogLoaded = true;
                             try {
                                 sessionStorage.setItem(STORAGE_KEY, JSON.stringify({

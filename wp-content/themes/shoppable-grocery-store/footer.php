@@ -50,17 +50,40 @@ $store_img_url = home_url( '/wp-content/uploads/2026/02/Store.jpeg' );
 						</p>
 
 						<div class="spicyhof-footer-socials">
-							<a href="https://www.facebook.com/Spicyhof/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
-								<i class="fab fa-facebook-f" aria-hidden="true"></i>
+							<a href="https://www.facebook.com/Spicyhof/" target="_blank" rel="noopener noreferrer" class="spicyhof-social-fb" aria-label="Facebook" title="Facebook">
+								<svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+									<circle cx="18" cy="18" r="18" fill="#1877F2" />
+									<path fill="#FFFFFF" d="M24.6 22.8l.8-5.2h-5v-3.4c0-1.4.7-2.8 2.9-2.8h2.3V7s-2.1-.4-4-.4c-4.1 0-6.8 2.5-6.8 7v4h-4.6v5.2h4.6V35.5c.9.1 1.9.2 2.8.2s1.9-.1 2.8-.2V22.8h4.2z" />
+								</svg>
 							</a>
-							<a href="https://www.instagram.com/spicyhof_basel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
-								<i class="fab fa-instagram" aria-hidden="true"></i>
+							<a href="https://www.instagram.com/spicyhof_basel/" target="_blank" rel="noopener noreferrer" class="spicyhof-social-ig" aria-label="Instagram" title="Instagram">
+								<svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+									<defs>
+										<radialGradient id="spicyhof-ig-grad" cx="30%" cy="107%" r="150%">
+											<stop offset="0%" stop-color="#fdf497" />
+											<stop offset="5%" stop-color="#fdf497" />
+											<stop offset="45%" stop-color="#fd5949" />
+											<stop offset="60%" stop-color="#d6249f" />
+											<stop offset="90%" stop-color="#285AEB" />
+										</radialGradient>
+									</defs>
+									<rect width="36" height="36" rx="9" fill="url(#spicyhof-ig-grad)" />
+									<rect x="7.5" y="7.5" width="21" height="21" rx="6" fill="none" stroke="#FFFFFF" stroke-width="2.3" />
+									<circle cx="18" cy="18" r="5" fill="none" stroke="#FFFFFF" stroke-width="2.3" />
+									<circle cx="24.2" cy="11.8" r="1.45" fill="#FFFFFF" />
+								</svg>
 							</a>
-							<a href="#" aria-label="YouTube" title="YouTube (Coming Soon)">
-								<i class="fab fa-youtube" aria-hidden="true"></i>
+							<a href="#" class="spicyhof-social-yt" aria-label="YouTube" title="YouTube (Coming Soon)">
+								<svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+									<path fill="#FF0000" d="M34.3 10.1a4.3 4.3 0 0 0-3-3C28.6 6.4 18 6.4 18 6.4s-10.6 0-13.3.7a4.3 4.3 0 0 0-3 3C1 12.8 1 18 1 18s0 5.2.7 7.9a4.3 4.3 0 0 0 3 3c2.7.7 13.3.7 13.3.7s10.6 0 13.3-.7a4.3 4.3 0 0 0 3-3c.7-2.7.7-7.9.7-7.9s0-5.2-.7-7.9z" />
+									<path fill="#FFFFFF" d="M14.5 23L23.4 18l-8.9-5v10z" />
+								</svg>
 							</a>
-							<a href="https://wa.me/41766118725" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp +41 76 611 87 25">
-								<i class="fab fa-whatsapp" aria-hidden="true"></i>
+							<a href="https://wa.me/41766118725" target="_blank" rel="noopener noreferrer" class="spicyhof-social-wa" aria-label="WhatsApp" title="WhatsApp +41 76 611 87 25">
+								<svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+									<path fill="#25D366" d="M18 1.5C8.9 1.5 1.5 8.8 1.5 17.9c0 3 .8 5.9 2.3 8.4L1.4 34.6l8.6-2.2a16.4 16.4 0 0 0 8 2.1c9.1 0 16.5-7.4 16.5-16.5S27.1 1.5 18 1.5z" />
+									<path fill="#FFFFFF" d="M26.6 22.8c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.6.2-.2.3-.4.4-.6.1-.2.1-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.3 1.2-1.3 3s1.3 3.5 1.5 3.7c.2.3 2.5 3.9 6.2 5.4.9.4 1.5.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.7.3-.9.3-1.6.2-1.7-.1-.1-.3-.2-.7-.4z" />
+								</svg>
 							</a>
 						</div>
 					</div>

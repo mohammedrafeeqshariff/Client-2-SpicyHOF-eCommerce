@@ -91,7 +91,8 @@ $leaf_img_uri = get_stylesheet_directory_uri() . '/assets/images';
 					<span class="spicyhof-promo-offer">Get</span>
 					<span class="spicyhof-promo-badge">Free Delivery</span>
 					<!-- <span class="spicyhof-promo-offer">across Basel region</span> -->
-					<span class="spicyhof-promo-offer">on orders above 75CHF!</span>
+					<span class="spicyhof-promo-offer">on orders above</span>
+					<span class="spicyhof-promo-dear">75 CHF</span>
 
 					<span class="spicyhof-promo-sparkle" aria-hidden="true">&#8901;&#729;&#10023;</span>
 

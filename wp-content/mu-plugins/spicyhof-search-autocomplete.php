@@ -84,6 +84,32 @@ add_action( 'woocommerce_product_set_stock_status', 'spicyhof_invalidate_search_
 add_action( 'woocommerce_variation_set_stock_status', 'spicyhof_invalidate_search_catalog' );
 function spicyhof_invalidate_search_catalog() {
     delete_transient( 'spicyhof_search_catalog' );
+    $upload_dir = wp_upload_dir();
+    if ( ! empty( $upload_dir['basedir'] ) ) {
+        $static_file = trailingslashit( $upload_dir['basedir'] ) . 'spicyhof-catalog.json';
+        if ( file_exists( $static_file ) ) {
+            @unlink( $static_file );
+        }
+    }
+}
+
+/**
+ * Write static JSON catalog copy in uploads for zero-PHP prefetch speed.
+ */
+function spicyhof_write_static_catalog_file( $catalog ) {
+    $upload_dir = wp_upload_dir();
+    if ( empty( $upload_dir['basedir'] ) || ! wp_mkdir_p( $upload_dir['basedir'] ) ) {
+        return;
+    }
+    $static_file = trailingslashit( $upload_dir['basedir'] ) . 'spicyhof-catalog.json';
+    $json = wp_json_encode( array(
+        'status'  => 'success',
+        'count'   => count( $catalog ),
+        'catalog' => $catalog,
+    ) );
+    if ( $json ) {
+        @file_put_contents( $static_file, $json, LOCK_EX );
+    }
 }
 
 /**
@@ -152,6 +178,7 @@ function spicyhof_get_full_catalog() {
     }
 
     set_transient( 'spicyhof_search_catalog', $catalog, 12 * HOUR_IN_SECONDS );
+    spicyhof_write_static_catalog_file( $catalog );
     return $catalog;
 }
 
@@ -339,14 +366,31 @@ function spicyhof_enqueue_search_autocomplete_assets() {
         true
     );
 
+    $static_catalog_url = '';
+    $upload_dir         = wp_upload_dir();
+    if ( ! empty( $upload_dir['basedir'] ) && ! empty( $upload_dir['baseurl'] ) ) {
+        $static_file = trailingslashit( $upload_dir['basedir'] ) . 'spicyhof-catalog.json';
+        if ( ! file_exists( $static_file ) ) {
+            // Populate static JSON lazily if cached transient already exists
+            $cached = get_transient( 'spicyhof_search_catalog' );
+            if ( is_array( $cached ) && ! empty( $cached ) ) {
+                spicyhof_write_static_catalog_file( $cached );
+            }
+        }
+        if ( file_exists( $static_file ) ) {
+            $static_catalog_url = trailingslashit( $upload_dir['baseurl'] ) . 'spicyhof-catalog.json?v=' . filemtime( $static_file );
+        }
+    }
+
     wp_localize_script(
         'spicyhof-search-autocomplete',
         'spicyhof_search_params',
         array(
-            'rest_url'         => esc_url_raw( rest_url( 'spicyhof/v1/search' ) ),
-            'catalog_url'      => esc_url_raw( rest_url( 'spicyhof/v1/search?catalog=1' ) ),
-            'ajax_url'         => admin_url( 'admin-ajax.php' ),
-            'ajax_catalog_url' => admin_url( 'admin-ajax.php?action=spicyhof_search&catalog=1' ),
+            'rest_url'           => esc_url_raw( rest_url( 'spicyhof/v1/search' ) ),
+            'catalog_url'        => esc_url_raw( rest_url( 'spicyhof/v1/search?catalog=1' ) ),
+            'static_catalog_url' => esc_url_raw( $static_catalog_url ),
+            'ajax_url'           => admin_url( 'admin-ajax.php' ),
+            'ajax_catalog_url'   => admin_url( 'admin-ajax.php?action=spicyhof_search&catalog=1' ),
             'min_chars'        => 2,
             'currency'         => 'CHF',
             'i18n'             => array(

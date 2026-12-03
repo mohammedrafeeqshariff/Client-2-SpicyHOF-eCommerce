@@ -183,22 +183,30 @@
 .spicyhof-footer-socials a {
     width: 36px !important;
     height: 36px !important;
-    border-radius: 50% !important;
-    background: linear-gradient(180deg, #df1f33 0%, #b30d1e 100%) !important;
-    color: #ffffff !important;
+    border-radius: 0 !important;
+    background: transparent !important;
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    font-size: 15px !important;
     text-decoration: none !important;
-    box-shadow: 0 3px 8px rgba(179, 13, 30, 0.25) !important;
-    transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+    box-shadow: none !important;
+    transition: transform 0.15s ease, filter 0.15s ease !important;
+}
+
+.spicyhof-footer-socials a svg {
+    width: 36px !important;
+    height: 36px !important;
+    display: block !important;
+    filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.16)) !important;
 }
 
 .spicyhof-footer-socials a:hover {
     transform: translateY(-2px) !important;
-    box-shadow: 0 5px 12px rgba(179, 13, 30, 0.35) !important;
-    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+.spicyhof-footer-socials a:hover svg {
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.24)) !important;
 }
 
 /* Red Capsule Section Headings */

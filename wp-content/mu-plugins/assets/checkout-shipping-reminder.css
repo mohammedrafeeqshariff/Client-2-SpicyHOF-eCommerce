@@ -1,0 +1,62 @@
+.spicyhof-free-delivery-reminder {
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.45;
+    color: #252525;
+    background-color: #fff8f8;
+    border: 1px solid rgba(198, 31, 49, 0.22);
+    border-left: 3px solid #c61f31;
+    border-radius: 6px;
+    padding: 9px 12px;
+    margin: 4px 16px 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.spicyhof-free-delivery-reminder[hidden] {
+    display: none !important;
+}
+
+.spicyhof-free-delivery-reminder__icon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    color: #c61f31;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.spicyhof-free-delivery-reminder__text {
+    margin: 0;
+    font-weight: 400;
+}
+
+.spicyhof-free-delivery-reminder__amount {
+    font-weight: 700;
+    color: #b30c1d;
+    white-space: nowrap;
+}
+
+/* Cart page totals block has 0 horizontal inset so align reminder flush with dividers */
+.wp-block-woocommerce-cart-order-summary-totals-block .spicyhof-free-delivery-reminder,
+.wp-block-woocommerce-cart-totals-block .spicyhof-free-delivery-reminder {
+    margin: 12px 0 0;
+}
+
+/* Remove redundant small "Shipping" subtitle under the Shipping row on Cart */
+.wp-block-woocommerce-cart-order-summary-shipping-block .wc-block-components-totals-shipping__via {
+    display: none !important;
+}
+
+/* Classic checkout / cart table fallback */
+tr.spicyhof-free-delivery-reminder-row td {
+    padding: 8px 0 !important;
+    border-bottom: 0 !important;
+}
+
+tr.spicyhof-free-delivery-reminder-row .spicyhof-free-delivery-reminder {
+    margin: 0;
+}
