@@ -51,7 +51,7 @@
     function renderProductContainer(container, pid, qty) {
         if (!container) return;
         const stepper = container.querySelector('.spicy-qty-stepper');
-        const addBtn = container.querySelector('a.button.add_to_cart_button, a.button, a.wp-block-button__link');
+        const addBtn = container.querySelector('a.button.add_to_cart_button, a.button, a.wp-block-button__link, button.single_add_to_cart_button');
 
         if (qty > 0) {
             container.classList.add('spicy-has-stepper');
@@ -81,13 +81,13 @@
     // Keeps all instances of the same product across homepage grids in sync
     function syncCardsForProduct(pid, qty) {
         const key = String(pid);
-        document.querySelectorAll(`.button-cart_button_two[data-product-id="${key}"], .wc-block-grid__product-add-to-cart[data-product-id="${key}"]`).forEach(container => {
+        document.querySelectorAll(`.button-cart_button_two[data-product-id="${key}"], .wc-block-grid__product-add-to-cart[data-product-id="${key}"], form.cart[data-product-id="${key}"]`).forEach(container => {
             renderProductContainer(container, key, qty);
         });
     }
 
     function syncAllRenderedContainers() {
-        document.querySelectorAll('.button-cart_button_two[data-product-id], .wc-block-grid__product-add-to-cart[data-product-id]').forEach(container => {
+        document.querySelectorAll('.button-cart_button_two[data-product-id], .wc-block-grid__product-add-to-cart[data-product-id], form.cart[data-product-id]').forEach(container => {
             const pid = container.dataset.productId;
             if (!pid) return;
             renderProductContainer(container, pid, cartState[pid] || 0);
@@ -344,10 +344,55 @@
         }, true);
     }
 
+    function setupSingleProductForm(root) {
+        const context = root || document;
+        const forms = context.querySelectorAll('body.single-product div.product .summary form.cart');
+        forms.forEach(form => {
+            if (form.dataset.spicyStepperSetup === 'true') return;
+            if (form.classList.contains('variations_form') || form.closest('.product-type-grouped') || form.closest('.product-type-external')) {
+                return;
+            }
+
+            const addBtn = form.querySelector('button.single_add_to_cart_button');
+            if (!addBtn) return;
+
+            let productId = addBtn.getAttribute('value');
+            if (!productId) {
+                const hiddenPid = form.querySelector('input[name="add-to-cart"]');
+                productId = hiddenPid ? hiddenPid.value : '';
+            }
+            if (!productId) return;
+
+            const pid = String(productId);
+            form.dataset.spicyStepperSetup = 'true';
+            form.dataset.productId = pid;
+            form.classList.add('spicy-single-stepper');
+
+            const existingQty = cartState[pid] || 0;
+            if (existingQty > 0) {
+                renderProductContainer(form, pid, existingQty);
+            }
+
+            addBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                e.stopImmediatePropagation();
+                enqueueQtyChange(pid, 1);
+            }, true);
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                enqueueQtyChange(pid, (cartState[pid] || 0) + 1);
+            });
+        });
+    }
+
     function scanAllCards(root) {
         const context = root || document;
         const cards = context.querySelectorAll('li.product, .woocommerce ul.products li.product, li.wc-block-grid__product, .wc-block-grid__product');
         cards.forEach(setupProductCard);
+        setupSingleProductForm(context);
         document.querySelectorAll('a.added_to_cart').forEach(el => el.remove());
     }
 

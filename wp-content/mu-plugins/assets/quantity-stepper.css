@@ -28,9 +28,8 @@ a.added_to_cart,
 .woocommerce ul.products li.product button.button.added:after,
 .woocommerce ul.products li.product button.button.loading:after,
 .button-cart_button_two .button:after,
-.button-cart_button_two .button:before,
 .button-cart_button_two a.button:after,
-.button-cart_button_two a.button:before {
+.button-cart_button_two .out-of-stock-label:before {
     display: none !important;
     content: none !important;
     width: 0 !important;
@@ -75,12 +74,12 @@ ul.products li.product .button-cart_button_two.spicy-has-stepper .button.add_to_
     justify-content: space-between !important;
     box-sizing: border-box !important;
     width: 100% !important;
-    max-width: 150px !important;
-    min-height: 38px !important;
-    height: 38px !important;
+    max-width: 176px !important;
+    min-height: 42px !important;
+    height: 42px !important;
     background-color: #c61f31 !important;
     border: 1px solid #c61f31 !important;
-    border-radius: 5px !important;
+    border-radius: 7px !important;
     padding: 0 !important;
     margin: 0 auto !important;
     overflow: hidden !important;
@@ -90,17 +89,17 @@ ul.products li.product .button-cart_button_two.spicy-has-stepper .button.add_to_
 
 /* Minus and Plus stepper action buttons */
 .spicy-qty-btn {
-    flex: 0 0 38px !important;
-    width: 38px !important;
-    height: 38px !important;
-    line-height: 38px !important;
+    flex: 0 0 42px !important;
+    width: 42px !important;
+    height: 42px !important;
+    line-height: 42px !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
     background: transparent !important;
     border: none !important;
     color: #ffffff !important;
-    font-size: 20px !important;
+    font-size: 21px !important;
     font-weight: 700 !important;
     cursor: pointer !important;
     padding: 0 !important;
@@ -123,10 +122,10 @@ ul.products li.product .button-cart_button_two.spicy-has-stepper .button.add_to_
     flex: 1 1 auto !important;
     text-align: center !important;
     font-family: Inter, "Manrope", sans-serif !important;
-    font-size: 15px !important;
+    font-size: 16px !important;
     font-weight: 700 !important;
     color: #ffffff !important;
-    line-height: 38px !important;
+    line-height: 42px !important;
     padding: 0 4px !important;
     pointer-events: none !important;
 }
@@ -134,4 +133,47 @@ ul.products li.product .button-cart_button_two.spicy-has-stepper .button.add_to_
 /* Subtle loading pulse during AJAX update */
 .spicy-qty-stepper.is-updating {
     opacity: 0.8 !important;
+}
+
+/* ==========================================================================
+   4. SINGLE PRODUCT PAGE INLINE STEPPER (Matches card stepper behavior)
+   ========================================================================== */
+body.single-product div.product .summary.entry-summary form.cart.spicy-single-stepper .quantity,
+body.single-product div.product .summary.entry-summary form.cart.spicy-has-stepper button.single_add_to_cart_button {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    opacity: 0 !important;
+    position: absolute !important;
+    left: -9999px !important;
+    pointer-events: none !important;
+}
+
+body.single-product div.product .summary.entry-summary form.cart.spicy-single-stepper button.single_add_to_cart_button,
+body.single-product div.product .summary.entry-summary form.cart.spicy-single-stepper .spicy-qty-stepper {
+    width: 210px !important;
+    max-width: 100% !important;
+    min-height: 46px !important;
+    height: 46px !important;
+    border-radius: 10px !important;
+    margin: 0 !important;
+    background: linear-gradient(180deg, #e01e32 0%, #c41225 100%) !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(196, 18, 37, 0.22) !important;
+}
+
+body.single-product div.product .summary.entry-summary form.cart.spicy-single-stepper .spicy-qty-btn {
+    flex: 0 0 54px !important;
+    width: 54px !important;
+    height: 46px !important;
+    line-height: 46px !important;
+    font-size: 22px !important;
+}
+
+body.single-product div.product .summary.entry-summary form.cart.spicy-single-stepper .spicy-qty-val {
+    line-height: 46px !important;
+    font-size: 16px !important;
 }
