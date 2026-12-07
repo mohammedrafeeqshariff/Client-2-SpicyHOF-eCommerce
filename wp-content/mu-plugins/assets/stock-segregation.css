@@ -925,11 +925,129 @@ li.wc-block-grid__product:hover,
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    flex-wrap: wrap !important;
-    gap: 8px !important;
+    flex-wrap: nowrap !important;
+    gap: 10px !important;
     margin: 0 !important;
     padding: 0 !important;
     line-height: 1.25 !important;
+}
+
+.spicyhof-promo-viewport {
+    position: relative !important;
+    height: 52px !important;
+    overflow: hidden !important;
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+}
+
+.spicyhof-promo-track {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    will-change: transform !important;
+    animation: spicyhofPromoScrollDown 11.8s cubic-bezier(0.45, 0.05, 0.25, 1) infinite !important;
+}
+
+.spicyhof-promo-viewport:hover .spicyhof-promo-track,
+.spicyhof-promo-viewport:focus-within .spicyhof-promo-track {
+    animation-play-state: paused !important;
+}
+
+.spicyhof-promo-slide {
+    height: 52px !important;
+    flex: 0 0 52px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    white-space: nowrap !important;
+}
+
+.spicyhof-promo-slide--loyalty {
+    gap: 10px !important;
+}
+
+.spicyhof-promo-loyalty-lines {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    line-height: 1.25 !important;
+    gap: 3px !important;
+}
+
+.spicyhof-promo-loyalty-head {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+}
+
+.spicyhof-promo-loyalty-title {
+    color: #c8321b !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    letter-spacing: -0.1px !important;
+    text-transform: uppercase !important;
+}
+
+.spicyhof-promo-loyalty-sub {
+    color: #1f2937 !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+    letter-spacing: -0.05px !important;
+}
+
+.spicyhof-promo-inline-em {
+    color: #c8321b !important;
+    font-weight: 700 !important;
+}
+
+.spicyhof-promo-tc {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.35px !important;
+    color: #8b111d !important;
+    background: rgba(200, 50, 27, 0.09) !important;
+    border: 1px solid rgba(200, 50, 27, 0.28) !important;
+    border-radius: 999px !important;
+    padding: 2px 8px !important;
+    line-height: 1.25 !important;
+    text-decoration: none !important;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease !important;
+}
+
+.spicyhof-promo-tc:hover,
+.spicyhof-promo-tc:focus {
+    background: #c8321b !important;
+    border-color: #c8321b !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+/* 5s stay on Offer 1 (-66.6667%), slow downward scroll to Offer 2 (-33.3333%), 5s stay, slow downward scroll to Offer 1 clone (0%) */
+@keyframes spicyhofPromoScrollDown {
+    0%, 42.37% {
+        transform: translateY(-66.666667%);
+    }
+    50%, 92.37% {
+        transform: translateY(-33.333333%);
+    }
+    100% {
+        transform: translateY(0%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .spicyhof-promo-track {
+        animation: none !important;
+        transform: translateY(-66.666667%) !important;
+    }
 }
 
 .spicyhof-promo-megaphone {
@@ -980,6 +1098,13 @@ li.wc-block-grid__product:hover,
     box-shadow: 0 2px 6px rgba(191, 13, 31, 0.28) !important;
     letter-spacing: 0.2px !important;
     line-height: 1.15 !important;
+}
+
+.spicyhof-promo-badge.spicyhof-promo-badge--inline {
+    font-size: 11.5px !important;
+    padding: 2px 9px !important;
+    margin: 0 2px !important;
+    vertical-align: middle !important;
 }
 
 .spicyhof-promo-cta {
@@ -1047,9 +1172,32 @@ li.wc-block-grid__product:hover,
     color: #111827 !important;
 }
 
+@media (max-width: 1180px) {
+    .spicyhof-promo-viewport,
+    .spicyhof-promo-slide {
+        height: 62px !important;
+        flex-basis: 62px !important;
+    }
+    .spicyhof-promo-slide {
+        white-space: normal !important;
+        flex-wrap: wrap !important;
+    }
+    .spicyhof-promo-loyalty-title {
+        font-size: 14px !important;
+    }
+    .spicyhof-promo-loyalty-sub {
+        font-size: 12px !important;
+    }
+}
+
 @media (max-width: 767px) {
+    .notification-bar.spicyhof-promo-bar,
+    .notification-bar.spicyhof-promo-bar.sticky,
+    .notification-bar.spicyhof-promo-bar.mobile-sticky {
+        padding: 44px 0 8px !important;
+    }
     .notification-bar.spicyhof-promo-bar .container {
-        padding: 0 36px 0 12px !important;
+        padding: 0 12px !important;
     }
     .spicyhof-promo-leaf {
         display: none !important;
@@ -1057,9 +1205,44 @@ li.wc-block-grid__product:hover,
     .spicyhof-promo-close {
         right: 8px !important;
     }
+    .spicyhof-promo-wrap {
+        flex-wrap: wrap !important;
+        gap: 6px !important;
+    }
+    .spicyhof-promo-viewport,
+    .spicyhof-promo-slide {
+        width: 100% !important;
+        height: 98px !important;
+        flex-basis: 98px !important;
+    }
+    .spicyhof-promo-slide {
+        gap: 4px 6px !important;
+    }
+    .spicyhof-promo-slide--loyalty {
+        gap: 5px 8px !important;
+    }
+    .spicyhof-promo-megaphone {
+        display: none !important;
+    }
     .spicyhof-promo-dear,
     .spicyhof-promo-offer {
-        font-size: 13px !important;
+        font-size: 12.5px !important;
+    }
+    .spicyhof-promo-loyalty-title {
+        font-size: 12.5px !important;
+    }
+    .spicyhof-promo-loyalty-sub {
+        font-size: 11px !important;
+        line-height: 1.35 !important;
+    }
+    .spicyhof-promo-badge.spicyhof-promo-badge--inline {
+        font-size: 10.5px !important;
+        padding: 1px 7px !important;
+    }
+    .spicyhof-promo-cta {
+        padding: 5px 13px !important;
+        font-size: 12.5px !important;
+        margin-left: 0 !important;
     }
 }
 

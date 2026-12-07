@@ -1,0 +1,110 @@
+.spicyhof-loyalty-reminder {
+    font-family: inherit;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: #1e293b;
+    background-color: #fffbf2;
+    border: 1px solid rgba(217, 119, 6, 0.28);
+    border-left: 3.5px solid #d97706;
+    border-radius: 8px;
+    padding: 10px 13px;
+    margin: 10px 16px 6px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    box-sizing: border-box;
+}
+
+.spicyhof-loyalty-reminder[hidden] {
+    display: none !important;
+}
+
+.spicyhof-loyalty-reminder.is-unlocked {
+    background-color: #f3faec;
+    border-color: rgba(16, 110, 20, 0.28);
+    border-left-color: #106e14;
+}
+
+.spicyhof-loyalty-reminder__left {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    min-width: 0;
+}
+
+.spicyhof-loyalty-reminder__icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    color: #b45309;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.spicyhof-loyalty-reminder.is-unlocked .spicyhof-loyalty-reminder__icon {
+    color: #106e14;
+}
+
+.spicyhof-loyalty-reminder__body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.spicyhof-loyalty-reminder__title {
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.spicyhof-loyalty-reminder__sub {
+    margin: 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #475569;
+}
+
+.spicyhof-loyalty-reminder__sub.is-qualifying {
+    color: #106e14;
+    font-weight: 600;
+}
+
+.spicyhof-loyalty-reminder__badge {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background-color: rgba(217, 119, 6, 0.14);
+    color: #92400e;
+    white-space: nowrap;
+}
+
+.spicyhof-loyalty-reminder.is-unlocked .spicyhof-loyalty-reminder__badge {
+    background-color: #e4f2d6;
+    color: #106e14;
+}
+
+/* Cart page totals block has 0 horizontal inset so align flush with dividers */
+.wp-block-woocommerce-cart-order-summary-totals-block .spicyhof-loyalty-reminder,
+.wp-block-woocommerce-cart-totals-block .spicyhof-loyalty-reminder {
+    margin: 12px 0 0;
+}
+
+/* Classic table fallback */
+tr.spicyhof-loyalty-reminder-row td {
+    padding: 8px 0 !important;
+    border-bottom: 0 !important;
+}
+
+tr.spicyhof-loyalty-reminder-row .spicyhof-loyalty-reminder {
+    margin: 0;
+}

@@ -68,6 +68,11 @@ $leaf_img_uri = get_stylesheet_directory_uri() . '/assets/images';
 	}
 
 	if( get_theme_mod( 'enable_notification_bar', false ) ) {
+		$terms_page_id = (int) get_option( 'woocommerce_terms_page_id', 0 );
+		$terms_url     = $terms_page_id ? get_permalink( $terms_page_id ) : '';
+		if ( empty( $terms_url ) ) {
+			$terms_url = home_url( '/terms-conditions/' );
+		}
 		?>
 		<div id="spicyhof-promo-bar" class="notification-bar mobile-sticky spicyhof-promo-bar <?php echo esc_html( $sticky_class ); ?>">
 			<img class="spicyhof-promo-leaf spicyhof-promo-leaf-left" src="<?php echo esc_url( $leaf_img_uri . '/spicyhof-leaf-2.png' ); ?>" alt="" aria-hidden="true" decoding="async" />
@@ -84,17 +89,46 @@ $leaf_img_uri = get_stylesheet_directory_uri() . '/assets/images';
 						</svg>
 					</span>
 
-					<span class="spicyhof-promo-dear">Dear customers...</span>
+					<div class="spicyhof-promo-viewport" aria-live="polite">
+						<div class="spicyhof-promo-track">
+							<!-- Clone of Offer 1 at top so downward scroll loops seamlessly -->
+							<div class="spicyhof-promo-slide spicyhof-promo-slide--delivery" aria-hidden="true">
+								<span class="spicyhof-promo-dear">Dear customers...</span>
+								<span class="spicyhof-promo-sparkle">&#10023;&#729;&#8901;</span>
+								<span class="spicyhof-promo-offer">Get</span>
+								<span class="spicyhof-promo-badge">Free Delivery</span>
+								<span class="spicyhof-promo-offer">on orders above</span>
+								<span class="spicyhof-promo-dear">75 CHF</span>
+								<span class="spicyhof-promo-sparkle">&#8901;&#729;&#10023;</span>
+								<a href="<?php echo esc_url( $terms_url ); ?>" class="spicyhof-promo-tc" tabindex="-1">T&amp;C</a>
+							</div>
 
-					<span class="spicyhof-promo-sparkle" aria-hidden="true">&#10023;&#729;&#8901;</span>
-					<!-- <span>Dear Customers, Exclusive New Products & Offers, Including Indian Cuisine with free delivery across Basel region on orders above 75CHF!</span> -->
-					<span class="spicyhof-promo-offer">Get</span>
-					<span class="spicyhof-promo-badge">Free Delivery</span>
-					<!-- <span class="spicyhof-promo-offer">across Basel region</span> -->
-					<span class="spicyhof-promo-offer">on orders above</span>
-					<span class="spicyhof-promo-dear">75 CHF</span>
+							<!-- Offer 2: 11th Purchase Discount (two lines matching Offer 1 theme + T&C beside text) -->
+							<div class="spicyhof-promo-slide spicyhof-promo-slide--loyalty">
+								<div class="spicyhof-promo-loyalty-lines">
+									<div class="spicyhof-promo-loyalty-head">
+										<span class="spicyhof-promo-sparkle" aria-hidden="true">&#10023;&#729;&#8901;</span>
+										<span class="spicyhof-promo-loyalty-title">MAKE YOUR 11TH ORDER EXTRA SPECIAL!</span>
+										<span class="spicyhof-promo-sparkle" aria-hidden="true">&#8901;&#729;&#10023;</span>
+									</div>
+									<span class="spicyhof-promo-loyalty-sub">Complete 10 orders with a minimum spend of <strong class="spicyhof-promo-inline-em">CHF 100</strong> each and get <span class="spicyhof-promo-badge spicyhof-promo-badge--inline">CHF 20 OFF</span> your next purchase.</span>
+								</div>
+								<a href="<?php echo esc_url( $terms_url ); ?>" class="spicyhof-promo-tc" aria-label="<?php esc_attr_e( 'Terms and Conditions for 11th Order Discount', 'spicyhof' ); ?>">T&amp;C</a>
+							</div>
 
-					<span class="spicyhof-promo-sparkle" aria-hidden="true">&#8901;&#729;&#10023;</span>
+							<!-- Offer 1: Free Delivery (visible at t=0 for 5s, then scrolls down to Offer 2) -->
+							<div class="spicyhof-promo-slide spicyhof-promo-slide--delivery">
+								<span class="spicyhof-promo-dear">Dear customers...</span>
+								<span class="spicyhof-promo-sparkle" aria-hidden="true">&#10023;&#729;&#8901;</span>
+								<span class="spicyhof-promo-offer">Get</span>
+								<span class="spicyhof-promo-badge">Free Delivery</span>
+								<span class="spicyhof-promo-offer">on orders above</span>
+								<span class="spicyhof-promo-dear">75 CHF</span>
+								<span class="spicyhof-promo-sparkle" aria-hidden="true">&#8901;&#729;&#10023;</span>
+								<a href="<?php echo esc_url( $terms_url ); ?>" class="spicyhof-promo-tc" aria-label="<?php esc_attr_e( 'Terms and Conditions for Free Delivery', 'spicyhof' ); ?>">T&amp;C</a>
+							</div>
+						</div>
+					</div>
 
 					<a href="<?php echo esc_url( home_url( '/shop/' ) ); ?>" class="spicyhof-promo-cta">
 						Shop Now <span aria-hidden="true">&rarr;</span>

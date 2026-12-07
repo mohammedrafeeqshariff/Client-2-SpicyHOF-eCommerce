@@ -43,30 +43,44 @@ function spicyhof_prepare_shipping_packages( $packages ) {
 		if ( empty( $package['destination']['country'] ) ) {
 			$packages[ $idx ]['destination']['country'] = $base_country;
 		}
-		// Ensure rate cache depends on current tiered calculation version.
-		$packages[ $idx ]['spicyhof_tier_ver'] = '1.0.0';
+		// Ensure rate cache depends on current tiered calculation version & active loyalty discount.
+		$packages[ $idx ]['spicyhof_tier_ver']         = '1.0.2';
+		$packages[ $idx ]['spicyhof_loyalty_discount'] = function_exists( 'spicyhof_loyalty_cart_discount_amount' )
+			? spicyhof_loyalty_cart_discount_amount()
+			: 0.0;
 	}
 
 	return $packages;
 }
 
 /**
- * Compute tax-inclusive order subtotal for a shipping package.
+ * Compute post-coupon tax-inclusive order value after any active loyalty discount for a shipping package.
  */
 function spicyhof_get_package_order_value( $package = array() ) {
 	if ( function_exists( 'WC' ) && WC()->cart ) {
-		return round( (float) WC()->cart->get_displayed_subtotal(), 2 );
+		$net_total = function_exists( 'spicyhof_loyalty_get_cart_net_product_total' )
+			? spicyhof_loyalty_get_cart_net_product_total( WC()->cart )
+			: round( (float) WC()->cart->get_displayed_subtotal(), 2 );
+		$discount = function_exists( 'spicyhof_loyalty_cart_discount_amount' )
+			? spicyhof_loyalty_cart_discount_amount( $net_total )
+			: 0.0;
+		return round( max( 0.0, $net_total - $discount ), 2 );
 	}
 
 	$sum = 0.0;
 	if ( ! empty( $package['contents'] ) && is_array( $package['contents'] ) ) {
 		foreach ( $package['contents'] as $item ) {
-			$sum += isset( $item['line_subtotal'] ) ? (float) $item['line_subtotal'] : 0.0;
-			$sum += isset( $item['line_subtotal_tax'] ) ? (float) $item['line_subtotal_tax'] : 0.0;
+			$sum += isset( $item['line_total'] ) ? (float) $item['line_total'] : ( isset( $item['line_subtotal'] ) ? (float) $item['line_subtotal'] : 0.0 );
+			$sum += isset( $item['line_tax'] ) ? (float) $item['line_tax'] : ( isset( $item['line_subtotal_tax'] ) ? (float) $item['line_subtotal_tax'] : 0.0 );
 		}
 	}
 
-	return round( $sum, 2 );
+	$sum      = round( $sum, 2 );
+	$discount = function_exists( 'spicyhof_loyalty_cart_discount_amount' )
+		? spicyhof_loyalty_cart_discount_amount( $sum )
+		: 0.0;
+
+	return round( max( 0.0, $sum - $discount ), 2 );
 }
 
 /**

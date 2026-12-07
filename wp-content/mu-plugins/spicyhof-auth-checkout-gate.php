@@ -155,3 +155,34 @@ function spicyhof_redirect_after_auth( $redirect ) {
 
 	return '' !== $target ? $target : $redirect;
 }
+
+/**
+ * Keep WooCommerce login/register nonces bound to uid 0 instead of an ephemeral WC session ID.
+ * Prevents silent 200 reload failures when a guest WC session starts or rotates between GET and POST.
+ */
+add_filter( 'nonce_user_logged_out', 'spicyhof_stabilize_auth_form_nonce_uid', 20, 2 );
+function spicyhof_stabilize_auth_form_nonce_uid( $uid, $action ) {
+	if ( is_string( $action ) && ( 'woocommerce-login' === $action || 'woocommerce-register' === $action ) ) {
+		return 0;
+	}
+	return $uid;
+}
+
+/**
+ * Surface a clear message instead of a silent reload if an already-open tab submits a stale login nonce.
+ */
+add_action( 'wp_loaded', 'spicyhof_warn_on_stale_login_nonce', 25 );
+function spicyhof_warn_on_stale_login_nonce() {
+	// phpcs:ignore WordPress.Security.NonceVerification.Missing
+	if ( ! isset( $_POST['login'], $_POST['username'], $_POST['password'] ) || is_user_logged_in() ) {
+		return;
+	}
+	if ( function_exists( 'wc_notice_count' ) && wc_notice_count( 'error' ) > 0 ) {
+		return;
+	}
+	// phpcs:ignore WordPress.Security.NonceVerification.Missing,WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+	$nonce_value = isset( $_REQUEST['woocommerce-login-nonce'] ) ? wp_unslash( $_REQUEST['woocommerce-login-nonce'] ) : '';
+	if ( ! wp_verify_nonce( $nonce_value, 'woocommerce-login' ) && function_exists( 'wc_add_notice' ) ) {
+		wc_add_notice( __( 'Your session token expired or refreshed. Please enter your password and click Log in again.', 'spicyhof' ), 'error' );
+	}
+}

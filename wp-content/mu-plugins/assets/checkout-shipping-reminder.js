@@ -15,7 +15,9 @@
         var divisor = Math.pow(10, minor);
 
         var itemsMinor = parseInt(totals.total_items || '0', 10) + parseInt(totals.total_items_tax || '0', 10);
-        var subtotal = itemsMinor / divisor;
+        var discountMinor = parseInt(totals.total_discount || '0', 10) + parseInt(totals.total_discount_tax || '0', 10);
+        var feesMinor = parseInt(totals.total_fees || '0', 10) + parseInt(totals.total_fees_tax || '0', 10);
+        var subtotal = Math.max(0, (itemsMinor - Math.max(0, discountMinor) + (feesMinor < 0 ? feesMinor : 0)) / divisor);
 
         var shipMinor = parseInt(totals.total_shipping || '0', 10) + parseInt(totals.total_shipping_tax || '0', 10);
         var shippingCost = shipMinor / divisor;
